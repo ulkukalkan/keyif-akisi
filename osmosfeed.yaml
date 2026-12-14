@@ -1,11 +1,19 @@
-#########################
-# Full reference
-# https://github.com/osmoscraft/osmosfeed/blob/master/docs/osmosfeed-yaml-reference.md
-#########################
-
-# cacheUrl: https://GITHUB_USERNAME.github.io/REPO_NAME/cache.json
+siteTitle: Keyif Akisi
+cacheUrl: https://ulkukalkan.github.io/keyif-akisi/cache.json
 sources:
-  - href: https://github.com/osmoscraft/osmosfeed/releases.atom # Get new feature announcement via this feed
-  - href: https://css-tricks.com/feed/
-  - href: https://www.smashingmagazine.com/feed/
-  - href: https://www.freecodecamp.org/news/rss/
+  - href: https://www.sciencedaily.com/rss/top/science.xml
+  - href: https://www.nasa.gov/news-release/feed/
+  - href: https://www.theverge.com/rss/index.xml
+  - href: https://techcrunch.com/category/artificial-intelligence/feed/
+  - href: https://fashionista.com/.rss/excerpt/
+  - href: https://robbreport.com/feed/
+  - href: https://www.vogue.com/feed/rss
+  - href: https://www.reddit.com/r/Rollerskating/.rss
+  - href: https://www.reddit.com/r/piano/.rss
+  - href: https://blog.closetcorepatterns.com/feed/
+  - href: https://so-sew-easy.com/feed/
+  - href: https://jamesclear.com/feed
+  - href: https://zenhabits.net/feed/
+  - href: https://www.goodnewsnetwork.org/feed/
+  - href: https://reactormag.com/feed/
+  - href: https://goodereader.com/blog/feed
