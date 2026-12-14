@@ -2170,6 +2170,119 @@
       ]
     },
     {
+      "title": "Moxi Shop - Moxi News",
+      "feedUrl": "https://moxiskates.com/blogs/news.atom",
+      "siteUrl": "https://www.moxiskates.com/blogs/news",
+      "articles": []
+    },
+    {
+      "title": "Pianodao",
+      "feedUrl": "https://pianodao.com/feed/",
+      "siteUrl": "https://pianodao.com",
+      "articles": [
+        {
+          "id": "https://pianodao.com/?p=163825",
+          "author": "Andrew Eales",
+          "description": "My Travel Notebook is a superb addition to Angeline Bell's popular series, which will appeal both to her existing fans and attract new admirers. These are varied pieces, but all are equally well-crafted and amiable in their delivery.",
+          "link": "https://pianodao.com/2026/12/11/angeline-bell-my-travel-notebook/",
+          "publishedOn": "2026-12-11T07:00:00.000Z",
+          "wordCount": 3545,
+          "title": "Angeline Bell’s Travel Notebook",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvcGlhbm9kYW8uY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMlwvQW5nZWxpbmUtQmVsbC1NeS1UcmF2ZWwtTm90ZWJvb2suanBnIiwidHh0IjoiQW5nZWxpbmUgQmVsbCYjODIxNztzIFRyYXZlbCBOb3RlYm9vayIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo2MDQ2MjMxOX0._F2lEL9scSwZQEDAe715axLHahoJ6U7ljclBNkwJCpkMQ"
+        },
+        {
+          "id": "https://pianodao.com/?p=162237",
+          "author": "Andrew Eales",
+          "description": "Hummel's Piano Sonata in F# minor Op.81 is an astounding concert work that will undoubtedly reward study, and surely belongs more prominently in today's recital repertoire.",
+          "link": "https://pianodao.com/2026/12/10/hummel-sonata-in-f-minor/",
+          "publishedOn": "2026-12-10T07:15:00.000Z",
+          "wordCount": 3737,
+          "title": "Hummel • Sonata in F# minor",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9waWFub2Rhby5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzEyXC9IZW5sZS1IdW1tZWwucG5nP2ZpdD02NjAlMkM0MDgmc3NsPTEiLCJ0eHQiOiJIdW1tZWwgXHUyMDIyIFNvbmF0YSBpbiBGIyBtaW5vciIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo2MDQ2MjMxOX0.TWKM8wa5ye3OfCkviBvq-kdAb1S0iNgoS4rF6MzofYwMQ"
+        },
+        {
+          "id": "https://pianodao.com/?p=163813",
+          "author": "Andrew Eales",
+          "description": "Alongside other publications and materials that I use for introducing sight-reading, and for duet playing, 'Two in Accord' offers a unique resource that superbly fills its niche.",
+          "link": "https://pianodao.com/2026/12/09/two-in-accord/",
+          "publishedOn": "2026-12-09T07:10:00.000Z",
+          "wordCount": 4208,
+          "title": "Two in Accord",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvcGlhbm9kYW8uY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMlwvVHdvLWluLUFjY29yZC5qcGciLCJ0eHQiOiJUd28gaW4gQWNjb3JkIiwidGVtcGxhdGUiOiJmdWxsc2NyZWVuIiwiZm9udCI6IiIsImJsb2dfaWQiOjYwNDYyMzE5fQ.mY4ErqE5gbzdCe8_oy9mLhU7kWMa8F5WTXNKw4EJAJYMQ"
+        },
+        {
+          "id": "https://pianodao.com/?p=162751",
+          "author": "Andrew Eales",
+          "description": "For fans of Ola Gjeilo and newcomers to his music alike, this solo piece can be warmly recommended and welcomed as a taster of Gjeilo's superbly crafted and emotionally engaging music...",
+          "link": "https://pianodao.com/2026/12/08/ola-gjeilo-the-north/",
+          "publishedOn": "2026-12-08T07:00:00.000Z",
+          "wordCount": 3508,
+          "title": "Ola Gjeilo • The North",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9waWFub2Rhby5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzEyXC9PbGEtR2plaWxvLVRoZS1Ob3J0aC1waWFuby5qcGc_Zml0PTY2MCUyQzQwOCZzc2w9MSIsInR4dCI6Ik9sYSBHamVpbG8gXHUyMDIyIFRoZSBOb3J0aCIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo2MDQ2MjMxOX0.xk_CIoPW1WnqJlQg_xYLHpparyemcHI0ceKYwHbGFH4MQ"
+        },
+        {
+          "id": "https://pianodao.com/?p=162992",
+          "author": "Andrew Eales",
+          "description": "Music, by its very nature, is communal, offering an exchange in which we, as creators, performers, and listeners, can all be equally generous: sharing, taking the time to truly listen, responding, and giving appreciative and encouraging feedback.",
+          "link": "https://pianodao.com/2026/12/06/the-season-of-goodwill/",
+          "publishedOn": "2026-12-06T07:30:00.000Z",
+          "wordCount": 3667,
+          "title": "The Season of Goodwill",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvcGlhbm9kYW8uY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvRkVSTUFUQS1TZXJpZXMtbG9nby1icm93bi0xMDI0eDYzMy5qcGciLCJ0eHQiOiJUaGUgU2Vhc29uIG9mIEdvb2R3aWxsIiwidGVtcGxhdGUiOiJmdWxsc2NyZWVuIiwiZm9udCI6IiIsImJsb2dfaWQiOjYwNDYyMzE5fQ.LlbCkUunAlguabziG7PFYF-groalFWAAqHSojXIIZ1sMQ"
+        },
+        {
+          "id": "https://pianodao.com/?p=163875",
+          "author": "Andrew Eales",
+          "description": "While Piano Visions hardly breaks new ground, it is a lovely addition to this ever-popular composer's output, and will delight her large number of fans everywhere.",
+          "link": "https://pianodao.com/2026/12/05/pam-wedgwoods-piano-visions/",
+          "publishedOn": "2026-12-05T07:00:00.000Z",
+          "wordCount": 3393,
+          "title": "Pam Wedgwood’s Piano Visions",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvcGlhbm9kYW8uY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMlwvUGFtLVdlZGd3b29kLVBpYW5vLVZpc2lvbnMuanBnIiwidHh0IjoiUGFtIFdlZGd3b29kJiM4MjE3O3MgUGlhbm8gVmlzaW9ucyIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo2MDQ2MjMxOX0.5Kwh9araiMBAZXE1Hb-y44rftd6Oc1QVpoEa1vIaq_8MQ"
+        },
+        {
+          "id": "https://pianodao.com/?p=163819",
+          "author": "Andrew Eales",
+          "description": "The Joy of Pop Piano Grades 1–2 and 3–5 features Alan Bullard’s engaging arrangements of today’s pop hits for developing pianists.",
+          "link": "https://pianodao.com/2026/12/04/the-joy-of-pop-piano/",
+          "publishedOn": "2026-12-04T07:00:00.000Z",
+          "wordCount": 4262,
+          "title": "The Joy of Pop Piano",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvcGlhbm9kYW8uY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMlwvVGhlLUpveS1vZi1Qb3AtUGlhbm8tQnVsbGFyZC5qcGciLCJ0eHQiOiJUaGUgSm95IG9mIFBvcCBQaWFubyIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo2MDQ2MjMxOX0.tYXJiJpzXmlR1xh3jldS2tvjysUC4Mix979JpX1LT5oMQ"
+        },
+        {
+          "id": "https://pianodao.com/?p=163764",
+          "author": "Andrew Eales",
+          "description": "Philip Godfrey's 'Hotchpotch' books offer enjoyable, varied, and musically rewarding pieces suitable for late elementary to early intermediate players of all ages.",
+          "link": "https://pianodao.com/2026/12/01/philip-godfreys-hotchpotch-series/",
+          "publishedOn": "2026-12-01T06:45:00.000Z",
+          "wordCount": 3818,
+          "title": "Philip Godfrey’s ‘Hotchpotch’",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvcGlhbm9kYW8uY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvUGhpbGlwLUdvZGZyZXktSG90Y2hwb3RjaC5qcGciLCJ0eHQiOiJQaGlsaXAgR29kZnJleSYjODIxNztzICYjODIxNjtIb3RjaHBvdGNoJiM4MjE3OyIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo2MDQ2MjMxOX0.eAVq2oDify_Xtx9LEoCHxEEVrSYfFns5pvjzRAqdq8AMQ"
+        },
+        {
+          "id": "https://pianodao.com/?p=155613",
+          "author": "Andrew Eales",
+          "description": "Études by Women Composers, features 42 progressive piano studies by 16 women composers, with technique tips for advancing pianists.",
+          "link": "https://pianodao.com/2026/11/27/etudes-by-women-composers/",
+          "publishedOn": "2026-11-27T07:30:00.000Z",
+          "wordCount": 4030,
+          "title": "Études by Women Composers",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9waWFub2Rhby5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzExXC9FdHVkZXMtYnktV29tZW4tQ29tcG9zZXJzLmpwZz9maXQ9NjYwJTJDNDA4JnNzbD0xIiwidHh0IjoiXHUwMGM5dHVkZXMgYnkgV29tZW4gQ29tcG9zZXJzIiwidGVtcGxhdGUiOiJmdWxsc2NyZWVuIiwiZm9udCI6IiIsImJsb2dfaWQiOjYwNDYyMzE5fQ.OdVSeMtoSUCuviiOtpwpfSLqhTHj8wDpXNxPql7aA7QMQ"
+        },
+        {
+          "id": "https://pianodao.com/?p=151053",
+          "author": "Andrew Eales",
+          "description": "Garreth Brooke’s 'Life Through Loss' is a profoundly moving piano album that explores grief, love and healing. Here's my review of the sheet music folio, which is just as beautifully crafted...",
+          "link": "https://pianodao.com/2026/11/18/garreth-brooke-life-through-loss/",
+          "publishedOn": "2026-11-18T07:00:00.000Z",
+          "wordCount": 3885,
+          "title": "Garreth Brooke • Life Through Loss",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvcGlhbm9kYW8uY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvR2FycmV0aC1Ccm9rZS1MaWZlLVRocm91Z2gtTG9zcy5qcGciLCJ0eHQiOiJHYXJyZXRoIEJyb29rZSBcdTIwMjIgTGlmZSBUaHJvdWdoIExvc3MiLCJ0ZW1wbGF0ZSI6ImZ1bGxzY3JlZW4iLCJmb250IjoiIiwiYmxvZ19pZCI6NjA0NjIzMTl9.kzR7m69lCRqWRNdElsadNLWuVQdidKTlC3N4lAm79mAMQ"
+        }
+      ]
+    },
+    {
       "title": "Closet Core Patterns",
       "feedUrl": "https://blog.closetcorepatterns.com/feed/",
       "siteUrl": "https://blog.closetcorepatterns.com/",
@@ -2354,10 +2467,318 @@
       ]
     },
     {
-      "title": "James Clear",
-      "feedUrl": "https://jamesclear.com/feed",
-      "siteUrl": "https://jamesclear.com/",
-      "articles": []
+      "title": "The Marginalian",
+      "feedUrl": "https://www.themarginalian.org/feed/",
+      "siteUrl": "https://www.themarginalian.org",
+      "articles": [
+        {
+          "id": "https://www.themarginalian.org/?p=88571",
+          "author": "Maria Popova",
+          "description": "Last night I sat on the floor with my two-year-old goddaughter for an hour, rolling a jar of face cream back and forth, back and forth, as she signed for one more time and one more time and more time. The activity had no purpose. It was not a means to an end. It achieved nothing. It was done purely for delight. I in turn took inordinate delight in her delight, so that passing between us was no longer an object but a bright reason to be alive. The crowning achievement of our consciousness may not be our capacity for… read article",
+          "link": "https://www.themarginalian.org/2026/12/12/uncommon-gifts/",
+          "publishedOn": "2026-12-12T18:59:31.000Z",
+          "wordCount": 2805,
+          "title": "5 Uncommon Gifts to Bring Unabashed Delight",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2024/11/eulersdisk_TheMarginalian.jpg?fit=1067%2C560&ssl=1"
+        },
+        {
+          "id": "https://www.brainpickings.org/?p=67586",
+          "author": "Maria Popova",
+          "description": "We are not \"patches of life scattered through an infinite sea of non-living substance\" but \"specks of relative death in an infinite ocean of life.\"",
+          "link": "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke/",
+          "publishedOn": "2026-12-12T17:55:13.000Z",
+          "wordCount": 3918,
+          "title": "The Six Steps to Cosmic Consciousness: A Pioneering Theory of Transcendence by the 19th-Century Psychiatrist and Adventurer Maurice Bucke",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2016/07/blake_paradiselost.jpg?fit=600%2C315&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=88559",
+          "author": "Maria Popova",
+          "description": "We are proteins lit up with purpose that live suspended between the improbable and the inconsequential — here we are, the wildest bet that won against the cosmic odds of otherwise, perishable miracles of chemistry and chance only here for a little while: We live and die and the universe goes on. The great question, the only real question, is how not to waste your life. That is the question physicist Alan Lightman takes up in his philosophical novel Preparing for Nothingness (public library). Having written so movingly about what happens when we die, he turns to what it takes… read article",
+          "link": "https://www.themarginalian.org/2026/12/11/alan-lightman-preparing-for-nothingness-immortality/",
+          "publishedOn": "2026-12-12T03:14:28.000Z",
+          "wordCount": 2909,
+          "title": "The Science of Immortality and the Fundamental Law of Finding Meaning in Our Mortal Lives",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/immortality_TheMarginalian.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=78149",
+          "author": "Maria Popova",
+          "description": "\"No one can stand in these solitudes unmoved, and not feel that there is more in man than the mere breath of his body.\"",
+          "link": "https://www.themarginalian.org/2026/12/11/darwin-chaos-of-delight/",
+          "publishedOn": "2026-12-12T02:57:13.000Z",
+          "wordCount": 2301,
+          "title": "Darwin on the Power of Delight",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2022/08/yaggi_mountains0.jpg?fit=1122%2C589&ssl=1"
+        },
+        {
+          "id": "http://www.brainpickings.org/?p=40070",
+          "author": "Maria Popova",
+          "description": "\"The more a person limits himself, the more resourceful he becomes.\"",
+          "link": "https://www.themarginalian.org/2026/12/11/kierkegaard-boredom-idleness-either-or/",
+          "publishedOn": "2026-12-12T00:17:22.000Z",
+          "wordCount": 3691,
+          "title": "Kierkegaard on Boredom, Why Clickbait Fails to Answer the Soul’s Cry, and the Only True Cure for Existential Emptiness",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2015/01/kierkegaard4.jpg?fit=600%2C344&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=76688",
+          "author": "Maria Popova",
+          "description": "\"Judgements on people are never final, they emerge from summings up which at once suggest the need of a reconsideration. Human arrangements are nothing but loose ends and hazy reckoning.\"",
+          "link": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/",
+          "publishedOn": "2026-12-11T02:02:06.000Z",
+          "wordCount": 2759,
+          "title": "The Myth of Closure",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2021/05/hasuikawase000.jpg?fit=1113%2C584&ssl=1"
+        },
+        {
+          "id": "https://www.brainpickings.org/?p=59983",
+          "author": "Maria Popova",
+          "description": "\"People who for some reason find it impossible to think about themselves, and so really be themselves, try to make up for not thinking with doing.\"",
+          "link": "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine/",
+          "publishedOn": "2026-12-10T04:23:04.000Z",
+          "wordCount": 3626,
+          "title": "How to Know Yourself: A Forgotten Poet’s Extraordinary Century-old Letters to a Little Girl",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2014/02/self1.jpg?fit=600%2C315&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=86060",
+          "author": "Maria Popova",
+          "description": "“Let me not seem to have lived in vain,” the Danish astronomer Tycho Brahe whispered on his deathbed, not realizing that the astronomical tables he was leaving behind would become the portal through which Kepler arrives at the laws of planetary motion; not realizing that the measure of an unwasted life is not what outlives it but how it was lived — how much integrity and authenticity and creative vitality filled these numbered days, these unrepeatable hours. Most of us will not leave behind a revolutionary insight into the nature of the universe, but we too forget that no matter… read article",
+          "link": "https://www.themarginalian.org/2026/12/09/hawthorne-life/",
+          "publishedOn": "2026-12-10T01:12:44.000Z",
+          "wordCount": 2705,
+          "title": "How Not to Waste Your Life",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2025/10/woodpecker00.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=86229",
+          "author": "Maria Popova",
+          "description": "It is not easy, in these lives haunted by loneliness and loss, menaced by war and heartbreak, witness to genocides and commonplace cruelties, to live in gratitude. And yet it may be the only thing that saves us from mere survival. In these blamethirsty times, to praise is an act of courage and resistance. To insist on what is beautiful without turning away from the broken. To bless what is simply for being, knowing that none of it had to be. My recent love affair with artist and poet Rachel Hébert’s almost unbearably beautiful Book of Thanks reminded me of… read article",
+          "link": "https://www.themarginalian.org/2026/12/09/merwin-thanks/",
+          "publishedOn": "2026-12-09T18:00:15.000Z",
+          "wordCount": 2064,
+          "title": "Thanks: W.S. Merwin’s Ode to the Defiant Courage of Gratitude in a Broken World",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2025/11/Merwin_Marginalian.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=87178",
+          "author": "Maria Popova",
+          "description": "The great danger is to stand motionless on the bank as the river of your life rushes by. It is not easy, learning how to stop waiting and start living; not easy not to waste your life; not easy knowing whether or not how you spend your time and mind and love is worthy of the improbable fact that you, against the vastly greater odds otherwise, exist. And yet to the unnerving question pulsating beneath everything — Why you? — the only answer is your life, lived. Emily Ogden hones the blade of that question in the very first sentence… read article",
+          "link": "https://www.themarginalian.org/2026/12/08/emily-ogden-bird/",
+          "publishedOn": "2026-12-08T06:37:23.000Z",
+          "wordCount": 2631,
+          "title": "The Bird That Is Your Life: The Song Sparrow’s Secret to Being Fully Alive",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/04/raven_jackiemorris.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=80095",
+          "author": "Maria Popova",
+          "description": "\"We only need to be as true to others as we are to ourselves that there may be ground enough for friendship.\"",
+          "link": "https://www.themarginalian.org/2026/12/07/thoreau-friendship/",
+          "publishedOn": "2026-12-08T03:43:11.000Z",
+          "wordCount": 2651,
+          "title": "An Introvert’s Field Guide to Friendship: Thoreau on the Challenges and Rewards of Candid Connection",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2022/05/sophieblackall_thingstolookforwardto00-1.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "https://www.brainpickings.org/?p=63479",
+          "author": "Maria Popova",
+          "description": "In praise of the mundane, unquantifiable, impractical activities that feed creative work and fill life with meaning.",
+          "link": "https://www.themarginalian.org/2026/12/07/ursula-k-le-guin-spare-time/",
+          "publishedOn": "2026-12-07T22:27:29.000Z",
+          "wordCount": 2854,
+          "title": "How to Stop Doing to Start Making: Ursula K. Le Guin on Busyness and the Creative Life",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2013/07/openhouseforbutterflies00.jpg?fit=600%2C315&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=88539",
+          "author": "Maria Popova",
+          "description": "Every great book is a kaleidoscope through which the author shines the spotlight of their subject to reveal the spectrum of what it means to be human. Every great writer, in telling the story of any one thing, tells the story of everything — of how things connect to make a world. This is especially true of history books: The history of anything, rigorously told, is the history of everything, because history is the collective selective memory by which we look back on the facts and events of our lives to tell the story of who and what we think… read article",
+          "link": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/",
+          "publishedOn": "2026-12-06T21:35:29.000Z",
+          "wordCount": 2709,
+          "title": "Consciousness Calling: How the Telephone Changed the Modern Mind and Rewired the Nervous System of the Social Organism",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/dog_telephone_TheMarginalian0.jpg?fit=1160%2C609&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=80002",
+          "author": "Maria Popova",
+          "description": "From Marcus Aurelius to Einstein, poets and philosophers on the deepest wellspring of our humanity.",
+          "link": "https://www.themarginalian.org/2026/12/04/kindness/",
+          "publishedOn": "2026-12-05T03:16:32.000Z",
+          "wordCount": 4425,
+          "title": "How to Be Kinder: Two Thousand Years of Wisdom, from Marcus Aurelius to Einstein",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2022/01/oldfrenchfairytales_sterrett0.jpg?fit=1089%2C572&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=88530",
+          "author": "Maria Popova",
+          "description": "SO YOU WANT TO CHANGE YOUR LIFE by Maria Popova Yes, you could put a continent between you and all you have ever been      or done and part it to become an ocean. You could lift off thirty thousand feet above the fossil footprints left by the mastodon of your mistakes, past the thick clouds, the steel wool blanket of regret. But then when they suddenly part you will see the mountains still standing, the old stone that was there before it broke into continents      and welled into ocean           and pooled into life, before hemoglobin and heartbreak, before orcas and… read article",
+          "link": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
+          "publishedOn": "2026-12-02T20:54:18.000Z",
+          "wordCount": 1736,
+          "title": "So You Want to Change Your Life",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/mountains_mariapopova.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=88510",
+          "author": "Maria Popova",
+          "description": "It was an inconceivable notion, the notion the young Cambridge student conceived of as he watched an apple fall in his mother’s orchard while quarantined at home during the black plague. But the notion that an intangible, invisible, inaudible force could act on objects from a distance shouldn’t have so surprised Newton’s contemporaries: Other forces act on us daily without physical touch — notions, feelings, dreams — tugging at our lives with their peculiar gravity. When Einstein upended Newton’s physics with relativity, he revealed space and time to be a single fabric, which gravity bends to tell matter how to… read article",
+          "link": "https://www.themarginalian.org/2026/11/30/gravity-and-other-substances/",
+          "publishedOn": "2026-11-30T21:28:55.000Z",
+          "wordCount": 2091,
+          "title": "Gravity and Other Substances: A Breathtaking Visual Poem about How to Hold Your Happiness and How to Bear Your Dreams",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/11/gravityandothersubstances0.jpg?fit=1120%2C588&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=88284",
+          "author": "Maria Popova",
+          "description": "In early September 1948, a year after she rewilded the landscape of literature with Goodnight Moon, Margaret Wise Brown watched the love of her life fade to black. Michael Strange, born Blanche Oelrichs, had cast an instant spell on Margaret — outspoken, sophisticated, and self-possessed, so tall Margaret had to lift her grey-blue eyes to meet the black of Michael’s, her tall frame clad in masculine clothing she herself had designed to cling to her curves, with a musical voice unspooling from her haunting dark beauty, a deep velvet laugh, and a reputation for rarely keeping a promise. In her… read article",
+          "link": "https://www.themarginalian.org/2026/11/27/dark-wood-margaret-wise-brown-ofra-amit/",
+          "publishedOn": "2026-11-28T04:47:12.000Z",
+          "wordCount": 2930,
+          "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/10/darkwood0.jpg?fit=900%2C473&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=85190",
+          "author": "Maria Popova",
+          "description": "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked chatGPT to compose a poem about a solar eclipse in the style of Walt Whitman. It returned a ledger of cliches in rhymed couplets. Getting the form wrong — Whitman did not rhyme — seemed like an easy correction by a line of code. Getting poetry itself wrong was the interesting question, the question that gets at the heart of why we make poems (or paintings or novels… read article",
+          "link": "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
+          "publishedOn": "2026-11-27T21:51:07.000Z",
+          "wordCount": 2500,
+          "title": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2012/03/carljung.jpg?fit=640%2C360&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=88490",
+          "author": "Maria Popova",
+          "description": "We call it “the long run,” life, and spend it trying to understand what keeps us running, trying to run toward, to see the true goal through all the false trophies promised us by the merchants of approval and acclaim. What keeps the body running is glycogen — the essential fuel of muscles. What keeps the soul running is a substance we must each synthesize out of the mystery we are. There are two kinds of running the soul does: running away from — our fears, our past, our mistakes — and running toward. The first kind is easier, for… read article",
+          "link": "https://www.themarginalian.org/2026/11/27/gerty-cori-this-i-believe/",
+          "publishedOn": "2026-11-27T18:26:56.000Z",
+          "wordCount": 2119,
+          "title": "Nobel-Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/11/woodpecker.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=88482",
+          "author": "Maria Popova",
+          "description": "Music is the hand of silence cupped to hold the feeling of being alive, lifted to the lips and tasted. What differentiates music from noise is the touch of silence — the deliberate interstices between the tones, the still points in the rush of sound. As in music, so in life: “Listen to the silence inside the illusion of the world,” Jack Kerouac wrote to his first wife turned lifelong friend in reckoning with the meaning of life, “and you will remember the lesson you forgot.” Silence is the listening presence through which you hear the music of your own… read article",
+          "link": "https://www.themarginalian.org/2026/11/24/silence-and-love/",
+          "publishedOn": "2026-11-24T22:02:53.000Z",
+          "wordCount": 2094,
+          "title": "Silence and Love",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/11/Silence_by_MariaPopova_cropped.jpg?fit=1200%2C630&ssl=1"
+        }
+      ]
+    },
+    {
+      "title": "Tiny Buddha",
+      "feedUrl": "https://tinybuddha.com/feed/",
+      "siteUrl": "https://tinybuddha.com/",
+      "articles": [
+        {
+          "id": "https://tinybuddha.com/?p=462757",
+          "author": "Dakota J. Dawson",
+          "description": "“Generosity freely given feels light. Generosity given from fear leaves a bill.” ~Unknown\nIt was a Saturday morning, and I had finally cleared my calendar. No plans, no errands, just a blanket, a cup of tea, and the first quiet day I’d had in three weeks.\nAt 10:40, my phone buzzed.\n“Hey! Are you busy today? I hate to ask, but I’m moving to the new apartment, and the guy who was supposed to help me bailed. Could you come for a couple of hours, please?”\nIt was Dana, a friend I’d known for about six years. A good person, …",
+          "link": "https://tinybuddha.com/blog/my-generosity-wasnt-really-free/",
+          "publishedOn": "2026-12-14T15:51:37.000Z",
+          "wordCount": 9169,
+          "title": "My Generosity Wasn’t Really Free",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Generosity.jpg"
+        },
+        {
+          "id": "https://tinybuddha.com/?p=462710",
+          "author": "Victoria Taylor",
+          "description": "“You are not what happened to you. You are what you choose to become after.” ~Alfred Adler\nI did not know who I was without the pain.\nI know how that sounds. It sounds like the pain won. It did not. But it had structured so much of how I moved through the world, shaped so many of my decisions, built so many of my walls, that when I finally began healing from it, I found something underneath I had not expected.\nNot the woman I was before. She was gone. Had been for a long time.\nSomeone new. Someone …",
+          "link": "https://tinybuddha.com/blog/i-did-not-know-who-i-was-without-the-pain/",
+          "publishedOn": "2026-12-10T16:04:49.000Z",
+          "wordCount": 8981,
+          "title": "I Did Not Know Who I Was Without the Pain",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2024/02/Woman-and-the-sun.png"
+        },
+        {
+          "id": "https://tinybuddha.com/?p=462693",
+          "author": "Rachel Andersen",
+          "description": "“Be brave enough to break your own heart.” ~Cheryl Strayed\nI spent four and a half years in love with a man who made me feel like the most important woman in the world on Monday and, by Wednesday, made me question whether he wanted to be with me at all. But then on Friday he’d want to marry me again.\nI’m not exaggerating or being dramatic. I wish I was (I can be dramatic at times). That was our relationship.\nThe craziest part? I recognized the red flags almost immediately. I just chose to ignore them. It’s easy to …",
+          "link": "https://tinybuddha.com/blog/why-i-stayed-in-a-relationship-that-made-me-miserable/",
+          "publishedOn": "2026-12-09T15:48:42.000Z",
+          "wordCount": 10634,
+          "title": "Why I Stayed in a Relationship That Made Me Miserable",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Couple-in-the-rain.png"
+        },
+        {
+          "id": "https://tinybuddha.com/?p=462672",
+          "author": "Elwim E. Sorto",
+          "description": "“My loved one is here and also gone.” ~Pauline Boss\nI used to wait in my older brother’s room for him to come home from work. Sometimes he would get back late, or he would stop by the gym. But I would wait because I knew that eventually, we would get to spend some time together, even if it was just watching Malcolm in the Middle.\nMy brother is almost ten years older than me, but growing up, that age difference never really mattered. We called each other best friends. He would take me shopping at Old Navy, buy …",
+          "link": "https://tinybuddha.com/blog/when-you-miss-someone-who-is-still-in-your-life/",
+          "publishedOn": "2026-12-08T13:49:56.000Z",
+          "wordCount": 10155,
+          "title": "When You Miss Someone Who Is Still in Your Life",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Brothers-Beneath-a-Painted-Sky-1024x683.png"
+        },
+        {
+          "id": "https://tinybuddha.com/?p=462657",
+          "author": "James Davies",
+          "description": "“He who can no longer pause to wonder and stand rapt in awe is as good as dead; his eyes are closed.” ~Albert Einstein\nOne Thursday afternoon while working from home, I opened Spotify, searched for “From Down Here” by Lola Young, and pressed play.\nWithin seconds, I was completely overcome with emotion, and tears were flowing down my cheeks. More emotion poured out of me than ever before, and I’m unsure what’s more striking: that it barely had anything to do with the song itself, or that, all the while, I had a slight smile on my face.\nSo …",
+          "link": "https://tinybuddha.com/blog/how-awe-can-help-us-unlock-deeply-buried-emotions/",
+          "publishedOn": "2026-12-07T14:55:42.000Z",
+          "wordCount": 9291,
+          "title": "How Awe Can Help Us Unlock Deeply Buried Emotions",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Awe.png"
+        },
+        {
+          "id": "https://tinybuddha.com/?p=462612",
+          "author": "Tigran Simonyan",
+          "description": "“I can think. I can wait. I can fast.” ~Hermann Hesse, Siddhartha\nI’m a programmer. For years, that meant something clear: you were valued for how well you could write, read, and reason about code.\nThen AI learned to write code too. Almost overnight, the industry started asking for something different. Not careful engineers, but people who could ship features to production without writing or reviewing the code themselves.\nI watched the craft I had spent years on start to matter less. Nobody said it out loud, but I felt it every day: what I was good at was no …",
+          "link": "https://tinybuddha.com/blog/what-happened-when-i-stopped-running-from-my-pain/",
+          "publishedOn": "2026-12-03T16:38:51.000Z",
+          "wordCount": 9332,
+          "title": "What Happened When I Stopped Running from My Pain",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Sitting-with-pain.png"
+        },
+        {
+          "id": "https://tinybuddha.com/?p=462601",
+          "author": "DD Mancini",
+          "description": "“You cannot save people. You can only love them.” ~Anaïs Nin\nI was eighteen years old when I learned that life could change without warning.\nMy father was forty-four when he died suddenly in his sleep. My mother was forty, and my little brother was only three.\nIn an instant, the life we knew was gone.\nI remember the grief, but I also remember something else—an overwhelming need to make everything better for everyone around me.\nI wanted to take away my mother’s sadness. I wanted to protect my little brother from the pain of growing up without his father. …",
+          "link": "https://tinybuddha.com/blog/how-i-stopped-losing-myself-trying-to-save-people-i-love/",
+          "publishedOn": "2026-12-02T16:25:27.000Z",
+          "wordCount": 10317,
+          "title": "How I Stopped Losing Myself Trying to Save People I Love",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Woman-and-man.png"
+        },
+        {
+          "id": "https://tinybuddha.com/?p=462579",
+          "author": "Tony Collins",
+          "description": "“What is to give light must endure burning.” ~Viktor E. Frankl, Man’s Search for Meaning\nI was supposed to go to Lahore.\nFor a month, I would teach documentary filmmaking at an art college in Pakistan. I had already begun imagining the classroom, the students, the conversations that might begin with filmmaking and wander into questions about identity, memory, truth, and what it means to be human.\nI imagined walking through the streets of Lahore, hearing unfamiliar languages, discovering the rhythms of a city I had never known. I imagined the pleasure of being a stranger somewhere, of having no …",
+          "link": "https://tinybuddha.com/blog/my-fear-at-72-is-the-world-finished-with-me/",
+          "publishedOn": "2026-12-01T16:23:21.000Z",
+          "wordCount": 10490,
+          "title": "My Fear at 72: Is the World Finished with Me?",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2024/03/Hope-in-dark-times.png"
+        },
+        {
+          "id": "https://tinybuddha.com/?p=462561",
+          "author": "Suzanne L'Heureux",
+          "description": "“One does not become enlightened by imagining figures of light, but by making the darkness conscious.” ~Carl Jung\nI was in a coffee shop with a friend I hadn’t seen in a long time. As we were catching up, I shared that I’d been spending some time really sitting with the grief I felt, knowing that there are ways I have hurt my children. I’d been looking closely at my patterns and owning that some of my ways of taking charge, being in control, my reactivity, and my anger had impacted them in different ways.\nMy friend interrupted me …",
+          "link": "https://tinybuddha.com/blog/how-to-let-go-of-shame-by-embracing-your-dark-side/",
+          "publishedOn": "2026-11-30T16:16:47.000Z",
+          "wordCount": 9476,
+          "title": "How to Let Go of Shame by Embracing Your Dark Side",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2024/04/Man-in-the-dark.png"
+        },
+        {
+          "id": "https://tinybuddha.com/?p=462476",
+          "author": "Kelly Blakey",
+          "description": "“Being myself doesn’t give me unlimited access to somebody else’s attention.”\nI am a talkative person.\nNot “occasionally enjoys conversation” talkative. I can answer a question, take three side roads, remember something from 1987, and still believe I gave you the short version.\nI’m also a helper. When I care about someone, I want to find exactly the right example to make something click. Unfortunately, I have a habit of continuing long after the click.\nFor years, I thought being myself meant showing up with all of that enthusiasm. Now I’m learning something so obvious I’m almost embarrassed it took …",
+          "link": "https://tinybuddha.com/blog/youre-not-too-much-just-because-someone-else-needs-less/",
+          "publishedOn": "2026-11-25T16:19:03.000Z",
+          "wordCount": 9361,
+          "title": "You’re Not Too Much Just Because Someone Else Needs Less",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2024/08/Talking.png"
+        }
+      ]
     },
     {
       "title": "Zen Habits Website",
@@ -2920,6 +3341,506 @@
           "wordCount": 9569,
           "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243911",
+          "author": "Andy Corbley",
+          "description": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form of cancer. The trial had run at St. Jude Children’s Hospital—one of 15 institutions that the family sent the […]\nThe post Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
+          "publishedOn": "2026-11-26T14:00:54.000Z",
+          "wordCount": 8945,
+          "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-Mehtabd-family-with-Imani-on-the-right-credit-family-photo.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243847",
+          "author": "Andy Corbley",
+          "description": "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college. As true to the spirit of Thanksgiving as anything you’ll read this week, the 15-year tradition has paid out $3 million in scholarships to hundreds of high schoolers. “We just treat […]\nThe post Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+          "publishedOn": "2026-11-26T12:30:16.000Z",
+          "wordCount": 8629,
+          "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Gruver-High-School.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243950",
+          "author": "Daniel Kuhn",
+          "description": "Thanksgiving is a time for gathering, giving thanks, and remembering that joy is possible even when life has been hard. Few films capture that spirit better than Mission: JOY. The documentary  captures the unlikely, laughter-filled friendship between His Holiness the Dalai Lama and the late Archbishop Desmond Tutu, two Nobel Peace Prize laureates whose lives […]\nThe post This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/",
+          "publishedOn": "2026-11-26T11:00:41.000Z",
+          "wordCount": 9235,
+          "title": "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/mission-joy-1-1.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061125-2/",
+          "author": "Good News Network",
+          "description": "105 years ago today, Rued Langgaard’s “Music of the Spheres” (Sfærernes Musik) premiered at Konzerthaus in Karlsruhe, Germany. Replicating a variety of outer spatial senses through the careful and considered multi-movement work, it includes several methods of orchestral composition well ahead of its time. Several of the movements project the sense of vast space and […]\nThe post Good News in History, November 26 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061125-2/",
+          "publishedOn": "2026-11-26T08:00:00.000Z",
+          "wordCount": 9661,
+          "title": "Good News in History, November 26",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/Rued-Langgaard.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243922",
+          "author": "Andy Corbley",
+          "description": "Another of the infamous gentleman art thief “Erik the Belgian’s” heists have been solved. For nearly half a century, a 13th-century carving of the Virgin Mary sat in a Spanish police database as an unsolved case. The Romanesque sculpture vanished in 1979 from the Church of San Pedro de Meoz, a small parish in Navarre, […]\nThe post Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/",
+          "publishedOn": "2026-11-25T19:30:55.000Z",
+          "wordCount": 8922,
+          "title": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-13th-century-Virgin-pictured-during-its-handover-in-London-at-the-Embassy-of-Spain-Courtesy-Ministry-of-Foreign-Affairs-European-Union.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243918",
+          "author": "Andy Corbley",
+          "description": "The legendary character of the Silk Road was in full focus recently in Mongolia, where excavations of a nomad’s tomb unearthed objects all the way from Classical Rome. The tomb undoubtedly belonged to an elite individual from the Xiongnu people, a nomadic group that controlled large stretches of Central Asia, Mongolia, and Manchuria for some […]\nThe post Roman Glass Among the Silk Road Treasures Unearthed in Nomadic Noble’s Tomb appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
+          "publishedOn": "2026-11-25T16:30:05.000Z",
+          "wordCount": 8785,
+          "title": "Roman Glass Among the Silk Road Treasures Unearthed in Nomadic Noble’s Tomb",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/An-aerial-view-of-the-tomb-credit-National-Museum-of-Korea.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243894",
+          "author": "Andy Corbley",
+          "description": "Once a year, the owners of a Texas auto-repair shop would refurbish a donated car and then hand the keys to a member of their community in need. But thanks to their generosity and the generosity of others, they’ve been able to turbocharge their giving, with multiple vehicles going out ever year. “One was not […]\nThe post ‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
+          "publishedOn": "2026-11-25T14:00:36.000Z",
+          "wordCount": 8664,
+          "title": "‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Cathy-and-Dane-Bailey-from-Auto-Experts-of-Colleyville-credit-Autos-for-Love.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243635",
+          "author": "Daniel Kuhn",
+          "description": "More than 400 years after the Pilgrims first explored the Cape Cod area, land belonging to Native Americans was returned to Indigenous ownership.  On October 30, The Nature Conservancy gave roughly 126 acres of salt marsh and natural habitat in Eastham, Massachusetts to the Native Land Conservancy, an Indigenous-led nonprofit based in Mashpee. The land […]\nThe post Land Returned to Native American Ownership 400 Years After the First Thanksgiving appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
+          "publishedOn": "2026-11-25T12:59:08.000Z",
+          "wordCount": 8884,
+          "title": "Land Returned to Native American Ownership 400 Years After the First Thanksgiving",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/1280px-Waiting_for_Sunset_14287123165.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061125/",
+          "author": "Good News Network",
+          "description": "121 years ago today, American photographer Alfred Stieglitz opened the Little Galleries of the Photo-Secession at 291 Fifth Avenue in NYC. This small gallery helped bring art photography to the same stature in America as painting and sculpture, exhibiting famous early photographers like Edward Steichen, Alvin Langdon Coburn, Gertrude Käsebier, and Clarence H. White. But, […]\nThe post Good News in History, November 25 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061125/",
+          "publishedOn": "2026-11-25T08:00:00.000Z",
+          "wordCount": 9583,
+          "title": "Good News in History, November 25",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/The-Little-Galleries-at-291-credit-Alfred-Stieglitz-public-domain-Copy.webp"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243877",
+          "author": "Andy Corbley",
+          "description": "A major success in population-scale control of mosquito-borne viruses comes now from Brazil, where schoolchildren are enjoying a 68% lower risk of such diseases. The trial tested the largely-proven method of releasing mosquitoes infected with Wolbachia bacteria, which inhibits the insect’s ability to spread viruses like dengue, Zika, and chikungunya. Trialed over 4 years in […]\nThe post Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/major-success-sees-viral-infections-fall-68-in-brazil-after-releasing-wolbachia-infected-mosquitoes/",
+          "publishedOn": "2026-11-24T20:29:57.000Z",
+          "wordCount": 8704,
+          "title": "Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2015/07/mosquito-Aedes_Albopictus-publicdomain.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243879",
+          "author": "Andy Corbley",
+          "description": "A Canadian man is writing a coda into the lives of scrapped musical instruments by using them to offer a free lunch to his feathered neighbors. A nibble of corn or seed comes with no strings attached at the Frets and Feathers Cafe, run by retired teacher Rob Burke from Prince Edward Island. The former […]\nThe post Retired Teacher Turns Retired Musical Instruments into Bird Feeders (LOOK) appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/retired-teacher-turns-retired-musical-instruments-into-bird-feeders-look/",
+          "publishedOn": "2026-11-24T16:30:36.000Z",
+          "wordCount": 8443,
+          "title": "Retired Teacher Turns Retired Musical Instruments into Bird Feeders (LOOK)",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Credit-Rob-Burke-retrieved-from-Facebook.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243682",
+          "author": "Daniel Kuhn",
+          "description": "What began as an 11-year-old boy’s promise to his mother has launched ‘Thanksgiving Heroes,’ a nationwide effort to bring holiday meals to those in need. This year, they will feed 3,600 families in Utah alone. Rob Adams, founder of Thanksgiving Heroes, grew up as the oldest of six children in South Texas. For a stretch […]\nThe post A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/thanksgiving-heroes-rob-adams-childhood-promise/",
+          "publishedOn": "2026-11-24T12:52:48.000Z",
+          "wordCount": 8728,
+          "title": "A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/1280px-Gfp-thanksgiving-turkey.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243871",
+          "author": "Andy Corbley",
+          "description": "The coconut palm is often called the Tree of 1,000 Uses, though ‘school tuition voucher’ is not typically one of those 1,000. Yet the Faith Christian Academy in Micronesia is, in fact, accepting coconuts in lieu of tuition costs—to help ease the financial burden on families while making use of the ubiquitous fruits that pile […]\nThe post Charity Swaps Tuition Fees for Coconuts So Every Islander Can Afford School appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
+          "publishedOn": "2026-11-24T12:30:30.000Z",
+          "wordCount": 9096,
+          "title": "Charity Swaps Tuition Fees for Coconuts So Every Islander Can Afford School",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/FCA-students-Shaya-Lani-and-Joyleen-with-coconuts.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061124/",
+          "author": "Good News Network",
+          "description": "167 years ago today, the British naturalist and geologist Charles Darwin published On the Origin of Species explaining his theory of evolution. The first edition—which has been voted by publishers and librarians as the most influential academic book ever written—introduced the scientific theory that populations evolve over the course of generations through a process of […]\nThe post Good News in History, November 24 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061124/",
+          "publishedOn": "2026-11-24T08:00:00.000Z",
+          "wordCount": 9306,
+          "title": "Good News in History, November 24",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2018/11/Darwin-finches-and-On-The-Origin-of-Species.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243627",
+          "author": "Andy Corbley",
+          "description": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam. None of them had any idea of the impact their letters had on the veteran, until his son, almost 60 years later, began searching them out. “I just needed to […]\nThe post 33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
+          "publishedOn": "2026-11-23T22:00:41.000Z",
+          "wordCount": 9213,
+          "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screenshot-2026-11-19-124524.png"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243842",
+          "author": "Andy Corbley",
+          "description": "An Arizona community is celebrating a local grandfather who found a missing toddler in the middle of the cold desert night. Honored by the sheriff’s office as an outstanding citizen, Jay Stewart said he felt what everyone else who was searching felt, saying “she may not be our child, but she could be.” The story […]\nThe post Determined Volunteer Rescues Lost Toddler in the Desert: ‘She may not be our child, but she could be’ appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
+          "publishedOn": "2026-11-23T18:00:29.000Z",
+          "wordCount": 8742,
+          "title": "Determined Volunteer Rescues Lost Toddler in the Desert: ‘She may not be our child, but she could be’",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Pinal-County-Sheriffs-Office.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243838",
+          "author": "Andy Corbley",
+          "description": "American conservationists have secured protections for a truly unique-in-the-world ecosystem along the state’s Bering Sea coastline. Home to the largest concentrations of Pacific walrus found anywhere in North America, the barrier islands off the coast of the tiny northern village of Point Lay provide a critical refuge for these marine megafauna. Now ensconced within a […]\nThe post One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/one-of-a-kind-refuge-to-200000-walrus-protected-forever-in-alaska/",
+          "publishedOn": "2026-11-23T16:04:07.000Z",
+          "wordCount": 8653,
+          "title": "One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Florian-Schulz-permission-given-to-GNN-from-Conservation-Fund.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243684",
+          "author": "Gabriel Kinder",
+          "description": "JoyDrops champions awards-eligible documentary shorts about joy, a counterweight to a category often dominated by tragedy. Good News Network has partnered with JoyDrops to spotlight these films and talk with the filmmakers behind them. “Believe me, it never gets old,” Freddie Nole told GNN. “I’m serious.” Nole is talking about the moment he meets a […]\nThe post Freddie Nole Waits at the Prison Gates So No One Walks Out Alone appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/freddie-nole-waits-at-the-prison-gates-so-no-one-walks-out-alone/",
+          "publishedOn": "2026-11-23T13:35:29.000Z",
+          "wordCount": 9050,
+          "title": "Freddie Nole Waits at the Prison Gates So No One Walks Out Alone",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-Second-life-of-Freddie-Nole_Press-Image-1.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243680",
+          "author": "Gabriel Kinder",
+          "description": "Just in time for the holidays, Good News Network has teamed up with Holstee on a curated collection of gifts that celebrate living well. Shop the collection. “If you’re looking for the love of your life, stop. They’ll be waiting for you when you start doing the things you love.” That’s one line from the […]\nThe post How a T-Shirt Startup’s Manifesto Got People Everywhere Rethinking Their Lives appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/how-a-t-shirt-startups-manifesto-got-people-everywhere-rethinking-their-lives/",
+          "publishedOn": "2026-11-23T12:40:07.000Z",
+          "wordCount": 9153,
+          "title": "How a T-Shirt Startup’s Manifesto Got People Everywhere Rethinking Their Lives",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Holstee-founders-Summit-Series-2014-e1795210461563.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243834",
+          "author": "Andy Corbley",
+          "description": "The next 3 consecutive full moons will weigh in as supermoons—and the first one is set to dazzle tonight and tomorrow. The Moon’s brightest period will come at 9:40 a.m. US Eastern Time on Tuesday, but dark periods either side of this moment will still make for great viewing, with the difference in illumination being […]\nThe post First of 3 Consecutive Supermoons to Begin Tonight – Look to the East for the Beaver Moon appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/first-of-3-consecutive-supermoons-to-begin-tonight-look-to-the-east-for-the-beaver-moon/",
+          "publishedOn": "2026-11-23T12:30:42.000Z",
+          "wordCount": 8622,
+          "title": "First of 3 Consecutive Supermoons to Begin Tonight – Look to the East for the Beaver Moon",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2025/11/moon-and-supermoon-comparison.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061123/",
+          "author": "Good News Network",
+          "description": "63 years ago today, the very first episode of Doctor Who was broadcast on the BBC. An Unearthly Child, starring William Hartnell, is set amid a power struggle between warring Stone Age factions who have lost the secret of making fire after the original “companions” Ian and Barbara, find the Doctor’s time-traveling spaceship in a London junkyard. READ […]\nThe post Good News in History, November 23 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061123/",
+          "publishedOn": "2026-11-23T08:00:00.000Z",
+          "wordCount": 9149,
+          "title": "Good News in History, November 23",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/11/Unearthly_Child_2.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243808",
+          "author": "Good News Network",
+          "description": "A new thumb implant is transforming hand function for people with advanced arthritis. Traditionally, doctors remove the trapezium, a small bone at the thumb’s base To overcome “bone-on-bone contact” the new treatment that uses a “ball-and-socket” designed as an insert for repairing the trapezium. In trials, patients who received the thumb implants gained a range […]\nThe post New Method Treats Severe Thumb Arthritis With Joint Replacement – Just like a New Hip or Shoulder appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/new-way-to-treat-severe-thumb-arthritis-with-joint-replacement/",
+          "publishedOn": "2026-11-23T01:55:12.000Z",
+          "wordCount": 8728,
+          "title": "New Method Treats Severe Thumb Arthritis With Joint Replacement – Just like a New Hip or Shoulder",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/TOUCH-Thumb-transplant-RELEASED.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243788",
+          "author": "Good News Network",
+          "description": "While a little boy was fighting a deadly disease in the Children’s Hospital of New Orleans he longed for a place to go get some fresh air or distraction from his woes. Before he died, he and his family started a foundation to raise money—and five years later his wish was fulfilled. Last week, his […]\nThe post First Museum Built Inside a Children’s Hospital Fulfills Dying Boy’s Wish For Diversion During Chemo appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/the-first-museum-built-in-a-childrens-hospital-fulfills-dying-boys-wish/",
+          "publishedOn": "2026-11-22T18:41:56.000Z",
+          "wordCount": 8899,
+          "title": "First Museum Built Inside a Children’s Hospital Fulfills Dying Boy’s Wish For Diversion During Chemo",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Music-dance-stage-display-in-kids-museum-Walkers-Imaginarium-released-by-Manning-Family-Childrens.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243780",
+          "author": "Good News Network",
+          "description": "Millions of people with high blood pressure may be offered an actual cure for its root cause that would bring long-lasting relief. Doctors were stunned by the latest study of patients who took the FDA-approved drug called baxdrostat, which showed that it reversed the condition—even for years after patients stopped taking the medication. Baxdrostat (aka […]\nThe post ‘Extraordinary’ Drug May Actually Cure High Blood Pressure Caused by Hormones, And it’s FDA-Approved appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/drug-may-actually-cure-high-blood-pressure-caused-by-hormones/",
+          "publishedOn": "2026-11-22T14:58:57.000Z",
+          "wordCount": 8790,
+          "title": "‘Extraordinary’ Drug May Actually Cure High Blood Pressure Caused by Hormones, And it’s FDA-Approved",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Doctor-takes-blood-pressure-by-Vitaly-Gariev-NDOYHZ_98Rw-unsplash.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061122/",
+          "author": "Good News Network",
+          "description": "31 years ago today, Toy Story, the world’s first computer-animated film was released to critical acclaim. Made out of a small studio called Pixar which released some of the most beloved children’s films in American history, the story revolves around the life and times of a boy’s favorite cowboy action figure named Woody, who’s position […]\nThe post Good News in History, November 22 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061122/",
+          "publishedOn": "2026-11-22T08:00:00.000Z",
+          "wordCount": 9371,
+          "title": "Good News in History, November 22",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/11/Toy-Story-film-poster-mashup.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243736",
+          "author": "Good News Network",
+          "description": "The exhale from a whale’s blowhole has been captured by drones, and used to complete the genome sequencing of one of the ocean giants for the first time. Researchers from the University of St. Andrews in Scotland were part of an international team to sequence a whole genome using samples from whale breath collected by […]\nThe post Breath of a Whale Captured by Drone Allows Full Genome Sequencing Without Intrusion appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/breath-of-whale-captured-via-drone-to-complete-genome-sequence/",
+          "publishedOn": "2026-11-21T17:30:30.000Z",
+          "wordCount": 8686,
+          "title": "Breath of a Whale Captured by Drone Allows Full Genome Sequencing Without Intrusion",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Whale-spout-by-NorthCoastCetaceanSociety-via-SWNS-.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243726",
+          "author": "Good News Network",
+          "description": "A pub owner took advantage of the Christmas season, spending thousands on a festive light display to cheer up his town’s locals. Christian Ogley says this year has been particularly tough for residents in the picturesque town of Knaresborough, England, as the cost of living soared. “It has been a turbulent year for everyone in […]\nThe post Pub Owner Spends Thousands on Stunning Holiday Display–All to Cheer Up Depressed Locals appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/pub-owner-spends-thousands-on-stunning-holiday-display-all-to-cheer-up-depressed-locals/",
+          "publishedOn": "2026-11-21T15:53:53.000Z",
+          "wordCount": 8664,
+          "title": "Pub Owner Spends Thousands on Stunning Holiday Display–All to Cheer Up Depressed Locals",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Christian-Ogley-w-Christmas-lights-on-his-pub-SWNS.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243722",
+          "author": "Good News Network",
+          "description": "A one-time infusion of CRISPR gene editing therapy slashed dangerous cholesterol by 52%, with the patients still experiencing the benefit 12 months after initial treatment, and without side effects. The Cleveland Clinic in Ohio reported that their Phase 1 human trial showed a one-time infusion of a gene-editing therapy using CRISPR-Cas9 was effective and safe […]\nThe post First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection/",
+          "publishedOn": "2026-11-21T14:24:30.000Z",
+          "wordCount": 8662,
+          "title": "First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/07/DNA-strand-break-CRISPR-by-Sangharsh-Lohakare-8o_LkMpo8ug-unsplash.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243649",
+          "author": "Good News Network",
+          "description": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrology, is a syndicated weekly column appearing in over a hundred publications. He is also the author of Pronoia Is the Antidote for Paranoia: […]\nThe post Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-11-21-2026/",
+          "publishedOn": "2026-11-21T11:00:55.000Z",
+          "wordCount": 9526,
+          "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061121/",
+          "author": "Good News Network",
+          "description": "This daily column features all the good news, anniversaries and birthdays from this day in history—November 21.\nThe post Good News in History, November 21 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061121/",
+          "publishedOn": "2026-11-21T08:00:00.000Z",
+          "wordCount": 9657,
+          "title": "Good News in History, November 21",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/11/Files-pixabay.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243665",
+          "author": "Andy Corbley",
+          "description": "When a Kansas business owner suffered the theft of some $20,000 in landscaping machinery, his community raised money to replace all of it. Sonny Gallardo started a landscape company when he was just in 6th grade. The teen from Prairie Village would go door to door raking leaves after school with supplies dropped off by […]\nThe post Community Steps Up to Replace Teen Business Owner’s Stolen Landscaping Equipment appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/community-steps-up-to-replace-teen-business-owners-stolen-landscaping-equipment/",
+          "publishedOn": "2026-11-20T16:00:53.000Z",
+          "wordCount": 8669,
+          "title": "Community Steps Up to Replace Teen Business Owner’s Stolen Landscaping Equipment",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Sonny-Gallardo-on-his-first-riding-lawnmower-credit-Monica-Gallardo-via-GoFundMe.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243669",
+          "author": "Andy Corbley",
+          "description": "A father-daughter entrepreneurial duo in India have pioneered a method of paper making with rhino dung harvested by locals. Suddenly, they say, villagers who may come into conflict with rhino see them as a continual source of income, giving them a reason to protect these majestic beasts while also supporting their livelihoods. Elrhino Stationery was […]\nThe post Rhino Dung Paper Is How This Family Makes Money and Protects These Amazing Animals appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/father-daughter-business-sells-paper-and-stationery-made-from-rhino-dung/",
+          "publishedOn": "2026-11-20T14:00:46.000Z",
+          "wordCount": 8662,
+          "title": "Rhino Dung Paper Is How This Family Makes Money and Protects These Amazing Animals",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Peter-Neumann-unsplash.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243658",
+          "author": "Andy Corbley",
+          "description": "Cooking content can be extremely popular on social media, but watching Toronto-area Chef Maddy Goldberg narrate her made-from-scratch recipes, it suddenly all tastes a little sweeter. That’s because every Tuesday for years, Goldberg has been donating her time to prepare banquets for 100 people in need out of what she finds at the local food […]\nThe post Every Tuesday, This Chef Cooks for 100 People in Need Using Random Food Bank Ingredients appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/every-tuesday-this-chef-cooks-for-100-people-in-need-using-random-food-bank-ingredients/",
+          "publishedOn": "2026-11-20T12:30:29.000Z",
+          "wordCount": 8636,
+          "title": "Every Tuesday, This Chef Cooks for 100 People in Need Using Random Food Bank Ingredients",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screengrabs-@maddygoldberg-via-Instagram.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061120/",
+          "author": "Good News Network",
+          "description": "101 years ago today, Robert F. Kennedy was born. The US Senator from New York became Attorney General during his brother John Kennedy’s years in the White House—and would eventually launch his own race for president after JFK’s assassination. READ more… (1925) Many of the civil rights initiatives championed by the Kennedy Administration and its […]\nThe post Good News in History, November 20 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061120/",
+          "publishedOn": "2026-11-20T08:00:00.000Z",
+          "wordCount": 9257,
+          "title": "Good News in History, November 20",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/11/Robert-bobby-kennedy.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243574",
+          "author": "Daniel Kuhn",
+          "description": "Neighbors and total strangers rallied around an 87-year-old woman with Parkinson’s Disease named Carole, raising more than $109,000 and proving she was much less alone than she thought. All it took was one person to take the time to check on the person who lived upstairs. Carole had lived alone for years, with no family […]\nThe post She Checked on Her ‘Loud’ Upstairs Neighbor, Inspiring Strangers to Raise More Than $100,000 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/",
+          "publishedOn": "2026-11-19T16:26:23.000Z",
+          "wordCount": 9136,
+          "title": "She Checked on Her ‘Loud’ Upstairs Neighbor, Inspiring Strangers to Raise More Than $100,000",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/IMG_8105-2-e1795163509463.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243623",
+          "author": "Andy Corbley",
+          "description": "This week the Empire State Building was illuminated in gold to celebrate NASA’s Voyager 1 spacecraft passing one light-day away from Earth. It now takes the farthest man-made object from Earth 24 hours to send a signal back to NASA headquarters. “The color gold is emblematic of the gold-plated copper phonograph record that is flying […]\nThe post Empire State Building Lit Up with Gold Marks Historic Milestone of NASA’s Voyager 1 This Week appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/empire-state-building-lit-up-with-gold-to-celebrate-nasa-spacecraft-passing-one-light-day-from-earth/",
+          "publishedOn": "2026-11-19T14:00:49.000Z",
+          "wordCount": 8736,
+          "title": "Empire State Building Lit Up with Gold Marks Historic Milestone of NASA’s Voyager 1 This Week",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/NYC-at-night-Empire-State-Building-lit-up-in-gold-SWNS.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243617",
+          "author": "Andy Corbley",
+          "description": "The “sensational” discovery of a cave containing the skeletons of over 100 extinct cave bears has been revealed by local authorities. Kept secret to prevent looting, the incredible assemblage of thousands of bones will remain tucked away behind iron bars until the spring thaw when an interdisciplinary team of scientists will begin studying them. Discovered […]\nThe post Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
+          "publishedOn": "2026-11-19T12:30:10.000Z",
+          "wordCount": 8702,
+          "title": "Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-USP-Ufficio-Beni-archeologici-released-e1795074752326.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061119/",
+          "author": "Good News Network",
+          "description": "41 years ago today, US President Ronald Reagan and Soviet Union leader Mikhail Gorbachev met for the first time. The Geneva Summit in Switzerland was the first step toward a thawing of Cold War tensions, as Reagan and Gorbachev talked about all topics and got to know each other’s positions. The new relationship led to […]\nThe post Good News in History, November 19 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061119/",
+          "publishedOn": "2026-11-19T08:00:00.000Z",
+          "wordCount": 9754,
+          "title": "Good News in History, November 19",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/11/Reagan-and-Gorbachev-relax-at-geneva-summit-Reagan-library.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243596",
+          "author": "Andy Corbley",
+          "description": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley “liveforever,” this flowering succulent is a vital food source for pollinators, but also one of the most poached wild plants in the state. Not far from Silicon Valley, the […]\nThe post Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
+          "publishedOn": "2026-11-18T19:30:50.000Z",
+          "wordCount": 8616,
+          "title": "Students Fighting to Save Poached Plant Species That Only Exists Near Their Campus",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Santa-Clara-Valley-Habitat-Authority.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243590",
+          "author": "Andy Corbley",
+          "description": "The children of an elderly Chinese mother have touched the hearts of millions by painstakingly building a new staircase by hand up the side of a mountain to help her reach her home more easily. Her youngest daughter said that she remembers her mother holding their hands down the old mountain path in her childhood, […]\nThe post Siblings Build 430-Step ‘Sky Ladder’ for Their Mother Who Refuses to Live in the City appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/siblings-build-430-step-sky-ladder-for-their-mother-who-refuses-to-live-in-the-city/",
+          "publishedOn": "2026-11-18T16:30:42.000Z",
+          "wordCount": 8832,
+          "title": "Siblings Build 430-Step ‘Sky Ladder’ for Their Mother Who Refuses to Live in the City",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/86-year-old-mother-Chen-family-photo.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243594",
+          "author": "Andy Corbley",
+          "description": "Antarctic blue whales have increased in number 1,000% since 1973 when the harpoons were finally hung up for good. Growing from just 418 whales to 4,018, the superb recovery has averaged 4.5% per year. Though the International Whaling Commission banned the killing of Antarctic blue whales in 1964, illegal whaling continued until 1973. These long-lived animals—the […]\nThe post This Blue Whale Population Grew 1,000% Since the End of Antarctic Whaling appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/this-blue-whale-population-grew-1000-since-the-end-of-whaling/",
+          "publishedOn": "2026-11-18T14:00:45.000Z",
+          "wordCount": 8506,
+          "title": "This Blue Whale Population Grew 1,000% Since the End of Antarctic Whaling",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2023/06/blue-whale-NOAA-pubdomain.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243587",
+          "author": "Andy Corbley",
+          "description": "In experiments involving mice, scientists successfully eliminated an aggressive childhood brain cancer while also providing lasting protection. The scientists, from UC San Francisco, utilized a new type of immune cell therapy that activates only after entering the brain, allowing it to attack cancer while remaining inactive elsewhere in the body. When researchers introduced cancer cells […]\nThe post Scientists ‘Cure’ Deadly Brain Tumors in Every Mouse Tested with New Cancer Therapy appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/scientists-cure-deadly-brain-tumors-in-every-mouse-tested-with-new-cancer-therapy/",
+          "publishedOn": "2026-11-18T12:30:20.000Z",
+          "wordCount": 9165,
+          "title": "Scientists ‘Cure’ Deadly Brain Tumors in Every Mouse Tested with New Cancer Therapy",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Laboratory-mouse-credit-NIH-pub-domain-e1794992945692.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061118/",
+          "author": "Good News Network",
+          "description": "75 years ago today, the pioneering newsmagazine series, See It Now, was first broadcast. Running for seven years on CBS, it was created by iconic newsman Edward R. Murrow, along with CBS News President Fred Friendly. Murrow hosted the show, which won 4 Emmys and also a Peabody Award, which honors the most powerful stories […]\nThe post Good News in History, November 18 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061118/",
+          "publishedOn": "2026-11-18T08:00:00.000Z",
+          "wordCount": 9374,
+          "title": "Good News in History, November 18",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/11/Edward-R-Murrow-and-Fred-Friendly.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243564",
+          "author": "Andy Corbley",
+          "description": "Olive ridley sea turtle hatchlings saved from an approaching storm in California were released into the wild over the weekend. It was late September when a female turtle climbed out of the sea, dug a nest on the beach, deposited her clutch, and slipped back into the water leaving nothing but a small trail in […]\nThe post West Coast’s First Ever Sea Turtle Hatchlings Released into the Pacific (LOOK) appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
+          "publishedOn": "2026-11-17T19:30:43.000Z",
+          "wordCount": 8661,
+          "title": "West Coast’s First Ever Sea Turtle Hatchlings Released into the Pacific (LOOK)",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Turtle-hatchlings-rush-for-the-sea-on-Seal-Beach-credit-Robin-Riggs-Aquarium-of-the-Pacific-©.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243556",
+          "author": "Andy Corbley",
+          "description": "In early November, several exhausted Kansas families touched down in Algeria at 4:30 a.m. and were shocked at what was waiting for them. Dozens of representatives from the country’s government and hospitality sector were there, arms outstretched with flowers, happy to see them. They had come to repay a debt to the travelers—a debt of […]\nThe post Algeria Returns Kindness Shown by Kansans Who Welcomed its World Cup Team with the Trip of a Lifetime appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/algeria-returns-kindness-shown-by-kansans-who-welcomed-its-world-cup-team-with-the-trip-of-a-lifetime/",
+          "publishedOn": "2026-11-17T16:30:41.000Z",
+          "wordCount": 8850,
+          "title": "Algeria Returns Kindness Shown by Kansans Who Welcomed its World Cup Team with the Trip of a Lifetime",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screengrabs-retrieved-from-LAlgerie-fi-Kansas-City.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243528",
+          "author": "Daniel Kuhn",
+          "description": "Warren Buffett marked another Thanksgiving by converting thousands of Berkshire Hathaway shares into a charitable donation valued at about $5.5 billion.  In a short annual Thanksgiving message released with the donation, the billionaire investor and businessman wrote that the most powerful returns in life aren’t measured in stock prices. “Last Thanksgiving I wrote that kindness […]\nThe post Warren Buffett Gives Away $5.5 Billion in Thanksgiving Gift, Saying Kindness Is Priceless appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/warren-buffett-gives-away-5-5-billion-thanksgiving-gift/",
+          "publishedOn": "2026-11-17T15:55:24.000Z",
+          "wordCount": 8556,
+          "title": "Warren Buffett Gives Away $5.5 Billion in Thanksgiving Gift, Saying Kindness Is Priceless",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243552",
+          "author": "Andy Corbley",
+          "description": "The largest fleet of electric school buses in New York State is up and running in a South Bronx neighborhood where childhood asthma rates are more than twice the national average. Family-owned school bus company GVC has served schoolchildren with special needs in the Bronx for more than 30 years, and the company worked over […]\nThe post Largest Electric Bus Fleet in New York to Serve Bronx Neighborhood Elevated Asthma Rates appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/largest-electric-bus-fleet-in-new-york-to-serve-bronx-neighborhood-riddled-with-asthma/",
+          "publishedOn": "2026-11-17T14:00:28.000Z",
+          "wordCount": 8753,
+          "title": "Largest Electric Bus Fleet in New York to Serve Bronx Neighborhood Elevated Asthma Rates",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/GVCs-Michael-Townsend-scissors-still-in-hand-applauds-during-the-ribbon-cutting-ceremony-credit-Con-Edison-released.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243545",
+          "author": "Andy Corbley",
+          "description": "From a waterfall of fog to almighty storms and sunrises, the winners of the 2026 Weather Photographer of the Year competition have been announced. The competition run by the Royal Meteorological Society in the UK attracted over 5,500 entrants from around the world, with the judges’ winners selected by an international panel of experts in weather, climate, […]\nThe post A Waterfall of Fog and Lots of Lighting, These Images Won the UK’s Weather Photography Awards appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/a-waterfall-of-fog-and-almighty-storms-these-images-won-the-uks-weather-photography-awards/",
+          "publishedOn": "2026-11-17T12:30:18.000Z",
+          "wordCount": 8656,
+          "title": "A Waterfall of Fog and Lots of Lighting, These Images Won the UK’s Weather Photography Awards",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/AF333-Mares-de-niebla-Francisco-Bailon-Rodriguez-Low-res-e1794904256445.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061117/",
+          "author": "Good News Network",
+          "description": "56 years ago today, a patent on the first computer mouse was presented to the engineer and inventor Douglas Engelbart. He became an internet and computer pioneer at the Stanford Research Institute spearheading the creation of not only the computer mouse, but the development of hypertext, networked computers, and early graphical user interfaces. Using his […]\nThe post Good News in History, November 17 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061117/",
+          "publishedOn": "2026-11-17T08:00:00.000Z",
+          "wordCount": 9829,
+          "title": "Good News in History, November 17",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/11/first-computer-mouse-SRI-International-cc-inventor-Douglas-C.-Engelbart-by-Alex-Handy-cc.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=243520",
+          "author": "Andy Corbley",
+          "description": "From the sun-soaked plains of Parma comes the story of an Italian farmer who accidentally brought on a Biblical resurrection with very modern implications for our food system. Claudio Grossi doubted whether the shriveled wheat seeds he found in his attic would grow into anything. Grossi threw the seeds into a pile of manure, curious […]\nThe post Farmer Finds Unknown Seeds in His Attic – and Grows an Ancient ‘Miracle’ Grain appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/farmer-finds-unknown-seeds-in-his-attic-and-grows-an-ancient-miracle-grain/",
+          "publishedOn": "2026-11-16T19:30:28.000Z",
+          "wordCount": 8843,
+          "title": "Farmer Finds Unknown Seeds in His Attic – and Grows an Ancient ‘Miracle’ Grain",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-ripe-ear-of-Triticum-turgidum-with-its-characteristic-varied-coloration-credit-CC-3.0.-BY-SA-Sten-Porse.jpg"
         }
       ]
     },
@@ -2928,6 +3849,16 @@
       "feedUrl": "https://reactormag.com/feed/",
       "siteUrl": "https://reactormag.com/",
       "articles": [
+        {
+          "id": "https://reactormag.com/?p=864921",
+          "author": "Vanessa Armstrong",
+          "description": "Vanessa Armstrong reviews the first installment in a brand new duology by Becky Chambers.\nThe post Of Space, Time, and Love: <i>As You Wake, Break the Shell</i> by Becky Chambers appeared first on Reactor.",
+          "link": "https://reactormag.com/book-review-as-you-wake-break-the-shell-by-becky-chambers/",
+          "publishedOn": "2026-12-14T20:00:00.000Z",
+          "wordCount": 4533,
+          "title": "Of Space, Time, and Love: As You Wake, Break the Shell by Becky Chambers",
+          "imageUrl": "https://reactormag.com/wp-content/uploads/2026/12/review-As-You-Wake-Break-the-Shell.png"
+        },
         {
           "id": "https://reactormag.com/?p=865107",
           "author": "Vanessa Armstrong",
