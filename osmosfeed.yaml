@@ -8,8 +8,7 @@ sources:
   - href: https://fashionista.com/.rss/excerpt/
   - href: https://robbreport.com/feed/
   - href: https://www.vogue.com/feed/rss
-  - href: https://moxiskates.com/blogs/news.atom
-  - href: https://www.chuffedskates.com/blogs/news.atom
+  - href: "https://news.google.com/rss/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en"
   - href: https://pianodao.com/feed/
   - href: https://blog.closetcorepatterns.com/feed/
   - href: https://so-sew-easy.com/feed/
