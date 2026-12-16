@@ -6,6 +6,76 @@
       "siteUrl": "https://www.sciencedaily.com/news/top/",
       "articles": [
         {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+          "author": null,
+          "description": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age. The findings challenge long-held assumptions about early human innovation and suggest that difficult conditions may have sparked remarkable bursts of creativity.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+          "publishedOn": "2026-12-16T12:38:32.000Z",
+          "wordCount": 2384,
+          "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/crystals-in-bone.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+          "author": null,
+          "description": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their ink: lead. The Herculaneum scrolls were transformed into brittle, carbonized objects by the intense volcanic heat, making many impossible to physically open without destroying them.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+          "publishedOn": "2026-12-16T12:15:43.000Z",
+          "wordCount": 1828,
+          "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/carbonized-papyrus-scroll.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+          "author": null,
+          "description": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes. Combining data from both telescopes could reveal some of the deepest secrets of our galaxy.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+          "publishedOn": "2026-12-16T12:03:20.000Z",
+          "wordCount": 1913,
+          "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/hubble-galactic-bulge.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+          "author": null,
+          "description": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery of six missing pages reveals his conflicting loyalties and offers a fascinating glimpse into clandestine efforts to preserve religious knowledge during the Tudor era.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+          "publishedOn": "2026-12-16T11:41:05.000Z",
+          "wordCount": 2791,
+          "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/manuscript-keep-fragment-sir-john-gage.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+          "author": null,
+          "description": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The discovery could help scientists turn bacteria’s own need to feed against them.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+          "publishedOn": "2026-12-16T11:12:40.000Z",
+          "wordCount": 1774,
+          "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/bacteria-self-destruct-antibiotic.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+          "author": null,
+          "description": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium signals inside glioma cells, inhibitory neurons effectively dampen the molecular machinery that drives tumor growth.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+          "publishedOn": "2026-12-16T03:15:28.000Z",
+          "wordCount": 1900,
+          "title": "Scientists discover the brain’s secret weapon against cancer",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/brain-cancer-tumor-blood-vessels.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+          "author": null,
+          "description": "NASA’s Roman Space Telescope has demonstrated an extraordinary ability to block more than 99.9999% of a star’s light, potentially revealing distant planets previously impossible to photograph. The breakthrough lays the foundation for future missions that could capture images of Earth-like worlds and search for signs of alien life.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261212012812.htm",
+          "publishedOn": "2026-12-16T00:19:24.000Z",
+          "wordCount": 2551,
+          "title": "NASA’s Roman Space Telescope “turns off” a star in stunning technological breakthrough",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/roman-beta-carina.webp"
+        },
+        {
           "id": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
           "author": null,
           "description": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to become giants.",
@@ -693,6 +763,56 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://www.nasa.gov/?p=1073631",
+          "author": "Bo Black",
+          "description": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
+          "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+          "publishedOn": "2026-12-16T13:16:11.000Z",
+          "wordCount": 4532,
+          "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg"
+        },
+        {
+          "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+          "author": null,
+          "description": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
+          "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+          "publishedOn": "2026-12-16T13:06:22.000Z",
+          "wordCount": 3148,
+          "title": "NASA’s Hubble Catches an Exploding Star",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&h=452&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. LBN 777: […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+          "publishedOn": "2026-12-16T05:05:00.000Z",
+          "wordCount": 3025,
+          "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=763&h=1024&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+          "author": null,
+          "description": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+          "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+          "publishedOn": "2026-12-16T05:01:00.000Z",
+          "wordCount": 3812,
+          "title": "Aqua Satellite Eyes Punjab Fires",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/aqua-satellite-eyes-punjab-fires/indiacropburning_amo_20261108_th.jpg?w=720&h=480&fit=clip"
+        },
+        {
+          "id": "https://www.nasa.gov/?p=1073538",
+          "author": "Sumer Loggins",
+          "description": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.   The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who […]",
+          "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
+          "publishedOn": "2026-12-16T00:30:35.000Z",
+          "wordCount": 5701,
+          "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/img-5127.jpeg"
+        },
+        {
           "id": "https://www.nasa.gov/?post_type=press-release&p=1073499",
           "author": "Lauren E. Low",
           "description": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations. […]",
@@ -869,6 +989,106 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
+          "author": null,
+          "description": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s members-only pricing [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
+          "publishedOn": "2026-12-16T15:09:30.000Z",
+          "wordCount": 4807,
+          "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Legend-of-Zelda-Ocarina-Switch2-roundup.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+          "author": null,
+          "description": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at retail. However, the reports didn't specify what [&#8230;]",
+          "link": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
+          "publishedOn": "2026-12-16T14:59:53.000Z",
+          "wordCount": 3359,
+          "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK083_NVIDIA_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
+          "author": null,
+          "description": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture. The Razr Flex features a 6.92-inch foldable AMOLED display with a resolution [&#8230;]",
+          "link": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
+          "publishedOn": "2026-12-16T14:30:39.000Z",
+          "wordCount": 3814,
+          "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/razrflex.jpg?quality=90&strip=all&crop=0,10.775071126749,100,78.449857746503"
+        },
+        {
+          "id": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+          "author": null,
+          "description": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind in the US. For several years, delivery robots have been confined to isolated, geofenced neighborhood zones and [&#8230;]",
+          "link": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
+          "publishedOn": "2026-12-16T14:00:00.000Z",
+          "wordCount": 5569,
+          "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/robot-jersey-03-medium.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
+          "author": null,
+          "description": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199. The Playdate, after being out of stock for months, is also available to buy again in [&#8230;]",
+          "link": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
+          "publishedOn": "2026-12-16T14:00:00.000Z",
+          "wordCount": 5269,
+          "title": "Playdate is getting a $30 price cut",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/vpavic_220415_5149_0080.jpg.webp?quality=90&strip=all&crop=0%2C18.820235667052%2C100%2C62.359528665896&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+          "author": null,
+          "description": "The first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year. As part of the agreement, Meta will significantly limit how teens can use its platforms. Beginning Wednesday, children on Instagram and [&#8230;]",
+          "link": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
+          "publishedOn": "2026-12-16T13:30:00.000Z",
+          "wordCount": 5963,
+          "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257903_ICE_child_safety_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "author": null,
+          "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "publishedOn": "2026-12-16T13:13:06.000Z",
+          "wordCount": 4256,
+          "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+          "author": null,
+          "description": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week, Siri AI is finally on the HomePod Mini 2, and the unofficial tagline of Apple's smart speaker may be [&#8230;]",
+          "link": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+          "publishedOn": "2026-12-16T13:00:00.000Z",
+          "wordCount": 11661,
+          "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7134.jpeg?quality=90&strip=all&crop=0%2C21.465968586387%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "author": null,
+          "description": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "publishedOn": "2026-12-16T13:00:00.000Z",
+          "wordCount": 9159,
+          "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
+          "author": null,
+          "description": "Post-credits scenes and stingers are an integral part of the Marvel cinematic experience, but that's about to change with Avengers: Doomsday. Citing confirmation from a Disney representative, IGN reports that Avengers: Doomsday's post-credits scene will only be shown in Infinity Vision screenings of the film - a format limited to around 5,500 screens as of [&#8230;]",
+          "link": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
+          "publishedOn": "2026-12-16T12:50:16.000Z",
+          "wordCount": 3989,
+          "title": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Avengers_TrailerPull.jpg?quality=90&strip=all&crop=9.9320023148148%2C0%2C80.13599537037%2C100&w=1200"
+        },
         {
           "id": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
           "author": null,
@@ -1076,6 +1296,26 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3199471",
+          "author": "Ivan Mehta",
+          "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+          "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+          "publishedOn": "2026-12-16T14:00:00.000Z",
+          "wordCount": 3278,
+          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3198325",
+          "author": "Jagmeet Singh",
+          "description": "Muse app will be available only on iOS in India at launch",
+          "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "publishedOn": "2026-12-16T03:42:00.000Z",
+          "wordCount": 3736,
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+        },
         {
           "id": "https://techcrunch.com/?p=3199338",
           "author": "Sarah Perez",
@@ -1423,6 +1663,51 @@
       "feedUrl": "https://fashionista.com/.rss/excerpt/",
       "siteUrl": "https://fashionista.com",
       "articles": [
+        {
+          "id": "https://fashionista.com/2026/12/shani-darden-facialist-skin-care-tips-interview",
+          "author": "Steph Saltzman",
+          "description": "For \"Fashionista Face It,\" the celeb esthetician shared which at-home beauty devices are \"terrible for your skin,\" the one part of your beauty routine you \"don't need to spend a ton of money on\" and more.",
+          "link": "https://fashionista.com/2026/12/shani-darden-facialist-skin-care-tips-interview",
+          "publishedOn": "2026-12-16T13:30:00.000Z",
+          "wordCount": null,
+          "title": "Shani Darden Wants You to Stop Getting All Your Skin-Care Advice From TikTok",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwNDQz/shani-darden.jpg?profile=rss&x=47&y=32",
+            "length": "374691",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwNDQz/shani-darden.jpg?profile=rss&x=47&y=32"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/creative-director-changes-resale-impact-strategy-2",
+          "author": "Janelle Sessoms",
+          "description": "Experts explain how new design hires impact the secondhand market, from announcement to runway debut to market.",
+          "link": "https://fashionista.com/2026/12/creative-director-changes-resale-impact-strategy-2",
+          "publishedOn": "2026-12-16T13:15:00.000Z",
+          "wordCount": null,
+          "title": "What Fashion's Creative Director Switch-Ups Mean for Luxury Resale (Best of 2026)",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwNDAz/resale.png?profile=rss",
+            "length": "3013371",
+            "type": "image/png"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwNDAz/resale.png?profile=rss"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/ani-hadjinian-pov-beauty-ceo-interview",
+          "author": "Catie Pusateri",
+          "description": "Watch Ani Hadjinian discuss teaming up with influencer Mikayla Nogueira and launching the skin prep-centric beauty brand on The Fashionista Network.",
+          "link": "https://fashionista.com/2026/12/ani-hadjinian-pov-beauty-ceo-interview",
+          "publishedOn": "2026-12-16T13:00:00.000Z",
+          "wordCount": null,
+          "title": "POV Beauty's CEO on Entering Sephora While Closing Its $15 Million Series A Round",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwMTg0/ani-hadjinian_headshot-3-crop.jpg?profile=rss",
+            "length": "3150988",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwMTg0/ani-hadjinian_headshot-3-crop.jpg?profile=rss"
+        },
         {
           "id": "https://fashionista.com/2026/12/chillhouse-is-hiring-a-freelance-junior-graphic-designer",
           "author": "Winnie Liu",
@@ -2301,6 +2586,36 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238912878&preview=true&preview_id=1238912878",
+          "author": "Wendy Bowman",
+          "description": "Designer Montana Labelle and architect Brendan Tadler reimagined their North Fork retreat, adding Venetian plaster and a dusty-rose den.",
+          "link": "https://robbreport.com/shelter/celebrity-homes/labelle-tadler-house-long-island-new-york-1238912878/",
+          "publishedOn": "2026-12-16T14:30:00.000Z",
+          "wordCount": 8955,
+          "title": "This 1940s Long Island Cottage Has Been Transformed Into a Chic Coastal Sanctuary",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/New16East_NY_FI.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238899620",
+          "author": "Robb Report Studio",
+          "description": "In a lagoon-side church in his hometown of Venice, the Italian jeweler Roberto Coin unveils Meraviglia, his largest high jewelry showcase yet, a blaze of color and craft.",
+          "link": "https://robbreport.com/partners/roberto-coin-study-wonder-1238899620/",
+          "publishedOn": "2026-12-16T14:00:00.000Z",
+          "wordCount": 8462,
+          "title": "A Study in Wonder",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Gala-Dinner-05.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238914554&preview=true&preview_id=1238914554",
+          "author": "Jonny Lieberman",
+          "description": "The 1,019 hp Porsche Taycan Turbo GT Weissach, fit with a custom Manthey kit, clocked the fastest E.V. lap at the track earlier this year.",
+          "link": "https://robbreport.com/motors/cars/drive-porsche-taycan-turbo-gt-weissach-manthey-1238914554/",
+          "publishedOn": "2026-12-16T13:00:00.000Z",
+          "wordCount": 9130,
+          "title": "We Drove the Manthey-Modified Porsche Taycan at the Nürburgring",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Porsche-Taycan-Turbo-GT-Weissach-Manthey-kit-2.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238913536&preview=true&preview_id=1238913536",
           "author": "Abby Montanez",
           "description": "Built for Charles Urso, the founder of Marble of the World, the Sea Ranch Lakes home has more than 100 feet of water frontage.",
@@ -2507,6 +2822,156 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b003f42186e564169557c04",
+          "author": null,
+          "description": "Max Mara Pre-Fall 2027 collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/max-mara",
+          "publishedOn": "2026-12-16T15:20:15.000Z",
+          "wordCount": 27719,
+          "title": "Max Mara Pre-Fall 2027",
+          "imageUrl": "https://assets.vogue.com/photos/6b21543a9759dd7edeb584e9/16:9/pass/00001-max-mara-pre-fall-2027-credit-brand.jpg"
+        },
+        {
+          "id": "6ae091fa13cf3d6b57b8a51e",
+          "author": null,
+          "description": "TWP Pre-Fall 2027 collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/twp",
+          "publishedOn": "2026-12-16T15:20:15.000Z",
+          "wordCount": 22202,
+          "title": "TWP Pre-Fall 2027",
+          "imageUrl": "https://assets.vogue.com/photos/6b22578cad22e6ecd8520274/16:9/pass/00001-twp-pre-fall-2027-credit-brand.jpg"
+        },
+        {
+          "id": "6b21286bb167175b2695549f",
+          "author": "PhotoVogue",
+          "description": "Rachele Daminelli travels through Andean communities to meet the women keeping weaving traditions alive, documenting the deep-rooted connection to the land that their craft carries.",
+          "link": "https://www.vogue.com/article/cosmovision-andina-by-rachele-daminelli",
+          "publishedOn": "2026-12-16T14:00:00.000Z",
+          "wordCount": 23664,
+          "title": "Cosmovisión Andina by Rachele Daminelli",
+          "imageUrl": "https://assets.vogue.com/photos/6b226bf730a8bef3e7f94930/16:9/w_1280,c_limit/01_.jpg"
+        },
+        {
+          "id": "6b2148a59759264c6ea0f4d5",
+          "author": "Erika Owen",
+          "description": "Ahead of your trip to see the Northern Lights, book an Airbnb in Iceland to set the scene for a cozy stay—here, six favorites.",
+          "link": "https://www.vogue.com/article/airbnbs-in-iceland",
+          "publishedOn": "2026-12-16T11:00:00.000Z",
+          "wordCount": 29062,
+          "title": "Want to See the Northern Lights Up Close? 6 Airbnbs in Iceland to Book Now",
+          "imageUrl": "https://assets.vogue.com/photos/6b21775a8cbc963cdb2df2d7/16:9/w_1280,c_limit/C5CEA7B1-88BE-401E-9D3A-4D9CA1F793EA-0AE87364-8ECD-4B16-97E4-B6998E3FB0CC.JPG"
+        },
+        {
+          "id": "64beb49339bae0764bdec377",
+          "author": "Anny Choi, Alexis Ventura, Corinne Pierre-Louis",
+          "description": "Shop the fashion girl-approved wedding brands crafting bridal styles that are a far cry from your traditional gown and veil.",
+          "link": "https://www.vogue.com/article/fashion-girl-wedding-brands",
+          "publishedOn": "2026-12-16T11:00:00.000Z",
+          "wordCount": 37723,
+          "title": "23 Fashion Girl-Approved Wedding Brands to Shop for Your Big Day",
+          "imageUrl": "https://assets.vogue.com/photos/6a272de4c6e64bcdf5b54599/16:9/w_1280,c_limit/unnamed%20(4)%20copy.jpg"
+        },
+        {
+          "id": "6b1ffafa392ad9de8c08832e",
+          "author": "Joan Kennedy",
+          "description": "Shoppers are having fun with fashion again—while still being extra discerning about prices.",
+          "link": "https://www.vogue.com/article/what-people-really-bought-in-2026-according-to-independent-boutiques-across-the-us",
+          "publishedOn": "2026-12-16T11:00:00.000Z",
+          "wordCount": 35943,
+          "title": "What People Really Bought in 2026, According to Independent Boutiques Across the US",
+          "imageUrl": "https://assets.vogue.com/photos/6b215e8c6af4e39c4ce9698a/16:9/w_1280,c_limit/Joan.jpg"
+        },
+        {
+          "id": "69440c1089c09bcd3e596faa",
+          "author": "Michaela Trimble",
+          "description": "Discover unique winter solstice rituals—from a deconstructed Bûche de Noël dessert to a winter solstice pajama party—that honor the longest night of the year.",
+          "link": "https://www.vogue.com/article/winter-solstice-rituals",
+          "publishedOn": "2026-12-16T10:58:47.000Z",
+          "wordCount": 31729,
+          "title": "12 Winter Solstice Rituals for an Intentional Celebration",
+          "imageUrl": "https://assets.vogue.com/photos/69440de76c9baa3afc0b04ff/16:9/w_1280,c_limit/VO1021_Glamping_05.jpeg"
+        },
+        {
+          "id": "6b225f8827a09a6dac778a68",
+          "author": "Valerie Specht",
+          "description": "A very glamorous pair, Heidi Klum and Lou Samuel stepped out for an evening at the “Avengers: Doomsday” world premiere.",
+          "link": "https://www.vogue.com/article/heidi-klum-and-lou-samuel-mother-daughter-monochrome-festive-dressing-2026-12-16",
+          "publishedOn": "2026-12-16T10:13:07.000Z",
+          "wordCount": 25538,
+          "title": "Heidi Klum and Lou Samuel Do Mother-Daughter Monochrome Dressing With a Festive Twist",
+          "imageUrl": "https://assets.vogue.com/photos/6b225f8754d3c1c11453c075/16:9/w_1280,c_limit/2309954569"
+        },
+        {
+          "id": "6b225f68d431e2a0901b8071",
+          "author": "Daniel Rodgers",
+          "description": "The heritage checks, the Hunter wellies, the scampering dogs… There’s something quite Kate Middleton on Christmas morning about Kate Moss’s latest look.",
+          "link": "https://www.vogue.com/article/kate-moss-enters-her-kate-middleton-era-2026-12-16",
+          "publishedOn": "2026-12-16T10:01:14.000Z",
+          "wordCount": 25692,
+          "title": "Kate Moss Enters Her Kate Middleton Era",
+          "imageUrl": "https://assets.vogue.com/photos/6b225f67efe5f3fe0f3407fa/16:9/w_1280,c_limit/KATE_MOSS_WEARS_HUNTER_1.png"
+        },
+        {
+          "id": "6b225dac54d3c1c11453c041",
+          "author": "Laure Guilbault",
+          "description": "The Roman house “categorically” denies rumors of Michele’s exit and said its next couture show will be in July, instead of January.",
+          "link": "https://www.vogue.com/article/alessandro-michele-is-not-leaving-valentino-his-next-couture-show-for-the-brand-will-be-in-july",
+          "publishedOn": "2026-12-16T09:50:40.000Z",
+          "wordCount": 23335,
+          "title": "Alessandro Michele Is Not Leaving Valentino. His Next Couture Show for the Brand Will Be in July",
+          "imageUrl": "https://assets.vogue.com/photos/6b2260647f107b1f27c8d431/16:9/w_1280,c_limit/befunky_2026-11-3_9-52-51.jpg"
+        },
+        {
+          "id": "6b225ad68cbc963cdb2e142e",
+          "author": "Anna Cafolla",
+          "description": "Actor and beauty founder Jennifer Lawrence gets candid with Kim Kardashian on the increasingly forensic examination of women’s faces online.",
+          "link": "https://www.vogue.com/article/jennifer-lawrence-upper-bleph-rumors-2026-12-16",
+          "publishedOn": "2026-12-16T09:46:53.000Z",
+          "wordCount": 27174,
+          "title": "No, Jennifer Lawrence Hasn’t Had the Internet’s Most Obsessed-Over Cosmetic Procedure",
+          "imageUrl": "https://assets.vogue.com/photos/6b225d63d431e2a0901b8021/16:9/w_1280,c_limit/2305446707"
+        },
+        {
+          "id": "6b2254c745b7854c7903a423",
+          "author": "Anna Cafolla",
+          "description": "Taking several more inches off her strawberry blonde hair, Billie Eilish joins the likes of Zendaya and Kristen Stewart in the bixie brigade.",
+          "link": "https://www.vogue.com/article/billie-eilish-graduates-from-bob-to-bixie-2026-12-16",
+          "publishedOn": "2026-12-16T09:32:26.000Z",
+          "wordCount": 26486,
+          "title": "Shorter Than Ever! Billie Eilish Graduates From Bob to Bixie",
+          "imageUrl": "https://assets.vogue.com/photos/6b225a36e0e3c621b78b8913/16:9/w_1280,c_limit/2274331952"
+        },
+        {
+          "id": "6b216d7791aa2db994e0b10e",
+          "author": "Madeleine Schulz",
+          "description": "Fifteen of fashion’s buzziest and busiest new talents break down their biggest business lessons from 2026.",
+          "link": "https://www.vogue.com/article/fashions-biggest-business-lessons-of-2026",
+          "publishedOn": "2026-12-16T05:30:00.000Z",
+          "wordCount": 34475,
+          "title": "Fashion’s Biggest Business Lessons of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b21805c655d79366ac93e6f/16:9/w_1280,c_limit/-social-link.jpg"
+        },
+        {
+          "id": "6b214b62c4a1f737769be83f",
+          "author": "Natalie Hammond",
+          "description": "This year’s super El Niño is causing weird weather all over the world, including an abnormally warm winter in parts of the US. It’s another sign that brands need to rethink seasons in the era of climate change.",
+          "link": "https://www.vogue.com/article/will-this-be-the-winter-we-dont-need-a-coat",
+          "publishedOn": "2026-12-16T05:30:00.000Z",
+          "wordCount": 27181,
+          "title": "Will This Be the Winter We Don’t Need a Coat?",
+          "imageUrl": "https://assets.vogue.com/photos/6b218f2fbc974c23078995fe/16:9/w_1280,c_limit/-social-link%20-%202026-12-15T190401.939.jpg"
+        },
+        {
+          "id": "6b1b109c0f564d2c9e1fd44e",
+          "author": "Anna Cafolla",
+          "description": "No candy canes, fir trees, or miniature reindeer were involved in the making of these Christmas-time manicures.",
+          "link": "https://www.vogue.com/article/subtle-holiday-nails",
+          "publishedOn": "2026-12-16T02:18:06.000Z",
+          "wordCount": 27473,
+          "title": "Festive...ish! Holiday Nails for People Who Hate Holiday Nails",
+          "imageUrl": "https://assets.vogue.com/photos/6972962263bbc196a886d06d/16:9/w_1280,c_limit/Tory%20Burch%20bks%20F24%20046.jpg"
+        },
         {
           "id": "6ae091388adb3b18e90a5fa7",
           "author": null,
@@ -3075,6 +3540,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMiVkFVX3lxTFBwb1ZPdDNKOHZxNlFRS3JUZ0Z0b2g1Q2JkbjR1VkxtTzFual9nX1pGQUwwRDh0VzVFMGZVVEFlMTdyRXEycUFJN19iRkQtUlBXUXBzMlhn",
+          "author": null,
+          "description": "K R Saketh bags two gold medals at national roller-skating meet  Telangana Today",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwb1ZPdDNKOHZxNlFRS3JUZ0Z0b2g1Q2JkbjR1VkxtTzFual9nX1pGQUwwRDh0VzVFMGZVVEFlMTdyRXEycUFJN19iRkQtUlBXUXBzMlhn?oc=5",
+          "publishedOn": "2026-12-16T14:48:49.000Z",
+          "wordCount": 12706,
+          "title": "K R Saketh bags two gold medals at national roller-skating meet - Telangana Today",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMitwFBVV95cUxQTzVka19DdTR5d0hrWVdCS1pDN3B1UkRob1c1R3VBN0F1TExoLThFbmFuMEtjM196ZXV0SlZCQjljbGJvT0ZCek5SeGFQODFxZ3RYUENJemZmVE5neGg4NjBKajdveS1hTDByaVdscURJLU1DdmlUcm83YmlUM0VPUkZ4djBWT1gzTW9DaUljbUVISk9EMjM1a29Wajd4ZzhTZXdTaVpld3l2THA1MGhOcnlyNFhmazg",
           "author": null,
           "description": "Huntingdon County Community Center ends roller skating, citing safety & less participation  WATM",
@@ -3082,6 +3557,26 @@
           "publishedOn": "2026-12-15T23:25:55.000Z",
           "wordCount": 12704,
           "title": "Huntingdon County Community Center ends roller skating, citing safety & less participation - WATM",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMiuAFBVV95cUxOVWV0MWdwZjZCcjN0aXlMSW5lLXB3aFVhRmh6N2QzdDRMMkZoOUZlQlRuek5vWE1hUVFMSVA4MDUtN1M4MWxKcTU5eFZvNC13ZDh5ZFdIdGZidVNFSW81bkVybXA3MkVMYlF0WWZta0x0bG8takdIb2V4MFhuUzZEdWJuN1FQVE1wTE9ZQUpsRTJ0a0w2dHpZRVlQTGNST3NhUjFqdHo0UVgzS2xORWoxNmFQOHB2UTQ5",
+          "author": null,
+          "description": "Huntingdon County Community Center ends roller skating, citing safety & less participation  WJAC",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVWV0MWdwZjZCcjN0aXlMSW5lLXB3aFVhRmh6N2QzdDRMMkZoOUZlQlRuek5vWE1hUVFMSVA4MDUtN1M4MWxKcTU5eFZvNC13ZDh5ZFdIdGZidVNFSW81bkVybXA3MkVMYlF0WWZta0x0bG8takdIb2V4MFhuUzZEdWJuN1FQVE1wTE9ZQUpsRTJ0a0w2dHpZRVlQTGNST3NhUjFqdHo0UVgzS2xORWoxNmFQOHB2UTQ5?oc=5",
+          "publishedOn": "2026-12-15T23:24:14.000Z",
+          "wordCount": 12706,
+          "title": "Huntingdon County Community Center ends roller skating, citing safety & less participation - WJAC",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMitAFBVV95cUxPNkhzVDdPalVOSk0yNU1sbWpvclMyQmRTdjBqN1pDSFJ3ejF4bU5EUHBFS09tYUZOMFhydVRxRExxQ1VVX3doSTJJQVo0UVdxSDdBNW9rX2J4S29VY3BaQ1pNTkM2X1haOFMySTVUd2hRLW1BMHJBQWRPSmI2MmZ0dUFnU1NuRGU4bVRMRVhvN1pUUTIzTjhYR2FybEJYLV9OZl9QTUhpY2U2aGllN0xFd2JMWTjSAboBQVVfeXFMTjVjMG1nODNjTWhsVGZwQXRxYkU0a2F5N1QwaVdaam5KcXZTNF95b2h1MG1jNGdOU255b3hTTUVoNkJEclJSdXEtRTNLNU93ZF94Z0pjNUZXU1pTdzU2b0szajI3WUgyVXhSaHNrTFNrb2pVUjhGX0hTTHB3a3BvMGpITl9UeExpYjVmMllLTnFwbWJOVkNsQXUwLXNPRU9rWFRZUUs0UnkzdGdFZTRLTE9JOHppb2RLaHpn",
+          "author": null,
+          "description": "The final lap: Huntingdon Community Center ends generations of roller skating  WTAJ",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNkhzVDdPalVOSk0yNU1sbWpvclMyQmRTdjBqN1pDSFJ3ejF4bU5EUHBFS09tYUZOMFhydVRxRExxQ1VVX3doSTJJQVo0UVdxSDdBNW9rX2J4S29VY3BaQ1pNTkM2X1haOFMySTVUd2hRLW1BMHJBQWRPSmI2MmZ0dUFnU1NuRGU4bVRMRVhvN1pUUTIzTjhYR2FybEJYLV9OZl9QTUhpY2U2aGllN0xFd2JMWTjSAboBQVVfeXFMTjVjMG1nODNjTWhsVGZwQXRxYkU0a2F5N1QwaVdaam5KcXZTNF95b2h1MG1jNGdOU255b3hTTUVoNkJEclJSdXEtRTNLNU93ZF94Z0pjNUZXU1pTdzU2b0szajI3WUgyVXhSaHNrTFNrb2pVUjhGX0hTTHB3a3BvMGpITl9UeExpYjVmMllLTnFwbWJOVkNsQXUwLXNPRU9rWFRZUUs0UnkzdGdFZTRLTE9JOHppb2RLaHpn?oc=5",
+          "publishedOn": "2026-12-15T23:13:00.000Z",
+          "wordCount": 12706,
+          "title": "The final lap: Huntingdon Community Center ends generations of roller skating - WTAJ",
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         {
@@ -3476,6 +3971,21 @@
       "siteUrl": "https://so-sew-easy.com/",
       "articles": [
         {
+          "id": "https://so-sew-easy.com/?p=84931",
+          "author": "Mayra Cecilia",
+          "description": "What is chiffon? It is the fabric that makes a scarf float and a sleeve blur, and it is also the fabric that has made more than one good sewist put the machine away for the afternoon. I have sewn a fair amount of it, some beautifully and some very …  Continue reading →",
+          "link": "https://so-sew-easy.com/what-is-chiffon-fabric-guide/",
+          "publishedOn": "2026-12-16T15:00:00.000Z",
+          "wordCount": 6463,
+          "title": "What Is Chiffon: The Slippery Sheer And How To Sew It",
+          "enclosure": {
+            "url": "https://so-sew-easy.com/wp-content/uploads/2026/09/sse-hero-what-is-chiffon-2026-09-03-500x263.jpg",
+            "length": "659047",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2026/09/sse-hero-what-is-chiffon-2026-09-03-500x263.jpg"
+        },
+        {
           "id": "https://so-sew-easy.com/?p=6891",
           "author": "So Sew Easy",
           "description": "This is a free padded wine bag pattern: a lined, fleece-padded drawstring bag with a boxed bottom that stands up on its own, sized for a standard bottle of wine or spirits. Six rectangles, 1/2 inch seams, two casings and a pair of ribbons, and it is done in under …  Continue reading →",
@@ -3632,6 +4142,16 @@
       "feedUrl": "https://www.themarginalian.org/feed/",
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
+        {
+          "id": "https://www.themarginalian.org/?p=88585",
+          "author": "Maria Popova",
+          "description": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side. We don’t choose what transforms us. We almost never know we are undergoing a fundamental change, until we see the stranger in the rearview mirror. True transformation is therefore the supreme act of unselfing. It cannot be willed, for the will is the servant of the self. It cannot be forestalled, for it has a will of… read article",
+          "link": "https://www.themarginalian.org/2026/12/15/dragonfly/",
+          "publishedOn": "2026-12-16T00:27:14.000Z",
+          "wordCount": 2348,
+          "title": "How to Be a Dragonfly: Notes on Living Through Transformation",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/dragonflies_themarginalian1.jpg?fit=1200%2C630&ssl=1"
+        },
         {
           "id": "https://www.themarginalian.org/?p=86557",
           "author": "Maria Popova",
@@ -4033,6 +4553,36 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=244899",
+          "author": "Andy Corbley",
+          "description": "Childhood food allergy rates have decreased by almost one-third in Australia following changes to infant feeding guidelines a decade ago. Those guidelines recommended introducing common allergenic foods, such as peanut and egg, within the first year of life. “For many years, families were advised to delay giving babies foods such as peanut and egg until […]\nThe post Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+          "publishedOn": "2026-12-16T14:00:25.000Z",
+          "wordCount": 8843,
+          "title": "Food Allergy Rates Have Fallen by One-Third 10 Years After New Infant Guidelines",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jess-and-her-baby-Elsie-who-has-benefited-from-the-new-infant-feeding-guidelines-credit-MCRI.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=244892",
+          "author": "Andy Corbley",
+          "description": "A former outback ranch teeming with endangered wildlife is set to be turned into a vast wildlife sanctuary. The conversion was made possible thanks to the largest sum of money ever donated by a UK philanthropist to an Australian conservation project, highlighting not only the importance of the ranch to the surrounding ecosystem, but an […]\nThe post Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
+          "publishedOn": "2026-12-16T12:30:31.000Z",
+          "wordCount": 8870,
+          "title": "Australian Outback Ranch to Become Vast Wildlife Sanctuary After UK-Based Family’s Donation",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wooleen-stations-wetlands-are-a-haven-for-birds-credit-Brad-Leue-AWC-released-e1797425465965.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061216/",
+          "author": "Good News Network",
+          "description": "1,493 years ago today, Emperor Justinian I of Byzantium, did Europe’s posterity a great favor and ordered the compiling of all Roman juridical writings from the beginning of the Empire into 50 books. Preserved to this day thanks to monastic manuscripts and called the Digest or Pandects, it is simply one of Humanity’s most extraordinary […]\nThe post Good News in History, December 16 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061216/",
+          "publishedOn": "2026-12-16T08:00:00.000Z",
+          "wordCount": 9877,
+          "title": "Good News in History, December 16",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/A-section-of-the-Digest-contained-in-the-Littera-Fiorentina-pub-domain.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=244845",
           "author": "Daniel Kuhn",
@@ -5092,16 +5642,6 @@
           "wordCount": 9829,
           "title": "Good News in History, November 17",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/11/first-computer-mouse-SRI-International-cc-inventor-Douglas-C.-Engelbart-by-Alex-Handy-cc.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243520",
-          "author": "Andy Corbley",
-          "description": "From the sun-soaked plains of Parma comes the story of an Italian farmer who accidentally brought on a Biblical resurrection with very modern implications for our food system. Claudio Grossi doubted whether the shriveled wheat seeds he found in his attic would grow into anything. Grossi threw the seeds into a pile of manure, curious […]\nThe post Farmer Finds Unknown Seeds in His Attic – and Grows an Ancient ‘Miracle’ Grain appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/farmer-finds-unknown-seeds-in-his-attic-and-grows-an-ancient-miracle-grain/",
-          "publishedOn": "2026-11-16T19:30:28.000Z",
-          "wordCount": 8843,
-          "title": "Farmer Finds Unknown Seeds in His Attic – and Grows an Ancient ‘Miracle’ Grain",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-ripe-ear-of-Triticum-turgidum-with-its-characteristic-varied-coloration-credit-CC-3.0.-BY-SA-Sten-Porse.jpg"
         }
       ]
     },
@@ -5537,6 +6077,28 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=428853",
+          "author": "Michael Kozlowski",
+          "description": "It does not appear that Barnes and Noble is running any holiday sales on the NOOK e-readers or their tablets.\nThe post Barnes and Noble is not discounting the NOOK e-readers first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/barnes-and-noble-nook-ereader-news/barnes-and-noble-is-not-discounting-the-nook-e-readers",
+          "publishedOn": "2026-12-16T09:16:35.000Z",
+          "wordCount": null,
+          "title": "Barnes and Noble is not discounting the NOOK e-readers",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428848",
+          "author": "Michael Kozlowski",
+          "description": "Holiday promotions run from December 11-December 24, with free expedited shipping on all Kobo Clara Colour and Kobo Libra Colour.\nThe post Rakuten Kobo expands their holiday promotions first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/kobo-ereader-news/rakuten-kobo-expands-their-holiday-promotions",
+          "publishedOn": "2026-12-16T09:07:01.000Z",
+          "wordCount": null,
+          "title": "Rakuten Kobo expands their holiday promotions",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=428832",
           "author": "Michael Kozlowski",
