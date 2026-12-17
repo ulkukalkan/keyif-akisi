@@ -763,6 +763,76 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Between Winter […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+          "publishedOn": "2026-12-17T05:05:00.000Z",
+          "wordCount": 3006,
+          "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Gemiìnidas.jpeg?w=1024&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+          "author": null,
+          "description": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
+          "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+          "publishedOn": "2026-12-17T05:00:00.000Z",
+          "wordCount": 3750,
+          "title": "Terra’s Parting Shot",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20261130_th.jpg?w=1024&h=682&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+          "author": null,
+          "description": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one […]",
+          "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+          "publishedOn": "2026-12-16T23:03:19.000Z",
+          "wordCount": 3529,
+          "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=1024&h=1002&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+          "author": null,
+          "description": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries from dark energy to distant worlds. Checked out and ready: Roman has […]",
+          "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+          "publishedOn": "2026-12-16T21:08:26.000Z",
+          "wordCount": 3731,
+          "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=1024&h=557&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+          "author": null,
+          "description": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remote sensing to measure and monitor ecosystems. To learn more about […]",
+          "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+          "publishedOn": "2026-12-16T18:53:01.000Z",
+          "wordCount": 2824,
+          "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/eic/eic-videos/bioscapes/BIOSCAPE_STILLImage.png?w=1024&h=288&fit=clip"
+        },
+        {
+          "id": "https://www.nasa.gov/?post_type=image-article&p=1073648",
+          "author": "HQ Web Team",
+          "description": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck in the foreground while providing a view […]",
+          "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+          "publishedOn": "2026-12-16T16:45:01.000Z",
+          "wordCount": 3902,
+          "title": "OSIRIS-APEX Sees Earth from a Distance",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png"
+        },
+        {
+          "id": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+          "author": null,
+          "description": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound OSIRIS-APEX (Origins, Spectral Interpretation, Resource Identification and Security – Apophis Explorer) toward Earth. The findings were published on Dec. […]",
+          "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+          "publishedOn": "2026-12-16T16:00:54.000Z",
+          "wordCount": 4052,
+          "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/planetary-science-division/2025/StowCam_EarthMoon_DoubleExposure_2.png?w=1024&h=768&fit=clip"
+        },
+        {
           "id": "https://www.nasa.gov/?p=1073631",
           "author": "Bo Black",
           "description": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping […]",
@@ -989,6 +1059,106 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+          "author": null,
+          "description": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+          "publishedOn": "2026-12-16T20:30:00.000Z",
+          "wordCount": 3861,
+          "title": "This compact 45W power bank with two built-in cables is down to $30",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+          "author": null,
+          "description": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time [&#8230;]",
+          "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+          "publishedOn": "2026-12-16T20:21:56.000Z",
+          "wordCount": 3474,
+          "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+          "author": null,
+          "description": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that [&#8230;]",
+          "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+          "publishedOn": "2026-12-16T20:06:29.000Z",
+          "wordCount": 3639,
+          "title": "Alexa is coming to the Amazon Photos app",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&strip=all&crop=0,10.75060072016,100,78.498798559681"
+        },
+        {
+          "id": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+          "author": null,
+          "description": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take things [&#8230;]",
+          "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+          "publishedOn": "2026-12-16T19:45:40.000Z",
+          "wordCount": 7278,
+          "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&strip=all&crop=8.6618056609735%2C7.0143745936492%2C90.708889898756%2C92.985625406351&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+          "author": null,
+          "description": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of [&#8230;]",
+          "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+          "publishedOn": "2026-12-16T18:31:40.000Z",
+          "wordCount": 8290,
+          "title": "I tested several cases for the Switch 2 and these are the best",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "author": null,
+          "description": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "publishedOn": "2026-12-16T18:30:00.000Z",
+          "wordCount": 4139,
+          "title": "You can talk to Muse on Meta’s AI smart glasses now",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "author": null,
+          "description": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have [&#8230;]",
+          "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "publishedOn": "2026-12-16T18:20:59.000Z",
+          "wordCount": 4662,
+          "title": "Google scraps plan to force schools to allow AI summaries to use search",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+          "author": null,
+          "description": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES issue on January 8th. Opt in for Optimizer here. Last week, [&#8230;]",
+          "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+          "publishedOn": "2026-12-16T18:00:00.000Z",
+          "wordCount": 7931,
+          "title": "Even Apple can’t make ‘health age’ a good idea",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&strip=all&crop=0%2C9.756192857701%2C100%2C80.487614284598&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+          "author": null,
+          "description": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+          "publishedOn": "2026-12-16T17:26:06.000Z",
+          "wordCount": 8959,
+          "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "author": null,
+          "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+          "publishedOn": "2026-12-16T16:33:19.000Z",
+          "wordCount": 6173,
+          "title": "OpenAI thinks AI agents need to get simpler",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
         {
           "id": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
           "author": null,
@@ -1296,6 +1466,126 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3199837",
+          "author": "Kate Park",
+          "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+          "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "publishedOn": "2026-12-17T04:53:24.000Z",
+          "wordCount": 3841,
+          "title": "How Higgsfield built a fast-growing business around AI video",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/08/GettyImages-2259021916.jpg?w=1024"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3200114",
+          "author": "Lucas Ropek",
+          "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+          "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "publishedOn": "2026-12-17T01:09:22.000Z",
+          "wordCount": 3229,
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3200117",
+          "author": "Rebecca Bellan",
+          "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+          "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "publishedOn": "2026-12-17T00:21:58.000Z",
+          "wordCount": 4294,
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199841",
+          "author": "Lucas Ropek",
+          "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+          "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "publishedOn": "2026-12-16T22:01:11.000Z",
+          "wordCount": 3265,
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199892",
+          "author": "Rebecca Bellan",
+          "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+          "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "publishedOn": "2026-12-16T20:48:54.000Z",
+          "wordCount": 3911,
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3186475",
+          "author": "Amanda Silberling",
+          "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+          "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "publishedOn": "2026-12-16T20:40:00.000Z",
+          "wordCount": 6696,
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199861",
+          "author": "Sarah Perez",
+          "description": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+          "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "publishedOn": "2026-12-16T20:38:07.000Z",
+          "wordCount": 3238,
+          "title": "Muse arrives on Meta AI glasses in the US",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199744",
+          "author": "Lucas Ropek",
+          "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+          "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "publishedOn": "2026-12-16T19:13:34.000Z",
+          "wordCount": 3117,
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199710",
+          "author": "Russell Brandom",
+          "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+          "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+          "publishedOn": "2026-12-16T18:00:00.000Z",
+          "wordCount": 3233,
+          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199719",
+          "author": "Sarah Perez",
+          "description": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+          "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "publishedOn": "2026-12-16T17:39:53.000Z",
+          "wordCount": 3194,
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/08/photos-laptop-computers-mobile-guardian.jpg?resize=1200,800"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199606",
+          "author": "Rebecca Bellan",
+          "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+          "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+          "publishedOn": "2026-12-16T15:54:58.000Z",
+          "wordCount": 3268,
+          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg?resize=1200,882"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3199490",
+          "author": "Ivan Mehta",
+          "description": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+          "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+          "publishedOn": "2026-12-16T15:34:04.000Z",
+          "wordCount": 3235,
+          "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024"
+        },
         {
           "id": "https://techcrunch.com/?p=3199471",
           "author": "Ivan Mehta",
@@ -1663,6 +1953,51 @@
       "feedUrl": "https://fashionista.com/.rss/excerpt/",
       "siteUrl": "https://fashionista.com",
       "articles": [
+        {
+          "id": "https://fashionista.com/2026/12/valentino-denies-alessandro-michele-exit-rumors",
+          "author": "Neia Dizon",
+          "description": "Plus, the Armani Foundation to sell a 15% stake to L'Oréal.",
+          "link": "https://fashionista.com/2026/12/valentino-denies-alessandro-michele-exit-rumors",
+          "publishedOn": "2026-12-16T17:00:00.000Z",
+          "wordCount": null,
+          "title": "Must Read: Valentino Denies Rumors of Alessandro Michele’s Exit, NYC Ban on Surveillance Pricing Takes Effect",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwNjIy/untitled.jpg?profile=rss",
+            "length": "4994687",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwNjIy/untitled.jpg?profile=rss"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/retailers-competing-with-indie-fragrance-brands-2",
+          "author": "Mary Honkus",
+          "description": "As interest in niche fragrance grows, retailers need to expand their offerings to win over new clientele — or risk getting left in the dust.",
+          "link": "https://fashionista.com/2026/12/retailers-competing-with-indie-fragrance-brands-2",
+          "publishedOn": "2026-12-16T16:30:00.000Z",
+          "wordCount": null,
+          "title": "Which Beauty Retailers Are Winning the Indie Perfume Race? (Best of 2026)",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/MjE4NTg3MzQyOTM0Mzg2Mjc4/intense-enhanced-fragrances-trend.jpg?profile=rss&x=80&y=33",
+            "length": "10211699",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/MjE4NTg3MzQyOTM0Mzg2Mjc4/intense-enhanced-fragrances-trend.jpg?profile=rss&x=80&y=33"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/everyday-chemist-skin-care-brand",
+          "author": "Fashionista",
+          "description": "The label's hero SKU, Lip Grease Balm, was born after Adriana Zhamo, a cosmetic engineer for 25 years, created a lip-care formula for her daughter.",
+          "link": "https://fashionista.com/2026/12/everyday-chemist-skin-care-brand",
+          "publishedOn": "2026-12-16T16:00:00.000Z",
+          "wordCount": null,
+          "title": "Everyday Chemist: A Canadian Skin-Care Brand Run by a Mother-Daughter Duo",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5NzQy/everyday-chemist-brand-bio.jpg?profile=rss",
+            "length": "466301",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5NzQy/everyday-chemist-brand-bio.jpg?profile=rss"
+        },
         {
           "id": "https://fashionista.com/2026/12/shani-darden-facialist-skin-care-tips-interview",
           "author": "Steph Saltzman",
@@ -2586,6 +2921,96 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238915864&preview=true&preview_id=1238915864",
+          "author": "Bryan Hood",
+          "description": "The Italian marque is making adjustments to make sure that the mill sounds “more elegant.”",
+          "link": "https://robbreport.com/motors/cars/lamborghini-temerario-engine-note-upgrade-1238915864/",
+          "publishedOn": "2026-12-17T00:00:00.000Z",
+          "wordCount": 8702,
+          "title": "Lamborghini Has Promised to Make the Temerario Louder to Appease Its Fans",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/11/lamborghini-temerario-spyder-01.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238915600",
+          "author": "Jonah Flicker",
+          "description": "This coffret is priced at $4,200.",
+          "link": "https://robbreport.com/food-drink/spirits/louis-xiii-cognac-limited-edition-lunar-new-year-bottle-1238915600/",
+          "publishedOn": "2026-12-16T23:00:00.000Z",
+          "wordCount": 8607,
+          "title": "Louis XIII Cognac Has a New Limited-Edition Bottle to Celebrate the Year of the Goat",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Louis_XIII_Year_Of_The_Goat.png?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238915079&preview=true&preview_id=1238915079",
+          "author": "Rachel Cormack",
+          "description": "The first Bilgin 170, christened \"Tamasha,\" is topped with a party area featuring lights, lasers, and a screen for karaoke.",
+          "link": "https://robbreport.com/motors/marine/bilgin-170-superyacht-tamasha-1238915079/",
+          "publishedOn": "2026-12-16T22:00:00.000Z",
+          "wordCount": 8681,
+          "title": "This New 170-Foot Superyacht Has a Sundeck That Transforms Into a Nightclub",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Tamasha-Superyacht-2.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238913813&preview=true&preview_id=1238913813",
+          "author": "Abby Montanez",
+          "description": "The three-bedroom residence is carved from a 17th-century mansion on a literary street in Saint-Germain-des-Prés.",
+          "link": "https://robbreport.com/shelter/homes-for-sale/rue-seguier-paris-apartment-garden-1238913813/",
+          "publishedOn": "2026-12-16T21:00:00.000Z",
+          "wordCount": 8897,
+          "title": "This $23 Million Paris Apartment Comes With Its Own Secret Garden",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Rue-Seguier-Paris-Apartment-6.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238912859&preview=true&preview_id=1238912859",
+          "author": "Nicole Hoey",
+          "description": "Because you deserve to finish off the year with some rejuvenation.",
+          "link": "https://robbreport.com/travel/hotels/hotel-the-mitsui-hakone-japan-hotel-opening-1238912859/",
+          "publishedOn": "2026-12-16T20:00:00.000Z",
+          "wordCount": 9324,
+          "title": "Japan’s Newest Luxury Hotel Has a Private Natural Hot Spring Bath in Every Room",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/hotel-the-mitsui-hakone-thermal-spring.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238912871&preview=true&preview_id=1238912871",
+          "author": "Demetrius Simms",
+          "description": "The Hunter Valley property with an award-winning winery is being offered by Iris Capital's Sam Arnaout.",
+          "link": "https://robbreport.com/shelter/homes-for-sale/billionaire-sam-arnaout-australian-estate-lists-1238912871/",
+          "publishedOn": "2026-12-16T19:00:00.000Z",
+          "wordCount": 8909,
+          "title": "A Billionaire Lists His 119-Acre Australian Wine Country Estate for $16.3 Million",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/117_SweetwaterRd_Belford_AUS_1.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238915183&preview=true&preview_id=1238915183",
+          "author": "Bryan Hood",
+          "description": "Exactly what your daily driver has been missing.",
+          "link": "https://robbreport.com/motors/cars/alpine-armoring-condor-t-armored-tactical-truck-1238915183/",
+          "publishedOn": "2026-12-16T18:00:00.000Z",
+          "wordCount": 8682,
+          "title": "This $1 Million Armored Tactical Truck Pairs Ballistic Protection With a Cushy Interior",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/alpine-condor-t-04.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238915069&preview=true&preview_id=1238915069",
+          "author": "Rachel Cormack",
+          "description": "In the week leading up to the awards ceremony, 32 restaurants in the 90210 will offer themed dishes, drinks, and experiences.",
+          "link": "https://robbreport.com/food-drink/dining/first-golden-globes-restaurant-week-beverly-hills-1238915069/",
+          "publishedOn": "2026-12-16T17:00:00.000Z",
+          "wordCount": 8674,
+          "title": "The First Golden Globes Restaurant Week Lets You Feast Across Beverly Hills",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/nobu-golden-globes-2.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238915151&preview=true&preview_id=1238915151",
+          "author": "Leigh Anne Miller for ARTnews",
+          "description": "The Guennol Hippopotamus is a rare example of an Egyptian faience sculpture.",
+          "link": "https://robbreport.com/shelter/art-collectibles/ancient-egyptian-hippo-figurine-sothebys-1238915151/",
+          "publishedOn": "2026-12-16T16:00:00.000Z",
+          "wordCount": 8645,
+          "title": "A 4,000-Year-Old Egyptian Hippo Figurine Could Fetch $2.5 Million at Auction",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Anciet_Egyptian_Hippo_Sothebys.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238912878&preview=true&preview_id=1238912878",
           "author": "Wendy Bowman",
           "description": "Designer Montana Labelle and architect Brendan Tadler reimagined their North Fork retreat, adding Venetian plaster and a dusty-rose den.",
@@ -2823,6 +3248,206 @@
       "siteUrl": "https://www.vogue.com",
       "articles": [
         {
+          "id": "6af464fac7b2ca759149587f",
+          "author": null,
+          "description": "Ganni Pre-Fall 2027 collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/ganni",
+          "publishedOn": "2026-12-17T10:52:53.000Z",
+          "wordCount": 25102,
+          "title": "Ganni Pre-Fall 2027",
+          "imageUrl": "https://assets.vogue.com/photos/6b1329778689db3eba71cd94/16:9/pass/00001-ganni-pre-fall-2027-credit-brand.jpg"
+        },
+        {
+          "id": "6ae0922aa19326b16e1f371e",
+          "author": null,
+          "description": "Reem Acra Pre-Fall 2027 collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/pre-fall-2027/reem-acra",
+          "publishedOn": "2026-12-17T10:52:53.000Z",
+          "wordCount": 29765,
+          "title": "Reem Acra Pre-Fall 2027",
+          "imageUrl": "https://assets.vogue.com/photos/6b225c821a65cf85a1b00257/16:9/pass/00001-reem-acra-pre-fall-2027-credit-brand.jpg"
+        },
+        {
+          "id": "6b22bd9f5d253df961da4e1c",
+          "author": "Bella Webb",
+          "description": "After decades of slow progress, pressure is mounting for fashion to tackle microfibers and microplastics at the source.",
+          "link": "https://www.vogue.com/article/can-fashion-filter-out-microplastics",
+          "publishedOn": "2026-12-17T10:30:00.000Z",
+          "wordCount": 27765,
+          "title": "Can Fashion Filter Out Microplastics?",
+          "imageUrl": "https://assets.vogue.com/photos/6b22bd9545b7854c7903ac84/16:9/w_1280,c_limit/-newsletter.jpg"
+        },
+        {
+          "id": "6b22c8836af4e39c4ce9915e",
+          "author": "Bella Webb",
+          "description": "The past year brought more mature sustainability strategies, deeper investments in decarbonization, and critical infrastructure for circularity, but that was only half the picture. Emissions continued to rise, fast fashion dominated, and workers were overlooked. Will fashion ever learn?",
+          "link": "https://www.vogue.com/article/for-sustainable-fashion-2026-was-a-year-of-contradictions",
+          "publishedOn": "2026-12-17T10:30:00.000Z",
+          "wordCount": 30412,
+          "title": "For Sustainable Fashion, 2026 Was a Year of Contradictions",
+          "imageUrl": "https://assets.vogue.com/photos/6b22c876efe5f3fe0f340d3f/16:9/w_1280,c_limit/-newsletter.jpg"
+        },
+        {
+          "id": "6b23ab9d6af4e39c4ce9a7c0",
+          "author": "Anna Cafolla",
+          "description": "From lasers to LED masks, Hailey Bieber has long embraced high-tech skincare. Now she’s tapping into acupuncture facials.",
+          "link": "https://www.vogue.com/article/hailey-bieber-acupuncture-facial-treatment-2026-12-17",
+          "publishedOn": "2026-12-17T10:17:22.000Z",
+          "wordCount": 26097,
+          "title": "Hailey Bieber’s Latest Beauty Treatment Has Ancient Roots",
+          "imageUrl": "https://assets.vogue.com/photos/6b23b21d121216a9c5109bd9/16:9/w_1280,c_limit/2308351771"
+        },
+        {
+          "id": "6b23a651121216a9c5109b19",
+          "author": "Anna Cafolla",
+          "description": "With a jaunty beret, paisley scarf, and a Ralph Lauren Ricky bag, Margot Robbie mingles Parisian chic with American heritage.",
+          "link": "https://www.vogue.com/article/margot-robbie-goes-a-little-left-bank-in-the-west-village-2026-12-17",
+          "publishedOn": "2026-12-17T09:26:33.000Z",
+          "wordCount": 25174,
+          "title": "Margot Robbie Goes a Little Left Bank in the West Village",
+          "imageUrl": "https://assets.vogue.com/photos/6b23a8234dd138ec40dfe945/16:9/w_1280,c_limit/BGUS_3762491_002.jpg"
+        },
+        {
+          "id": "6b23a1224dd138ec40dfe931",
+          "author": "Anna Cafolla",
+          "description": "In town for Timothée Chalamet’s “Saturday Night Live” hosting duties, Kylie Jenner has her own ideas about what constitutes sensible winter dressing.",
+          "link": "https://www.vogue.com/article/kylie-jenner-new-york-winter-essentials-cutout-boots-and-the-biggest-birkin-imaginable-2026-12-17",
+          "publishedOn": "2026-12-17T09:05:07.000Z",
+          "wordCount": 25332,
+          "title": "Kylie Jenner’s New York Winter Essentials? Cutout Boots and the Biggest Birkin Imaginable",
+          "imageUrl": "https://assets.vogue.com/photos/6b23a4f06af4e39c4ce9a7b6/16:9/w_1280,c_limit/BGUS_3762635_002.jpg"
+        },
+        {
+          "id": "6b22ca8b9759dd7edeb5bafc",
+          "author": "Lucy Maguire",
+          "description": "It’s been a big year of consumer dichotomies, as audiences grapple with the rise of AI and resist its effects on culture.",
+          "link": "https://www.vogue.com/article/from-maxxing-to-fangirling-the-5-top-consumer-trends-of-2026",
+          "publishedOn": "2026-12-17T05:30:00.000Z",
+          "wordCount": 29282,
+          "title": "From Maxxing to Fangirling: The 5 Top Consumer Trends of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b22cb0f33c85ec872eb1c08/16:9/w_1280,c_limit/-social-link%20-%202026-12-16T172815.950.jpg"
+        },
+        {
+          "id": "6b227d3d1a65cf85a1b0046a",
+          "author": "Ella Graveney",
+          "description": "With fewer but bigger-buck deals in 2026, here are the M&A headlines that defined fashion, beauty and retail — and what investors are on the lookout for in the year ahead.",
+          "link": "https://www.vogue.com/article/the-fashion-and-beauty-deals-that-defined-2026",
+          "publishedOn": "2026-12-17T05:30:00.000Z",
+          "wordCount": 30844,
+          "title": "The Fashion and Beauty Deals That Defined 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b227e34655d79366ac96101/16:9/w_1280,c_limit/-social-link.jpg"
+        },
+        {
+          "id": "645ab99f7e90bf44e38d5f8e",
+          "author": "Conçetta Ciarlo, Valeriya Chupinina",
+          "description": "From a serum-like formula to a cushion you’ll actually keep in your bag.",
+          "link": "https://www.vogue.com/article/lightweight-foundations",
+          "publishedOn": "2026-12-16T23:03:37.000Z",
+          "wordCount": 37476,
+          "title": "The 12 Best Lightweight Foundations That Look Like Real Skin",
+          "imageUrl": "https://assets.vogue.com/photos/682b972987100b4750cfbfe0/16:9/w_1280,c_limit/SunToneBronzingDrops-ModelAfter-Shade4.jpg"
+        },
+        {
+          "id": "6b22b4e7655d79366ac96202",
+          "author": "Laird Borrelli-Persson",
+          "description": "We know JT can rap—but can she wrap? Vogue’s senior archive editor (and expert gift wrapper) Laird Borrelli-Persson finds out.",
+          "link": "https://www.vogue.com/article/jt-joins-vogue-for-a-christmas-wrap-battle",
+          "publishedOn": "2026-12-16T21:53:51.000Z",
+          "wordCount": 25775,
+          "title": "JT Joins Vogue for a Christmas (W)rap Battle",
+          "imageUrl": "https://assets.vogue.com/photos/6b22ee11655d79366ac96b4f/16:9/w_1280,c_limit/261208_Vogue_WrapToRap_Still_Life_Video_BTS_0752-finals.jpg"
+        },
+        {
+          "id": "69ca89a50eb8054359bcd386",
+          "author": null,
+          "description": "A blend of grey and brown, taupe is redefining the neutral handbag for spring 2027. Shop the best taupe handbags now.",
+          "link": "https://www.vogue.com/article/best-taupe-bags",
+          "publishedOn": "2026-12-16T19:05:40.000Z",
+          "wordCount": 28230,
+          "title": "The Taupe Bag Is Spring 2027’s New Favorite Neutral Accessory",
+          "imageUrl": "https://assets.vogue.com/photos/6b217ef6b8f9781cf8b24ac3/16:9/w_1280,c_limit/240514_VOGUESHOPPING_EVERYDAY_BAGS_600.jpg"
+        },
+        {
+          "id": "6b2047563c63ec3cf3bbc507",
+          "author": "Chloe Schama",
+          "description": "Twin filmmakers Chuko Esiri and Arie Esiri talk to Vogue about “Clarissa,” their striking new adaptation of Woolf’s book set in modern-day Nigeria.",
+          "link": "https://www.vogue.com/article/clarissa-director-interview",
+          "publishedOn": "2026-12-16T18:46:01.000Z",
+          "wordCount": 28136,
+          "title": "In ‘Clarissa,’ a Retelling of ‘Mrs. Dalloway’ That Is Beautifully Specific—And Hauntingly Universal",
+          "imageUrl": "https://assets.vogue.com/photos/6b22b55e4dd138ec40dfccbc/16:9/w_1280,c_limit/Sophie%20Okonedo%20in%20CLARISSA_Courtesy%20of%20NEON_16x9.jpg"
+        },
+        {
+          "id": "6b22968a0c5f6c291c94ff6b",
+          "author": "Freya Drohan",
+          "description": "Happy first edition, Vogue Book Club! On Tuesday evening, guests braved the December drizzle to join Chloe Malle for a holiday party toasting to the success of the series.",
+          "link": "https://www.vogue.com/slideshow/vogue-book-club-saint-denis-holiday-party",
+          "publishedOn": "2026-12-16T18:35:00.000Z",
+          "wordCount": 25112,
+          "title": "Well Read, Well Dressed: Toasting to One Year of the Vogue Book Club at Saint-Denis",
+          "imageUrl": "https://assets.vogue.com/photos/6b22b88b9759dd7edeb5b5d5/16:9/w_1280,c_limit/20261215_VOGUE_BOOK_CLUB_HOLIDAY_PARTY-47.jpg"
+        },
+        {
+          "id": "6b22ce26944193e16e4b137c",
+          "author": "Joe Bobowicz",
+          "description": "London Fashion Week SS27 is shaping up to be a lean-but-strong schedule, headlined by Christopher Kane’s Mulberry sophomore collection, McQueen, and old favorite Burberry.",
+          "link": "https://www.vogue.com/article/the-london-fashion-week-fall-winter-2027-schedule-is-here",
+          "publishedOn": "2026-12-16T18:09:09.000Z",
+          "wordCount": 24613,
+          "title": "The London Fashion Week Fall/Winter 2027 Schedule Is Here",
+          "imageUrl": "https://assets.vogue.com/photos/6b22cf06e0e3c621b78b949d/16:9/w_1280,c_limit/LFW-SCHEDULE-SOCIAL.jpg"
+        },
+        {
+          "id": "6b2162d6a415e36f7618e72f",
+          "author": "Christian Allaire",
+          "description": "From his trusty leather jackets to his go-to jeans, stylist Sumaira Lateef looks back on George Michael’s eternal style.",
+          "link": "https://www.vogue.com/article/george-michael-stylist-documentary-interview",
+          "publishedOn": "2026-12-16T17:13:30.000Z",
+          "wordCount": 29180,
+          "title": "George Michael’s Longtime Stylist Reflects on His Stylish Legacy",
+          "imageUrl": "https://assets.vogue.com/photos/6b22aa7d33c85ec872eb16f4/16:9/w_1280,c_limit/george%20michael_04.jpg"
+        },
+        {
+          "id": "6b22b742d431e2a0901b8967",
+          "author": "Laure Guilbault",
+          "description": "The Italian company will also sell a 2% stake to EssilorLuxottica.",
+          "link": "https://www.vogue.com/article/armani-sells-stake-to-loreal",
+          "publishedOn": "2026-12-16T17:03:20.000Z",
+          "wordCount": 24720,
+          "title": "Armani Sells Stake to L’Oréal",
+          "imageUrl": "https://assets.vogue.com/photos/6b22ba229759dd7edeb5b7f8/16:9/w_1280,c_limit/ARMANI-STAKE-SOCIAL.jpg"
+        },
+        {
+          "id": "6b20307cb62345d41e5e5a31",
+          "author": "Dalya Benor",
+          "description": "The Coach Chelsea shoulder bag goes from work to play, and then some. Here’s how one Vogue editor styles it.",
+          "link": "https://www.vogue.com/article/3-ways-to-style-coach-chelsea-handbag",
+          "publishedOn": "2026-12-16T16:55:59.000Z",
+          "wordCount": 28731,
+          "title": "3 Ways to Style Coach’s Chelsea Shoulder Bag",
+          "imageUrl": "https://assets.vogue.com/photos/6b21b18a0c5f6c291c94e955/16:9/w_1280,c_limit/v2_highres_3x4gif_3waystostylecoach.gif"
+        },
+        {
+          "id": "6b22a97945b7854c7903a69d",
+          "author": "Hannah Jackson",
+          "description": "Take it from Rihanna: even errand outfits are deserving of some utterly fabulous accessories.",
+          "link": "https://www.vogue.com/article/rihanna-weather-confusion-accessories-2026-12-16",
+          "publishedOn": "2026-12-16T16:53:16.000Z",
+          "wordCount": 26210,
+          "title": "Rihanna Makes Weather Confusion Look Utterly Fabulous",
+          "imageUrl": "https://assets.vogue.com/photos/6b22a9947f107b1f27c8da58/16:9/w_1280,c_limit/BGUS_3762130_007.jpg"
+        },
+        {
+          "id": "6425cc322c864590e5194bd4",
+          "author": "Arden Fanning Andrews, Audrey Noble",
+          "description": "When thinking about how to apply bronzer the right way, there are a few things to consider. Here, celebrity makeup artists Pat McGrath, Misha Shahzada, and J. Brandon Correa break down everything you need to know about adding warmth to the skin with bronzer.",
+          "link": "https://www.vogue.com/article/how-to-apply-bronzer-sculpt-glow",
+          "publishedOn": "2026-12-16T16:30:00.000Z",
+          "wordCount": 31018,
+          "title": "How to Apply Bronzer for a Warm, Sculpted Glow, According to the Pros",
+          "imageUrl": "https://assets.vogue.com/photos/6425cda8a9e933a1e5b83e24/16:9/w_1280,c_limit/00-social.jpg"
+        },
+        {
           "id": "6b003f42186e564169557c04",
           "author": null,
           "description": "Max Mara Pre-Fall 2027 collection, runway looks, beauty, models, and reviews.",
@@ -2851,6 +3476,16 @@
           "wordCount": 23664,
           "title": "Cosmovisión Andina by Rachele Daminelli",
           "imageUrl": "https://assets.vogue.com/photos/6b226bf730a8bef3e7f94930/16:9/w_1280,c_limit/01_.jpg"
+        },
+        {
+          "id": "6a1ea8476723f1c347530a08",
+          "author": "Daisy Jones",
+          "description": "Here’s everything you need to know about the second outing of Prime Video’s mega hit “Off Campus,” from the cast to the plot and release date.",
+          "link": "https://www.vogue.com/article/everything-we-know-so-far-off-campus-season-2",
+          "publishedOn": "2026-12-16T11:00:00.000Z",
+          "wordCount": 27823,
+          "title": "Everything We Know So Far About ‘Off Campus’ Season 2—From the Plot to the Release Date",
+          "imageUrl": "https://assets.vogue.com/photos/6b22ae14d431e2a0901b88b8/16:9/w_1280,c_limit/Photo_3_3000.jpg"
         },
         {
           "id": "6b2148a59759264c6ea0f4d5",
@@ -3540,6 +4175,46 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMixwFBVV95cUxQOWtnYmkxY2RjVERBLTdrVGtudm9KQkI0UjhjLUNtVko3Y1ZYOTM5anNfQ1FvR3BWS1NUZHRHVHk5Q0xNY2ZHOFAydVo1ZzZBY1p0UDlyZnlyR2lmYk1zOVppbDVzX3pZUk16NEtLYVZ3ZklBZlhGRlg4Y1pKYXZyc2NLY2RSMTB0VTk1SVNGc3IyWmRyUFBUZGQzb1J4MnFyT1Bvc043WlI5c0pFTkc3djN1UlVGZzRJZEJTXzRqektpZmEyUUJN",
+          "author": null,
+          "description": "Lace up your roller skates and take a trip back in time with these 4 CT roller-skating rinks  Hartford Courant",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOWtnYmkxY2RjVERBLTdrVGtudm9KQkI0UjhjLUNtVko3Y1ZYOTM5anNfQ1FvR3BWS1NUZHRHVHk5Q0xNY2ZHOFAydVo1ZzZBY1p0UDlyZnlyR2lmYk1zOVppbDVzX3pZUk16NEtLYVZ3ZklBZlhGRlg4Y1pKYXZyc2NLY2RSMTB0VTk1SVNGc3IyWmRyUFBUZGQzb1J4MnFyT1Bvc043WlI5c0pFTkc3djN1UlVGZzRJZEJTXzRqektpZmEyUUJN?oc=5",
+          "publishedOn": "2026-12-17T10:07:33.000Z",
+          "wordCount": 12722,
+          "title": "Lace up your roller skates and take a trip back in time with these 4 CT roller-skating rinks - Hartford Courant",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMilgFBVV95cUxObUJZX1lXdTNHemFjQmM3c1hWX0RfaUdDUk1mYnZFcTF5cjJjWmtqaG42djYzTUdsdGx4Wi1MLTdfcVdnX24yVjE4RWFNaXFROTZWajV5WURsUXliTVlfY09KSl9wcUhhZk05alM5c2duM09fOXBPYk5iWkU0WnVNMGpldWtndlkxTWhvU0d2U1VUbU0ydWfSAZoBQVVfeXFMTU5COGdLM190Sk1yT2pGXzdGenNHR29RUFNPNVhfS1F0blgtanNVS0lhc0w3YmZPQnNzclROV0Z5dFJzYTM0aDMta2k1a0JQaVBLdHBsUkhEWjV1UFVkb1l4Yl9tdVkzYkdjVWpabGR5UlJXaGZnZVFya3dsc0VlYlhtSjlYTm5hazNLUDlBd21FUmVsODVIMDRSQQ",
+          "author": null,
+          "description": "Abhinav wins silver medal in roller skating race  The Tribune",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUJZX1lXdTNHemFjQmM3c1hWX0RfaUdDUk1mYnZFcTF5cjJjWmtqaG42djYzTUdsdGx4Wi1MLTdfcVdnX24yVjE4RWFNaXFROTZWajV5WURsUXliTVlfY09KSl9wcUhhZk05alM5c2duM09fOXBPYk5iWkU0WnVNMGpldWtndlkxTWhvU0d2U1VUbU0ydWfSAZoBQVVfeXFMTU5COGdLM190Sk1yT2pGXzdGenNHR29RUFNPNVhfS1F0blgtanNVS0lhc0w3YmZPQnNzclROV0Z5dFJzYTM0aDMta2k1a0JQaVBLdHBsUkhEWjV1UFVkb1l4Yl9tdVkzYkdjVWpabGR5UlJXaGZnZVFya3dsc0VlYlhtSjlYTm5hazNLUDlBd21FUmVsODVIMDRSQQ?oc=5",
+          "publishedOn": "2026-12-16T23:52:20.000Z",
+          "wordCount": 12722,
+          "title": "Abhinav wins silver medal in roller skating race - The Tribune",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMiiAFBVV95cUxQT1ppbjBGYU1LMy15RF9JWmMwMzZ1QUVreDJ3dkdUV2RYZE5lTnNaOUxqb0pscXhra1RRdUNlN0stVG1XcEJyLTlQNVdhTVNOT2dqbU9zZTVkV1hlUmNGSVFzZUNndEUtcDhnRHRvcUNWRVhTSFRLT010eHdPOGdKQUNDTllpY0JR",
+          "author": null,
+          "description": "Roller skating rink in Roswell is now a nonprofit  The Roswell Daily Record",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1ppbjBGYU1LMy15RF9JWmMwMzZ1QUVreDJ3dkdUV2RYZE5lTnNaOUxqb0pscXhra1RRdUNlN0stVG1XcEJyLTlQNVdhTVNOT2dqbU9zZTVkV1hlUmNGSVFzZUNndEUtcDhnRHRvcUNWRVhTSFRLT010eHdPOGdKQUNDTllpY0JR?oc=5",
+          "publishedOn": "2026-12-16T20:00:00.000Z",
+          "wordCount": 12722,
+          "title": "Roller skating rink in Roswell is now a nonprofit - The Roswell Daily Record",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMiqwFBVV95cUxQUVJrTGNEM19EUUMwbU9MQ1JPYXU5Z25sVEt6WjI4SUo1elhhV3R3VmJfemFWS0h0MFUybGU2a01vTTFUaVl1YmNFaXpOS0dJVTh6dW9VbHdhQUFBYmpmazQwcGhOcDlQbW83OV9WM1ZYeGN1Ykh3VmFERXlLdlBaM2ktSm9aX1pkTURLUlpBTkpkRFA2TjE4MDhtYk1jV1cxSkxhaVA5cHVva2s",
+          "author": null,
+          "description": "DC’s National Building Museum Is Becoming a Roller Skating Destination  Washingtonian",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVJrTGNEM19EUUMwbU9MQ1JPYXU5Z25sVEt6WjI4SUo1elhhV3R3VmJfemFWS0h0MFUybGU2a01vTTFUaVl1YmNFaXpOS0dJVTh6dW9VbHdhQUFBYmpmazQwcGhOcDlQbW83OV9WM1ZYeGN1Ykh3VmFERXlLdlBaM2ktSm9aX1pkTURLUlpBTkpkRFA2TjE4MDhtYk1jV1cxSkxhaVA5cHVva2s?oc=5",
+          "publishedOn": "2026-12-16T18:52:17.000Z",
+          "wordCount": 12722,
+          "title": "DC’s National Building Museum Is Becoming a Roller Skating Destination - Washingtonian",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMiVkFVX3lxTFBwb1ZPdDNKOHZxNlFRS3JUZ0Z0b2g1Q2JkbjR1VkxtTzFual9nX1pGQUwwRDh0VzVFMGZVVEFlMTdyRXEycUFJN19iRkQtUlBXUXBzMlhn",
           "author": null,
           "description": "K R Saketh bags two gold medals at national roller-skating meet  Telangana Today",
@@ -3576,6 +4251,16 @@
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNkhzVDdPalVOSk0yNU1sbWpvclMyQmRTdjBqN1pDSFJ3ejF4bU5EUHBFS09tYUZOMFhydVRxRExxQ1VVX3doSTJJQVo0UVdxSDdBNW9rX2J4S29VY3BaQ1pNTkM2X1haOFMySTVUd2hRLW1BMHJBQWRPSmI2MmZ0dUFnU1NuRGU4bVRMRVhvN1pUUTIzTjhYR2FybEJYLV9OZl9QTUhpY2U2aGllN0xFd2JMWTjSAboBQVVfeXFMTjVjMG1nODNjTWhsVGZwQXRxYkU0a2F5N1QwaVdaam5KcXZTNF95b2h1MG1jNGdOU255b3hTTUVoNkJEclJSdXEtRTNLNU93ZF94Z0pjNUZXU1pTdzU2b0szajI3WUgyVXhSaHNrTFNrb2pVUjhGX0hTTHB3a3BvMGpITl9UeExpYjVmMllLTnFwbWJOVkNsQXUwLXNPRU9rWFRZUUs0UnkzdGdFZTRLTE9JOHppb2RLaHpn?oc=5",
           "publishedOn": "2026-12-15T23:13:00.000Z",
           "wordCount": 12706,
+          "title": "The final lap: Huntingdon Community Center ends generations of roller skating - WTAJ",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMiswFBVV95cUxQRFBUSTB3ZXlfbUFOYnpCcDREM3dlZjFlM3RCUGdXYU1mQzZIU1IycVhiT0hnVFFtZ2hMVWFUOFA4aWkwalpvSXRPZWI1NFZUbWFnVElwaW1RS2duZzJnX29LS0NldGt6UmtDLXVMdnJJc3hRX1hYZlYtZGxFa2JvOU9lTXlnek5JblMxZjl5T2xkQlU0M3lBQXhFd1JkZGFmUG1kZzdBUlpvLVctTktKRGZiVQ",
+          "author": null,
+          "description": "The final lap: Huntingdon Community Center ends generations of roller skating  WTAJ",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFBUSTB3ZXlfbUFOYnpCcDREM3dlZjFlM3RCUGdXYU1mQzZIU1IycVhiT0hnVFFtZ2hMVWFUOFA4aWkwalpvSXRPZWI1NFZUbWFnVElwaW1RS2duZzJnX29LS0NldGt6UmtDLXVMdnJJc3hRX1hYZlYtZGxFa2JvOU9lTXlnek5JblMxZjl5T2xkQlU0M3lBQXhFd1JkZGFmUG1kZzdBUlpvLVctTktKRGZiVQ?oc=5",
+          "publishedOn": "2026-12-15T22:48:33.000Z",
+          "wordCount": 12722,
           "title": "The final lap: Huntingdon Community Center ends generations of roller skating - WTAJ",
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
@@ -4143,6 +4828,36 @@
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
         {
+          "id": "https://www.themarginalian.org/?p=88251",
+          "author": "Maria Popova",
+          "description": "One bleak English winter a long time ago, wandering through London in the wake of a relationship that had just unraveled, I walked into an antiquarian bookstore and chanced upon a rare century-old edition of the Brothers Grimm fairy tales — which I had grown up with — illustrated by Arthur Rackham. All fairy tales deal in enchantment, but the Grimms’ are especially powerful cautionary tales about the treacherous line between true and false enchantment in love — something Rackham’s art captured exquisitely. One particular illustration stopped me up short, unnerved me, captivated me with its disquieting fusion of terror… read article",
+          "link": "https://www.themarginalian.org/2026/12/16/wood/",
+          "publishedOn": "2026-12-17T00:00:47.000Z",
+          "wordCount": 1987,
+          "title": "How to Hold Yourself",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/10/wood_MariaPopova.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=86721",
+          "author": "Maria Popova",
+          "description": "This essay is adapted from Traversal. “Death may snatch me from you, before you can weigh my advice,” Mary Wollstonecraft wrote in the philosophical novel she wouldn’t live to finish, addressing a daughter she was yet to have. “Always appear what you are, and you will not pass through existence without enjoying its genuine blessings, love and respect.” In late 1791, as important men were sitting down in America to make ten amendments to the young country’s constitution, which they called a Universal Bill of Rights, Wollstonecraft was sitting down in England to complete A Vindication of the Rights of… read article",
+          "link": "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
+          "publishedOn": "2026-12-16T20:26:01.000Z",
+          "wordCount": 4316,
+          "title": "The Madman Who Saved Mothers: The Invention of Handwashing and the Bittersweet True Love Story Behind ‘Frankenstein’",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/02/marginalian.jpg?fit=900%2C473&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=87699",
+          "author": "Maria Popova",
+          "description": "We spend our days making plans, making promises, making predictions about the possible, and yet the most bewildering thing about life is that its imagination is always greater than that of the living — life keeps surprising us, keeps reminding us that all too often the wildest bet is the winning bet. And all the while, we, living mysteries, keep surprising ourselves. To give up on anything — a dream, a loved one, love itself — is to deny this most irrepressible pulse-beat of being alive. These truths came thundering down upon me in a recent installment of Reweaving the… read article",
+          "link": "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you/",
+          "publishedOn": "2026-12-16T16:43:45.000Z",
+          "wordCount": 1859,
+          "title": "How Love (Finally) Comes to You",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/08/poppies_love.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
           "id": "https://www.themarginalian.org/?p=88585",
           "author": "Maria Popova",
           "description": "This is the paradox of transformation: When it is most profound, it is most imperceptible, for the former self is dismantled so incrementally yet so completely that it leaves no perceiving faculty, no one to imagine the reconfigured being on the other side. We don’t choose what transforms us. We almost never know we are undergoing a fundamental change, until we see the stranger in the rearview mirror. True transformation is therefore the supreme act of unselfing. It cannot be willed, for the will is the servant of the self. It cannot be forestalled, for it has a will of… read article",
@@ -4400,6 +5115,16 @@
       "siteUrl": "https://tinybuddha.com/",
       "articles": [
         {
+          "id": "https://tinybuddha.com/?p=462869",
+          "author": "Hillary Tolle Carter",
+          "description": "“May you be happy and at ease. May you be safe and well. May you feel loving and loved.” ~Jillian Pransky, Deep Listening\n“We are arriving,” the yoga teacher began. This was her invitation to begin class, and I was on my mat, fresh off a long flight. I was jet lagged, but I knew dragging myself to this class would set me right.\nThe studio was perched on the second floor in the woods, with tall windows giving way to nothing but trees, making me feel like a bird in a nest. I knew this was exactly where I …",
+          "link": "https://tinybuddha.com/blog/how-im-returning-to-myself-after-years-of-caring-for-those-i-love/",
+          "publishedOn": "2026-12-16T15:47:48.000Z",
+          "wordCount": 9368,
+          "title": "How I’m Returning to Myself After Years of Caring for Those I Love",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2019/03/Yoga-woman.png"
+        },
+        {
           "id": "https://tinybuddha.com/?p=462757",
           "author": "Dakota J. Dawson",
           "description": "“Generosity freely given feels light. Generosity given from fear leaves a bill.” ~Unknown\nIt was a Saturday morning, and I had finally cleared my calendar. No plans, no errands, just a blanket, a cup of tea, and the first quiet day I’d had in three weeks.\nAt 10:40, my phone buzzed.\n“Hey! Are you busy today? I hate to ask, but I’m moving to the new apartment, and the guy who was supposed to help me bailed. Could you come for a couple of hours, please?”\nIt was Dana, a friend I’d known for about six years. A good person, …",
@@ -4553,6 +5278,26 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=244909",
+          "author": "Andy Corbley",
+          "description": "First responders executed a daring and successful rescue of trapped drivers from a 15-car pile-up inside a tunnel in Nevada. 9 people were ultimately treated for minor injuries, having just been led out of the tunnel moments before it was completely consumed in a fireball from end to end. CBS News reporting on the story […]\nThe post First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+          "publishedOn": "2026-12-16T16:44:29.000Z",
+          "wordCount": 8381,
+          "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-19.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=244918",
+          "author": "Daniel Kuhn",
+          "description": "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift to Feeding America is coming their way, and many are already planning more food, deliveries and meals for neighbors. Feeding America, the nation’s largest network of hunger-relief groups, announced the gift on Tuesday, Dec. 15. The $1 billion in […]\nThe post Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
+          "publishedOn": "2026-12-16T16:05:41.000Z",
+          "wordCount": 8735,
+          "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/grocery-shelf-featured-16x9-1.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=244899",
           "author": "Andy Corbley",
@@ -5582,66 +6327,6 @@
           "wordCount": 9374,
           "title": "Good News in History, November 18",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/11/Edward-R-Murrow-and-Fred-Friendly.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243564",
-          "author": "Andy Corbley",
-          "description": "Olive ridley sea turtle hatchlings saved from an approaching storm in California were released into the wild over the weekend. It was late September when a female turtle climbed out of the sea, dug a nest on the beach, deposited her clutch, and slipped back into the water leaving nothing but a small trail in […]\nThe post West Coast’s First Ever Sea Turtle Hatchlings Released into the Pacific (LOOK) appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
-          "publishedOn": "2026-11-17T19:30:43.000Z",
-          "wordCount": 8661,
-          "title": "West Coast’s First Ever Sea Turtle Hatchlings Released into the Pacific (LOOK)",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Turtle-hatchlings-rush-for-the-sea-on-Seal-Beach-credit-Robin-Riggs-Aquarium-of-the-Pacific-©.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243556",
-          "author": "Andy Corbley",
-          "description": "In early November, several exhausted Kansas families touched down in Algeria at 4:30 a.m. and were shocked at what was waiting for them. Dozens of representatives from the country’s government and hospitality sector were there, arms outstretched with flowers, happy to see them. They had come to repay a debt to the travelers—a debt of […]\nThe post Algeria Returns Kindness Shown by Kansans Who Welcomed its World Cup Team with the Trip of a Lifetime appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/algeria-returns-kindness-shown-by-kansans-who-welcomed-its-world-cup-team-with-the-trip-of-a-lifetime/",
-          "publishedOn": "2026-11-17T16:30:41.000Z",
-          "wordCount": 8850,
-          "title": "Algeria Returns Kindness Shown by Kansans Who Welcomed its World Cup Team with the Trip of a Lifetime",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screengrabs-retrieved-from-LAlgerie-fi-Kansas-City.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243528",
-          "author": "Daniel Kuhn",
-          "description": "Warren Buffett marked another Thanksgiving by converting thousands of Berkshire Hathaway shares into a charitable donation valued at about $5.5 billion.  In a short annual Thanksgiving message released with the donation, the billionaire investor and businessman wrote that the most powerful returns in life aren’t measured in stock prices. “Last Thanksgiving I wrote that kindness […]\nThe post Warren Buffett Gives Away $5.5 Billion in Thanksgiving Gift, Saying Kindness Is Priceless appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/warren-buffett-gives-away-5-5-billion-thanksgiving-gift/",
-          "publishedOn": "2026-11-17T15:55:24.000Z",
-          "wordCount": 8556,
-          "title": "Warren Buffett Gives Away $5.5 Billion in Thanksgiving Gift, Saying Kindness Is Priceless",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243552",
-          "author": "Andy Corbley",
-          "description": "The largest fleet of electric school buses in New York State is up and running in a South Bronx neighborhood where childhood asthma rates are more than twice the national average. Family-owned school bus company GVC has served schoolchildren with special needs in the Bronx for more than 30 years, and the company worked over […]\nThe post Largest Electric Bus Fleet in New York to Serve Bronx Neighborhood Elevated Asthma Rates appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/largest-electric-bus-fleet-in-new-york-to-serve-bronx-neighborhood-riddled-with-asthma/",
-          "publishedOn": "2026-11-17T14:00:28.000Z",
-          "wordCount": 8753,
-          "title": "Largest Electric Bus Fleet in New York to Serve Bronx Neighborhood Elevated Asthma Rates",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/GVCs-Michael-Townsend-scissors-still-in-hand-applauds-during-the-ribbon-cutting-ceremony-credit-Con-Edison-released.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243545",
-          "author": "Andy Corbley",
-          "description": "From a waterfall of fog to almighty storms and sunrises, the winners of the 2026 Weather Photographer of the Year competition have been announced. The competition run by the Royal Meteorological Society in the UK attracted over 5,500 entrants from around the world, with the judges’ winners selected by an international panel of experts in weather, climate, […]\nThe post A Waterfall of Fog and Lots of Lighting, These Images Won the UK’s Weather Photography Awards appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/a-waterfall-of-fog-and-almighty-storms-these-images-won-the-uks-weather-photography-awards/",
-          "publishedOn": "2026-11-17T12:30:18.000Z",
-          "wordCount": 8656,
-          "title": "A Waterfall of Fog and Lots of Lighting, These Images Won the UK’s Weather Photography Awards",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/AF333-Mares-de-niebla-Francisco-Bailon-Rodriguez-Low-res-e1794904256445.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/events061117/",
-          "author": "Good News Network",
-          "description": "56 years ago today, a patent on the first computer mouse was presented to the engineer and inventor Douglas Engelbart. He became an internet and computer pioneer at the Stanford Research Institute spearheading the creation of not only the computer mouse, but the development of hypertext, networked computers, and early graphical user interfaces. Using his […]\nThe post Good News in History, November 17 appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/events061117/",
-          "publishedOn": "2026-11-17T08:00:00.000Z",
-          "wordCount": 9829,
-          "title": "Good News in History, November 17",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/11/first-computer-mouse-SRI-International-cc-inventor-Douglas-C.-Engelbart-by-Alex-Handy-cc.jpg"
         }
       ]
     },
@@ -5650,6 +6335,86 @@
       "feedUrl": "https://reactormag.com/feed/",
       "siteUrl": "https://reactormag.com/",
       "articles": [
+        {
+          "id": "https://reactormag.com/?p=864900",
+          "author": "Alex Brown",
+          "description": "Alex Brown reviews a \"strong, well-written novel by a debut author from an underrepresented marginalized background.\"\nThe post <i>Salt Water Blood</i> by Manuia Heinrich Grapples With Colonization and Family Legacy appeared first on Reactor.",
+          "link": "https://reactormag.com/book-review-salt-water-blood/",
+          "publishedOn": "2026-12-16T20:00:00.000Z",
+          "wordCount": null,
+          "title": "Salt Water Blood by Manuia Heinrich Grapples With Colonization and Family Legacy",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=865364",
+          "author": "Vanessa Armstrong",
+          "description": "Did you know it’s illegal for there to be a Star Wars movie without a droid?\nThe post Adam Scott Will Voice the Droid You’re Looking For in <i>Star Wars: Starfighter</i> appeared first on Reactor.",
+          "link": "https://reactormag.com/adam-scott-voice-droid-star-wars-starfighter/",
+          "publishedOn": "2026-12-16T19:56:20.000Z",
+          "wordCount": null,
+          "title": "Adam Scott Will Voice the Droid You’re Looking For in Star Wars: Starfighter",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=864909",
+          "author": "Jenny Hamilton",
+          "description": "A gothic thriller about what happens when a girl take the leash off her rage.\nThe post In <i>Possession Island</i>, Sarah McCarry’s Sad Queer Girls Get Worse appeared first on Reactor.",
+          "link": "https://reactormag.com/review-possession-island/",
+          "publishedOn": "2026-12-16T19:30:00.000Z",
+          "wordCount": null,
+          "title": "In Possession Island, Sarah McCarry’s Sad Queer Girls Get Worse",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=865056",
+          "author": "Jo Walton",
+          "description": "On Ada Palmer, Marisa Lingen, Jane Austen, mystery, Medicis, and Mrs. Orwell\nThe post Jo Walton’s Reading List: November 2026 appeared first on Reactor.",
+          "link": "https://reactormag.com/jo-waltons-reading-list-november-2026/",
+          "publishedOn": "2026-12-16T19:00:00.000Z",
+          "wordCount": null,
+          "title": "Jo Walton’s Reading List: November 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=865172",
+          "author": "Ruthanna Emrys",
+          "description": "An enigmatic tale of holiday horror to close out the year...\nThe post Tis the Season To Be Scary: E. Nesbit’s “The Shadow” appeared first on Reactor.",
+          "link": "https://reactormag.com/reading-the-weird-e-nesbit-the-shadow/",
+          "publishedOn": "2026-12-16T18:00:00.000Z",
+          "wordCount": null,
+          "title": "Tis the Season To Be Scary: E. Nesbit’s “The Shadow”",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=864984",
+          "author": "Tobias Wilson-Bates",
+          "description": "The suffering is the point. \nThe post The Yuletide Suffering of Ebenezer Scrooge appeared first on Reactor.",
+          "link": "https://reactormag.com/the-yuletide-suffering-of-ebenezer-scrooge/",
+          "publishedOn": "2026-12-16T17:00:00.000Z",
+          "wordCount": null,
+          "title": "The Yuletide Suffering of Ebenezer Scrooge",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=865292",
+          "author": "Matthew Byrd",
+          "description": "You can't spoil a movie you don't understand\nThe post A Brief History of <i>Avengers: Doomsday</i> Actors Not Understanding What Happens in <i>Avengers: Doomsday</i> appeared first on Reactor.",
+          "link": "https://reactormag.com/a-brief-history-of-avengers-doomsday-actors-not-understanding-avengers-doomsday/",
+          "publishedOn": "2026-12-16T16:23:29.000Z",
+          "wordCount": null,
+          "title": "A Brief History of Avengers: Doomsday Actors Not Understanding What Happens in Avengers: Doomsday",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=865084",
+          "author": "Alex Brown",
+          "description": "It's time for one last ride with everyone’s favorite SecUnit\nThe post Martha Wells Book Club: <i>Platform Decay</i> appeared first on Reactor.",
+          "link": "https://reactormag.com/martha-wells-book-club-platform-decay/",
+          "publishedOn": "2026-12-16T16:00:00.000Z",
+          "wordCount": null,
+          "title": "Martha Wells Book Club: Platform Decay",
+          "imageUrl": null
+        },
         {
           "id": "https://reactormag.com/?p=864902",
           "author": "Natalie Zutter",
@@ -6077,6 +6842,61 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=428873",
+          "author": "Michael Kozlowski",
+          "description": "Spotify announced a major expansion to Audiobooks+, introducing a new 30-hour add-on tier, a 10,000-title Unlimited Listening Catalog, a household Family add-on, and a student discount.\nThe post Spotify Audiobooks+ now gives more listening time first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/audiobooks/spotify-audiobooks-now-gives-more-listening-time",
+          "publishedOn": "2026-12-17T10:03:59.000Z",
+          "wordCount": null,
+          "title": "Spotify Audiobooks+ now gives more listening time",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428877",
+          "author": "Michael Kozlowski",
+          "description": "Google is testing a new Focus Mode and Listening Mode for their Play Books and Audiobooks app for Android. It should eventually roll out to all users soon.\nThe post Google Play Audiobooks and e-books is testing a focus mode first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/audiobooks/google-play-audiobooks-and-e-books-is-testing-a-focus-mode",
+          "publishedOn": "2026-12-17T10:03:47.000Z",
+          "wordCount": null,
+          "title": "Google Play Audiobooks and e-books is testing a focus mode",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428869",
+          "author": "Michael Kozlowski",
+          "description": "Pocketbook, Remarkable, Boox, XTEINK and Amazon all released plenty of new e-readers in 2026. What one did you buy?\nThe post What e-reader did you buy in 2026? first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/electronic-readers/what-e-reader-did-you-buy-in-2026",
+          "publishedOn": "2026-12-17T01:29:20.000Z",
+          "wordCount": null,
+          "title": "What e-reader did you buy in 2026?",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428865",
+          "author": "Michael Kozlowski",
+          "description": "Amazon is discontinuing Amazon Appstore support for 2012 and older Kindle Fire tablets starting January 15, 2027,\nThe post Amazon will discontinue Amazon App Store on old Fire Tablets first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/kindle/amazon-will-discontinue-amazon-app-store-on-old-fire-tablets",
+          "publishedOn": "2026-12-16T18:24:59.000Z",
+          "wordCount": null,
+          "title": "Amazon will discontinue Amazon App Store on old Fire Tablets",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428857",
+          "author": "Michael Kozlowski",
+          "description": "Rakuten Kobo will soon be discontinuing the Kobo Rewards system on all newer and older e-readers.  The company is pointing to their StoryGraph integrator as a replacement.\nThe post Rakuten Kobo is dropping Reading awards first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/kobo-ereader-news/rakuten-kobo-is-dropping-reading-awards",
+          "publishedOn": "2026-12-16T16:39:11.000Z",
+          "wordCount": null,
+          "title": "Rakuten Kobo is dropping Reading awards",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=428853",
           "author": "Michael Kozlowski",
