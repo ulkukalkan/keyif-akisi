@@ -1430,6 +1430,56 @@
       "siteUrl": "https://www.theverge.com",
       "articles": [
         {
+          "id": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+          "author": null,
+          "description": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+          "publishedOn": "2026-12-19T15:00:00.000Z",
+          "wordCount": 6053,
+          "title": "The Verge’s 2026 holiday gift guide for kids",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "author": null,
+          "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+          "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "publishedOn": "2026-12-19T15:00:00.000Z",
+          "wordCount": 34278,
+          "title": "The year AI got better, and the backlash got worse",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "author": null,
+          "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
+          "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "publishedOn": "2026-12-19T14:00:00.000Z",
+          "wordCount": 7390,
+          "title": "Of course AI can’t make GTA VI",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+          "author": null,
+          "description": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside references to its measurement tests. I'm sure the discovery was surprising, and in the video, senior display tester Samuel Breton says they [&#8230;]",
+          "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+          "publishedOn": "2026-12-19T14:00:00.000Z",
+          "wordCount": 7077,
+          "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "author": null,
+          "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary [&#8230;]",
+          "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "publishedOn": "2026-12-19T13:00:00.000Z",
+          "wordCount": 9293,
+          "title": "Our favorite Installer things of 2026",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0%2C3.4314055370866%2C100%2C93.137188925827&w=1200"
+        },
+        {
           "id": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
           "author": null,
           "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]",
@@ -2824,6 +2874,21 @@
       "siteUrl": "https://fashionista.com",
       "articles": [
         {
+          "id": "https://fashionista.com/2026/12/fashion-news-you-need-to-know-december-19",
+          "author": "Fashionista",
+          "description": "A must-read roundup of our most popular stories of the week.",
+          "link": "https://fashionista.com/2026/12/fashion-news-you-need-to-know-december-19",
+          "publishedOn": "2026-12-19T13:00:00.000Z",
+          "wordCount": null,
+          "title": "ICYMI: The Most Memorable Fashion Magazine Covers of 2026, House of Memoir Is Betting on Cultural Storytelling &amp; Taffeta Is Back",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwOTY3/visuals-20.jpg?profile=rss",
+            "length": "309471",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwOTY3/visuals-20.jpg?profile=rss"
+        },
+        {
           "id": "https://fashionista.com/2026/12/good-american-9-million-fired-employee-lawsuit",
           "author": "Neia Dizon",
           "description": "Plus, Vogue Ireland set for 2027 debut.",
@@ -4016,6 +4081,26 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238912768&preview=true&preview_id=1238912768",
+          "author": "Jason O'Bryan",
+          "description": "Here's how to make the season merry and bright.",
+          "link": "https://robbreport.com/food-drink/spirits/best-christmas-cocktail-recipes-1238912768/",
+          "publishedOn": "2026-12-19T18:00:00.000Z",
+          "wordCount": 12004,
+          "title": "The 13 Best Holiday Cocktails to Make This Season",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2024/12/hot_toddy.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238871764&preview=true&preview_id=1238871764",
+          "author": "Justin Fenner",
+          "description": "Men's outerwear is getting an upgrade this fall-winter. Pulling a double has never looked so good.",
+          "link": "https://robbreport.com/style/menswear/best-reversible-coats-jackets-1238871764/",
+          "publishedOn": "2026-12-19T16:00:00.000Z",
+          "wordCount": 8552,
+          "title": "Reversible Outerwear Has Never Looked Better—and These Coats Prove It",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/1226_RR_Fashion_5.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238920198&preview=true&preview_id=1238920198",
           "author": "Bryan Hood",
           "description": "The EV maker built 71 examples of the boundary-pushing hypercar.",
@@ -4532,6 +4617,86 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b26c1468ad25c548ba692eb",
+          "author": "Anna Cafolla",
+          "description": "Come rain, shine, and a New York cold snap, Blake Lively is taking her covetable collection of suede Hermès bags out for a spin.",
+          "link": "https://www.vogue.com/article/blake-lively-winter-handbags-are-not-for-the-faint-of-heart-2026-12-19",
+          "publishedOn": "2026-12-19T18:04:52.000Z",
+          "wordCount": 26252,
+          "title": "Blake Lively’s Winter Handbags Are Not for the Faint of Heart",
+          "imageUrl": "https://assets.vogue.com/photos/6b26c6928ad25c548ba692f0/16:9/w_1280,c_limit/2309912879"
+        },
+        {
+          "id": "6b26b5228ad25c548ba692e7",
+          "author": "Anna Cafolla",
+          "description": "The Duke and Duchess of Sussex have touched down in Los Angeles with their two children for a Montecito Christmas with Meghan’s mom.",
+          "link": "https://www.vogue.com/article/christmas-in-california-meghan-markle-prince-harry-sussex",
+          "publishedOn": "2026-12-19T17:08:55.000Z",
+          "wordCount": 26743,
+          "title": "What Does a California Christmas Look Like for the Sussex Family?",
+          "imageUrl": "https://assets.vogue.com/photos/6b26b864b482093474d9d4dc/16:9/w_1280,c_limit/2304428045"
+        },
+        {
+          "id": "6b2657132b959018c1c6267f",
+          "author": "Anna Cafolla",
+          "description": "Jacob Elordi has had quite the year in grooming. His latest haircut, debuted in Aspen with girlfriend Kendall Jenner, is a little closer to home.",
+          "link": "https://www.vogue.com/article/has-jacob-elordi-ever-looked-more-australian-2026-12-19",
+          "publishedOn": "2026-12-19T17:00:00.000Z",
+          "wordCount": 26102,
+          "title": "Has Jacob Elordi Ever Looked More Australian?",
+          "imageUrl": "https://assets.vogue.com/photos/6b26b2bd2156a2961e60bbff/16:9/w_1280,c_limit/BGUS_3763561_036.jpg"
+        },
+        {
+          "id": "6b2014827385e4e50dc4f5cc",
+          "author": "Anna Grace Lee",
+          "description": "The five-time WNBA MVP A’ja Wilson and her longtime partner Bam Adebayo open up to Vogue exclusively about their next chapter: “I’m able to do this—to carry, but also to still be badass.”",
+          "link": "https://www.vogue.com/article/aja-wilson-and-bam-adebayo-pregnancy-engagement-announcement-exclusive",
+          "publishedOn": "2026-12-19T16:00:00.000Z",
+          "wordCount": 28536,
+          "title": "A’ja Wilson Is Pregnant and Engaged to Bam Adebayo: ‘It Was a Speechless Moment’",
+          "imageUrl": "https://assets.vogue.com/photos/6b202d79e65b87a759920d27/16:9/w_1280,c_limit/1226_AjaPortrait_GesiSchilling_04.jpg"
+        },
+        {
+          "id": "6b2538fe284d5e7e4c0cf048",
+          "author": "Nicole Kliest",
+          "description": "The show’s executive producer and writer share a behind-the-scenes look at how ‘The Gilded Age’ incorporates a real-life gossip column from the 1880s into the show’s juiciest plot points.",
+          "link": "https://www.vogue.com/article/gilded-age-gossip-column-town-topics",
+          "publishedOn": "2026-12-19T13:01:18.000Z",
+          "wordCount": 27124,
+          "title": "The Real-Life Gossip Column That Terrorized Gilded Age High Society",
+          "imageUrl": "https://assets.vogue.com/photos/6b253a9d84c59592d7d59682/16:9/w_1280,c_limit/kelley-curran_1.jpg"
+        },
+        {
+          "id": "66bcbb903eab346958554633",
+          "author": "Irene Kim",
+          "description": "Emily in Paris is coming to an end. Here, some cues she could take from the locals.",
+          "link": "https://www.vogue.com/article/what-emily-should-actually-wear-in-paris-according-to-the-street-style-set",
+          "publishedOn": "2026-12-19T11:00:00.000Z",
+          "wordCount": 26404,
+          "title": "What Emily Should Actually Wear in Paris, According to the Street-Style Set",
+          "imageUrl": "https://assets.vogue.com/photos/6a4ee110438d3b33f984fa0d/16:9/w_1280,c_limit/PARISCOUTUREFW26_STREETSTYLE_DAY3_PHILOH_26.jpg"
+        },
+        {
+          "id": "6b24769992335902d20978b5",
+          "author": "Fred Sahai",
+          "description": "Heading to Canada? Here's where to stay, eat, shop, and do everything in between—according to a local Vogue staffer.",
+          "link": "https://www.vogue.com/article/local-guide-to-montreal",
+          "publishedOn": "2026-12-19T11:00:00.000Z",
+          "wordCount": 31796,
+          "title": "A Local’s Guide to Montreal",
+          "imageUrl": "https://assets.vogue.com/photos/6b25e1f85ffd6a2304636a8c/16:9/w_1280,c_limit/1033846914"
+        },
+        {
+          "id": "6b26532d9ca7f2cfa5191a42",
+          "author": "Anna Cafolla",
+          "description": "In town for boyfriend Timothée Chalamet’s “Saturday Night Live” hosting gig, Kylie Jenner made a quick trip to the hair salon.",
+          "link": "https://www.vogue.com/article/kylie-jenner-is-getting-a-head-start-on-her-new-year-haircut-2026-12-19",
+          "publishedOn": "2026-12-19T10:00:43.000Z",
+          "wordCount": 26160,
+          "title": "Kylie Jenner Is Getting a Head Start on Her New Year Haircut",
+          "imageUrl": "https://assets.vogue.com/photos/6b2653400402385727fa55a5/16:9/w_1280,c_limit/2303602423"
+        },
         {
           "id": "6b25b034284d5e7e4c0d061d",
           "author": "Anna Cafolla",
@@ -6110,6 +6275,26 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMiwwFBVV95cUxNUmQ2TmlRYUUtNTQxLWs1cXFuLU1RZzZ2T3lYUWNaX2NMS3ZyQ1RxVXBnMkdCZVVKQ2Zhc21tOHpkdFZDUDhFbzZnZzg1cTBDcGlLM2ZPaWNPRGhyTzNvTnM3UDBna2Rkckl3V3hpUEN3NEdfR2ZFbGdkMEFRUU9RM182bGxFVXlTWXkwLVBScVpXYU11UG1nRDVFVVlSazNpWk1mbGJpN3NHWUl4allSRFlLOF8xWmtJcElmRjJIOElncmM",
+          "author": null,
+          "description": "See photos as skaters preview Vortex Roller Rink at old Macy's in Salem  Statesman Journal",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUmQ2TmlRYUUtNTQxLWs1cXFuLU1RZzZ2T3lYUWNaX2NMS3ZyQ1RxVXBnMkdCZVVKQ2Zhc21tOHpkdFZDUDhFbzZnZzg1cTBDcGlLM2ZPaWNPRGhyTzNvTnM3UDBna2Rkckl3V3hpUEN3NEdfR2ZFbGdkMEFRUU9RM182bGxFVXlTWXkwLVBScVpXYU11UG1nRDVFVVlSazNpWk1mbGJpN3NHWUl4allSRFlLOF8xWmtJcElmRjJIOElncmM?oc=5",
+          "publishedOn": "2026-12-19T13:00:00.000Z",
+          "wordCount": 12722,
+          "title": "See photos as skaters preview Vortex Roller Rink at old Macy's in Salem - Statesman Journal",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMinAFBVV95cUxOdFVuMjRibFBKT3ZENERyeDllWm1yejI1T0thZkFtY2lYTWpwbVMtVzBOb1J3LTF6RkRXZ0phamxvWHJ6eXoxMzVCQVJidDVGZnhnUjV0cm5Hb3gySlRvbjV3N25ha1lFd05jMjUySm9lTXY1T2JlbXlvOEJVWTM1NGIyOVFabVZHUFF4QnNlNVdCeE5DczhWZXhLRnc",
+          "author": null,
+          "description": "Atlanta Hawks bring the skating rink to center court  https://www.uatl.com/",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdFVuMjRibFBKT3ZENERyeDllWm1yejI1T0thZkFtY2lYTWpwbVMtVzBOb1J3LTF6RkRXZ0phamxvWHJ6eXoxMzVCQVJidDVGZnhnUjV0cm5Hb3gySlRvbjV3N25ha1lFd05jMjUySm9lTXY1T2JlbXlvOEJVWTM1NGIyOVFabVZHUFF4QnNlNVdCeE5DczhWZXhLRnc?oc=5",
+          "publishedOn": "2026-12-19T12:00:00.000Z",
+          "wordCount": 12722,
+          "title": "Atlanta Hawks bring the skating rink to center court - https://www.uatl.com/",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMikgFBVV95cUxONkYybTFWRGdxdEdmTkpqWTdTNG5iMnNBOGRNcFdGMWxfcXNoV0NFdGdBUkoyVDVpMURwa2NvaDVGRVFXSGZ4V1c5S3pQVGJ2ZDRGYTBoZzZQQ3Q4Z1RHelVKanppVUZsVFlnVTBXbXdqNzJNYmctODFTUHdVWGwxalJuVDEwNFFPQmlnQjhSVVRwZ9IBlgFBVV95cUxPR01WdjZwVHYyVF9adEdpVmM1SHpPNnNQVkhXbi02S2k0ZzRQRVlhTUdvdU42Rmp6Qm5GTVdrNmdBQ0JaT18tX2FkQW9VdXhORjVYRHU4aUNYcDVwNmktQ1o2bEZmb3M1MUtJLWJkX1F4VUVaVF9ZcFhYeFhMZzZDYThPbFZvbjlaNVVBb1owZzVJTm9LWGc",
           "author": null,
           "description": "Heritage students shine at National Roller Skating C’ship  Daily Excelsior",
@@ -6741,6 +6926,21 @@
       "siteUrl": "https://so-sew-easy.com/",
       "articles": [
         {
+          "id": "https://so-sew-easy.com/?p=16980",
+          "author": "So Sew Easy",
+          "description": "This is a free kiss lock coin purse pattern for an 8.5 cm (3 3/8 inch) half-round sew-in purse frame. Two outer pieces, two lining pieces, boxed corners and a 1/4 inch seam, then the finished purse is hand sewn into the frame through the holes along its edge. It …  Continue reading →",
+          "link": "https://so-sew-easy.com/how-to-sew-coin-purse-with-a-sew-in-purse-frame/",
+          "publishedOn": "2026-12-19T10:38:37.000Z",
+          "wordCount": 7282,
+          "title": "Free Kiss Lock Coin Purse Pattern: Sew-In Purse Frame Tutorial",
+          "enclosure": {
+            "url": "https://so-sew-easy.com/wp-content/uploads/2015/04/Featured7.jpg",
+            "length": "52454",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2015/04/Featured7.jpg"
+        },
+        {
           "id": "https://so-sew-easy.com/?p=84931",
           "author": "Mayra Cecilia",
           "description": "What is chiffon? It is the fabric that makes a scarf float and a sleeve blur, and it is also the fabric that has made more than one good sewist put the machine away for the afternoon. I have sewn a fair amount of it, some beautifully and some very …  Continue reading →",
@@ -6912,6 +7112,36 @@
       "feedUrl": "https://www.themarginalian.org/feed/",
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
+        {
+          "id": "https://www.themarginalian.org/?p=88599",
+          "author": "Maria Popova",
+          "description": "This year, the twentieth of The Marginalian, was a peculiar year. I spent much of it in the remote wilderness of the other hemisphere, so far from any library or bookstore that I didn’t see a finished copy of my own book, seven years in the making, until long after its publication. The infinite hours I poured into searching for meaning in matter — lichen and serpentine, clay and wood — made it all the more urgent that the little time left for reading be spent on good books, books that repay with the touch of the timeless. Here are… read article",
+          "link": "https://www.themarginalian.org/2026/12/19/best-books-2026/",
+          "publishedOn": "2026-12-19T17:26:05.000Z",
+          "wordCount": 1948,
+          "title": "Trees, Stars, and Golden Birds: Favorite Books of 2026",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2012/01/books1.jpg?fit=600%2C315&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=86958",
+          "author": "Maria Popova",
+          "description": "They are so far out of sight for us, creatures of the upper world, that we don’t readily think of them. But as soon as we do, as soon as we plunge the mind into the cold dark humus to which the body will one day return, they become a spell against despair and a consecration of all that is alive. Beneath our feet, roots spread fractal and pulmonary, veining the biosphere with the bloodstream of life. The word itself shares its root with “radical” and “race” in the Latin radix — the origin point from which all things centripetally… read article",
+          "link": "https://www.themarginalian.org/2026/12/19/roots/",
+          "publishedOn": "2026-12-19T12:43:27.000Z",
+          "wordCount": 2312,
+          "title": "Roots and the Meaning of Life",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/03/roots0.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=86907",
+          "author": "Maria Popova",
+          "description": "Language is a container for thought and feeling that shapes the contents. The great danger is that we come to mistake the shape for the substance, reducing concepts and experiences we cannot name or contain to the words tasked with holding the spill of the ineffable. (This is what makes The Dictionary of Obscure Sorrows so miraculous.) The more complex and tessellated the concept, the emotion, the experience, the more deficient the word for it and the more urgent the yearning to speak it with the tongue of the mind, to give it shape in sound and meaning in metaphor.… read article",
+          "link": "https://www.themarginalian.org/2026/12/19/sprezzatura/",
+          "publishedOn": "2026-12-19T09:00:25.000Z",
+          "wordCount": 2508,
+          "title": "Finding Sanity in Sprezzatura: The Lost 16th-century Italian Art of Living with Fluency, Serenity, and Openness to Wonder",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2021/06/margaretcook_leavesofgrass00.jpg?fit=1200%2C630&ssl=1"
+        },
         {
           "id": "https://www.themarginalian.org/?p=86814",
           "author": "Maria Popova",
@@ -9108,6 +9338,28 @@
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
         {
+          "id": "https://goodereader.com/blog/?p=428917",
+          "author": "Markus Reily",
+          "description": "E-readers are very good at one thing: giving you a quiet place to read. That advantage matters even more now that phones, tablets and laptops are crowded with notifications, feeds and open tabs.\nThe post 6 Practical Ways an AI Assistant Can Help With Long Digital Reading first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/electronic-readers/6-practical-ways-an-ai-assistant-can-help-with-long-digital-reading/",
+          "publishedOn": "2026-12-19T17:07:07.000Z",
+          "wordCount": null,
+          "title": "6 Practical Ways an AI Assistant Can Help With Long Digital Reading",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428912",
+          "author": "Michael Kozlowski",
+          "description": "The Harry Potter TV show that is based on the first book by J. K. Rowling will launch on Christmas Day on HBO Max and Crave in Canada.\nThe post New Harry Potter HBO show debuts on Christmas first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/technology/new-harry-potter-hbo-show-debuts-on-christmas/",
+          "publishedOn": "2026-12-18T19:37:09.000Z",
+          "wordCount": null,
+          "title": "New Harry Potter HBO show debuts on Christmas",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
           "id": "https://goodereader.com/blog/?p=428912",
           "author": "Michael Kozlowski",
           "description": "The Harry Potter TV show that is based on the first book by J. K. Rowling will launch on Christmas Day on HBO Max and Crave in Canada.\nThe post New Harry Potter HBO show debuts on Christmas first appeared on Good e-Reader.",
@@ -9115,6 +9367,17 @@
           "publishedOn": "2026-12-18T19:37:09.000Z",
           "wordCount": null,
           "title": "New Harry Potter HBO show debuts on Christmas",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428906",
+          "author": "Michael Kozlowski",
+          "description": "Amazon Kindle Recaps is now available on Kindle for Android. The app was updated for the AI feature that generates short plot and character-arc refreshers for books.\nThe post Kindle Recaps is now available for Kindle for Android first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/kindle/kindle-recaps-is-now-available-for-kindle-for-android/",
+          "publishedOn": "2026-12-18T19:21:14.000Z",
+          "wordCount": null,
+          "title": "Kindle Recaps is now available for Kindle for Android",
           "itunes": {},
           "imageUrl": null
         },
@@ -9133,10 +9396,32 @@
           "id": "https://goodereader.com/blog/?p=428900",
           "author": "Markus Reily",
           "description": "The College Board estimates that the average net cost of attendance for first-time, full-time students in 2026-27, after grant aid and including tuition, housing, books, transportation and other expenses, is $21,660\nThe post Reading More, Spending Less: A Student’s Guide to Course Materials and Funding a Degree first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/digital-education/reading-more-spending-less-a-students-guide-to-course-materials-and-funding-a-degree/",
+          "publishedOn": "2026-12-18T16:36:45.000Z",
+          "wordCount": null,
+          "title": "Reading More, Spending Less: A Student’s Guide to Course Materials and Funding a Degree",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428900",
+          "author": "Markus Reily",
+          "description": "The College Board estimates that the average net cost of attendance for first-time, full-time students in 2026-27, after grant aid and including tuition, housing, books, transportation and other expenses, is $21,660\nThe post Reading More, Spending Less: A Student’s Guide to Course Materials and Funding a Degree first appeared on Good e-Reader.",
           "link": "https://goodereader.com/blog/digital-education/reading-more-spending-less-a-students-guide-to-course-materials-and-funding-a-degree",
           "publishedOn": "2026-12-18T16:36:45.000Z",
           "wordCount": null,
           "title": "Reading More, Spending Less: A Student’s Guide to Course Materials and Funding a Degree",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428896",
+          "author": "Markus Reily",
+          "description": "There are many people who have NOOKs but also enjoy going to a bookstore. Giving a gift that they can use on the NOOK and at the bookstore removes the worry about what they will choose, because they can select it themselves.\nThe post Barnes & Noble gift card for NOOK e-books and in-store books, one card for both first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/barnes-and-noble-nook-ereader-news/barnes-noble-gift-card-for-nook-e-books-and-in-store-books-one-card-for-both/",
+          "publishedOn": "2026-12-18T15:59:52.000Z",
+          "wordCount": null,
+          "title": "Barnes & Noble gift card for NOOK e-books and in-store books, one card for both",
           "itunes": {},
           "imageUrl": null
         },
@@ -9155,10 +9440,32 @@
           "id": "https://goodereader.com/blog/?p=428889",
           "author": "Michael Kozlowski",
           "description": "Before its shutdown, it listed tens of millions of books and hundreds of millions of papers. There was around 72 million books and 239.5 million papers as of early December 2026.\nThe post This is the end of Anna’s Archive first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/ebook-and-audiobook-piracy-news/this-is-the-end-of-annas-archive/",
+          "publishedOn": "2026-12-17T16:38:21.000Z",
+          "wordCount": null,
+          "title": "This is the end of Anna’s Archive",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428889",
+          "author": "Michael Kozlowski",
+          "description": "Before its shutdown, it listed tens of millions of books and hundreds of millions of papers. There was around 72 million books and 239.5 million papers as of early December 2026.\nThe post This is the end of Anna’s Archive first appeared on Good e-Reader.",
           "link": "https://goodereader.com/blog/ebook-and-audiobook-piracy-news/this-is-the-end-of-annas-archive",
           "publishedOn": "2026-12-17T16:38:21.000Z",
           "wordCount": null,
           "title": "This is the end of Anna’s Archive",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428873",
+          "author": "Michael Kozlowski",
+          "description": "Spotify announced a major expansion to Audiobooks+, introducing a new 30-hour add-on tier, a 10,000-title Unlimited Listening Catalog, a household Family add-on, and a student discount.\nThe post Spotify Audiobooks+ now gives more listening time first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/audiobooks/spotify-audiobooks-now-gives-more-listening-time/",
+          "publishedOn": "2026-12-17T10:03:59.000Z",
+          "wordCount": null,
+          "title": "Spotify Audiobooks+ now gives more listening time",
           "itunes": {},
           "imageUrl": null
         },
@@ -9177,10 +9484,32 @@
           "id": "https://goodereader.com/blog/?p=428877",
           "author": "Michael Kozlowski",
           "description": "Google is testing a new Focus Mode and Listening Mode for their Play Books and Audiobooks app for Android. It should eventually roll out to all users soon.\nThe post Google Play Audiobooks and e-books is testing a focus mode first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/audiobooks/google-play-audiobooks-and-e-books-is-testing-a-focus-mode/",
+          "publishedOn": "2026-12-17T10:03:47.000Z",
+          "wordCount": null,
+          "title": "Google Play Audiobooks and e-books is testing a focus mode",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428877",
+          "author": "Michael Kozlowski",
+          "description": "Google is testing a new Focus Mode and Listening Mode for their Play Books and Audiobooks app for Android. It should eventually roll out to all users soon.\nThe post Google Play Audiobooks and e-books is testing a focus mode first appeared on Good e-Reader.",
           "link": "https://goodereader.com/blog/audiobooks/google-play-audiobooks-and-e-books-is-testing-a-focus-mode",
           "publishedOn": "2026-12-17T10:03:47.000Z",
           "wordCount": null,
           "title": "Google Play Audiobooks and e-books is testing a focus mode",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428869",
+          "author": "Michael Kozlowski",
+          "description": "Pocketbook, Remarkable, Boox, XTEINK and Amazon all released plenty of new e-readers in 2026. What one did you buy?\nThe post What e-reader did you buy in 2026? first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/electronic-readers/what-e-reader-did-you-buy-in-2026/",
+          "publishedOn": "2026-12-17T01:29:20.000Z",
+          "wordCount": null,
+          "title": "What e-reader did you buy in 2026?",
           "itunes": {},
           "imageUrl": null
         },
@@ -9199,10 +9528,32 @@
           "id": "https://goodereader.com/blog/?p=428865",
           "author": "Michael Kozlowski",
           "description": "Amazon is discontinuing Amazon Appstore support for 2012 and older Kindle Fire tablets starting January 15, 2027,\nThe post Amazon will discontinue Amazon App Store on old Fire Tablets first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/kindle/amazon-will-discontinue-amazon-app-store-on-old-fire-tablets/",
+          "publishedOn": "2026-12-16T18:24:59.000Z",
+          "wordCount": null,
+          "title": "Amazon will discontinue Amazon App Store on old Fire Tablets",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428865",
+          "author": "Michael Kozlowski",
+          "description": "Amazon is discontinuing Amazon Appstore support for 2012 and older Kindle Fire tablets starting January 15, 2027,\nThe post Amazon will discontinue Amazon App Store on old Fire Tablets first appeared on Good e-Reader.",
           "link": "https://goodereader.com/blog/kindle/amazon-will-discontinue-amazon-app-store-on-old-fire-tablets",
           "publishedOn": "2026-12-16T18:24:59.000Z",
           "wordCount": null,
           "title": "Amazon will discontinue Amazon App Store on old Fire Tablets",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428857",
+          "author": "Michael Kozlowski",
+          "description": "Rakuten Kobo will soon be discontinuing the Kobo Rewards system on all newer and older e-readers.  The company is pointing to their StoryGraph integrator as a replacement.\nThe post Rakuten Kobo is dropping Reading awards first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/kobo-ereader-news/rakuten-kobo-is-dropping-reading-awards/",
+          "publishedOn": "2026-12-16T16:39:11.000Z",
+          "wordCount": null,
+          "title": "Rakuten Kobo is dropping Reading awards",
           "itunes": {},
           "imageUrl": null
         },
@@ -9221,10 +9572,32 @@
           "id": "https://goodereader.com/blog/?p=428853",
           "author": "Michael Kozlowski",
           "description": "It does not appear that Barnes and Noble is running any holiday sales on the NOOK e-readers or their tablets.\nThe post Barnes and Noble is not discounting the NOOK e-readers first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/barnes-and-noble-nook-ereader-news/barnes-and-noble-is-not-discounting-the-nook-e-readers/",
+          "publishedOn": "2026-12-16T09:16:35.000Z",
+          "wordCount": null,
+          "title": "Barnes and Noble is not discounting the NOOK e-readers",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428853",
+          "author": "Michael Kozlowski",
+          "description": "It does not appear that Barnes and Noble is running any holiday sales on the NOOK e-readers or their tablets.\nThe post Barnes and Noble is not discounting the NOOK e-readers first appeared on Good e-Reader.",
           "link": "https://goodereader.com/blog/barnes-and-noble-nook-ereader-news/barnes-and-noble-is-not-discounting-the-nook-e-readers",
           "publishedOn": "2026-12-16T09:16:35.000Z",
           "wordCount": null,
           "title": "Barnes and Noble is not discounting the NOOK e-readers",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428848",
+          "author": "Michael Kozlowski",
+          "description": "Holiday promotions run from December 11-December 24, with free expedited shipping on all Kobo Clara Colour and Kobo Libra Colour.\nThe post Rakuten Kobo expands their holiday promotions first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/kobo-ereader-news/rakuten-kobo-expands-their-holiday-promotions/",
+          "publishedOn": "2026-12-16T09:07:01.000Z",
+          "wordCount": null,
+          "title": "Rakuten Kobo expands their holiday promotions",
           "itunes": {},
           "imageUrl": null
         },
