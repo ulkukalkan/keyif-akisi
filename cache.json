@@ -6,6 +6,26 @@
       "siteUrl": "https://www.sciencedaily.com/news/top/",
       "articles": [
         {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+          "author": null,
+          "description": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+          "publishedOn": "2026-12-19T04:11:40.000Z",
+          "wordCount": 2042,
+          "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/honey-bee-close-up.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+          "author": null,
+          "description": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+          "publishedOn": "2026-12-19T02:35:19.000Z",
+          "wordCount": 2050,
+          "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/double-subduction-zone-locations.webp"
+        },
+        {
           "id": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
           "author": null,
           "description": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
@@ -903,6 +923,46 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+          "publishedOn": "2026-12-19T05:05:00.000Z",
+          "wordCount": 2768,
+          "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=1024&h=1024&fit=clip"
+        },
+        {
+          "id": "https://www.nasa.gov/?p=1071869",
+          "author": "Norman Schaeffler",
+          "description": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
+          "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+          "publishedOn": "2026-12-19T03:21:02.000Z",
+          "wordCount": 4359,
+          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg"
+        },
+        {
+          "id": "https://www.nasa.gov/?p=1074907",
+          "author": "Sonja Caldwell",
+          "description": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
+          "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+          "publishedOn": "2026-12-18T23:22:21.000Z",
+          "wordCount": 4313,
+          "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/02/gsfc_20171208_archive_e001862orig.jpg"
+        },
+        {
+          "id": "https://www.nasa.gov/?p=1074385",
+          "author": "Daniel Boyette",
+          "description": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.  Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
+          "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+          "publishedOn": "2026-12-18T20:21:49.000Z",
+          "wordCount": 4608,
+          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg"
+        },
+        {
           "id": "https://www.nasa.gov/?p=1074930",
           "author": "Diana Fitzgerald",
           "description": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
@@ -1369,6 +1429,36 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+          "author": null,
+          "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+          "publishedOn": "2026-12-18T23:47:42.000Z",
+          "wordCount": 5025,
+          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "author": null,
+          "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "publishedOn": "2026-12-18T23:04:08.000Z",
+          "wordCount": 3314,
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+          "author": null,
+          "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
+          "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+          "publishedOn": "2026-12-18T22:37:33.000Z",
+          "wordCount": 3462,
+          "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
         {
           "id": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
           "author": null,
@@ -2056,6 +2146,36 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3201166",
+          "author": "Julie Bort",
+          "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+          "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "publishedOn": "2026-12-18T23:43:27.000Z",
+          "wordCount": 3399,
+          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201173",
+          "author": "Sarah Perez",
+          "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "publishedOn": "2026-12-18T22:19:44.000Z",
+          "wordCount": 3243,
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201329",
+          "author": "Rebecca Bellan",
+          "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+          "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "publishedOn": "2026-12-18T20:48:26.000Z",
+          "wordCount": 3945,
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801"
+        },
         {
           "id": "https://techcrunch.com/?p=3201021",
           "author": "Ivan Mehta",
@@ -3896,6 +4016,46 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238920198&preview=true&preview_id=1238920198",
+          "author": "Bryan Hood",
+          "description": "The EV maker built 71 examples of the boundary-pushing hypercar.",
+          "link": "https://robbreport.com/motors/cars/rimac-announced-end-rimac-production-1238920198/",
+          "publishedOn": "2026-12-19T00:00:00.000Z",
+          "wordCount": 8763,
+          "title": "The Final Rimac Nevera Just Rolled Off the Production Line",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/final-rimac-nevera-01.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238915169&preview=true&preview_id=1238915169",
+          "author": "Demetrius Simms",
+          "description": "Prices in the Park City ski-in/ski-out development start at around $3 million and exceed $20 million.",
+          "link": "https://robbreport.com/shelter/homes-for-sale/waldorf-astoria-deer-valley-residences-sales-1238915169/",
+          "publishedOn": "2026-12-18T23:00:00.000Z",
+          "wordCount": 9021,
+          "title": "Waldorf Astoria Brings 105 Branded Residences to Deer Valley’s New East Village",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/WaldorfAstoria_Residences_DeerValley_13.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238917886",
+          "author": "Jonah Flicker",
+          "description": "This añejo matured in PX Sherry casks joins the brand's core portfolio.",
+          "link": "https://robbreport.com/food-drink/spirits/house-of-rare-anejo-tequila-sherry-cask-matured-1238917886/",
+          "publishedOn": "2026-12-18T22:00:00.000Z",
+          "wordCount": 8609,
+          "title": "House of Rare Aged This New Tequila Like a Fine Scotch",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/House_Of_Rare_Anejo_Tequila.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238915921&preview=true&preview_id=1238915921",
+          "author": "Wendy Bowman",
+          "description": "Held by the same family for more than three decades, the property could shatter a residential price record.",
+          "link": "https://robbreport.com/shelter/celebrity-homes/347-acre-coastal-california-compound-santa-cruz-1238915921/",
+          "publishedOn": "2026-12-18T21:00:00.000Z",
+          "wordCount": 8986,
+          "title": "This $28.5 Million Coastal California Compound Spans Nearly 350 Acres Near Santa Cruz",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/LagunaRanch_CA_FI.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238916942&preview=true&preview_id=1238916942",
           "author": "Mark David",
           "description": "Known as the Hummingbird House, the Will Bruder-designed home in Arizona's Paradise Valley is organized around five intersecting circles.",
@@ -4372,6 +4532,56 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b25b034284d5e7e4c0d061d",
+          "author": "Anna Cafolla",
+          "description": "From sculptural copper curls to showgirl glamour, this week’s best beauty looks dialed up the drama just in time for the holidays.",
+          "link": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-19",
+          "publishedOn": "2026-12-19T09:00:00.000Z",
+          "wordCount": 25657,
+          "title": "Beauty Marks: The Best Beauty Looks of the Week",
+          "imageUrl": "https://assets.vogue.com/photos/6b25b09f1b5e14d10e9df8be/16:9/w_1280,c_limit/babskymakeup_1797530595_4054296273946516262_234002555.png"
+        },
+        {
+          "id": "69408b4a877f63ef1cf61b9d",
+          "author": "Jenny Berg",
+          "description": "Experts say the best powder foundations for mature skin are creamy, finely milled, and hydrating, with a balm-like texture that won’t settle into fine lines.",
+          "link": "https://www.vogue.com/article/powder-foundation-for-mature-skin",
+          "publishedOn": "2026-12-18T23:17:19.000Z",
+          "wordCount": 34323,
+          "title": "10 Best Powder Foundations for a Smoothing, Blurred Finish on Mature Skin",
+          "imageUrl": "https://assets.vogue.com/photos/693b450bc1218ae8bf9c8fba/16:9/w_1280,c_limit/4253-171.jpg"
+        },
+        {
+          "id": "6b24269b92335902d2096d14",
+          "author": "Elissa Suh",
+          "description": "The two works could hardly be more different, but Kate O’Flynn brings many of the same strengths to both “Widow’s Bay” and “Tender Loving Care”: an open, expressive face; an instinct for vulnerability; and, when the moment calls for it, a well-timed dance",
+          "link": "https://www.vogue.com/article/kate-oflynn-widows-bay-tender-loving-care-interview",
+          "publishedOn": "2026-12-18T21:54:50.000Z",
+          "wordCount": 31268,
+          "title": "‘Widow’s Bay’ and ‘Tender Loving Care’ Star Kate O’Flynn Looks Back on One Whirlwind of a Year",
+          "imageUrl": "https://assets.vogue.com/photos/6b25aa8ca3d3ed12ba1c2d76/16:9/w_1280,c_limit/2294737321"
+        },
+        {
+          "id": "67acda016619d45fdd13a6f3",
+          "author": "Conçetta Ciarlo, Valeriya Chupinina",
+          "description": "The best volumizing mascaras give lashes lift without weighing them down. We tapped makeup artist to weigh in on our favorite formulas by Chanel, Dior, Prada, and more.",
+          "link": "https://www.vogue.com/article/volumizing-mascaras",
+          "publishedOn": "2026-12-18T21:16:36.000Z",
+          "wordCount": 35669,
+          "title": "The Best Volumizing Mascaras for Big, Bold Lashes—No Falsies Required",
+          "imageUrl": "https://assets.vogue.com/photos/6b259f0da22d6b50aec4449b/16:9/w_1280,c_limit/260304_MERIT_VOLUMIZING_MASCARA_JEMIMA_SHOT_04_059.jpg"
+        },
+        {
+          "id": "6b23f1d4272a5d3802501dc0",
+          "author": "Alexandre Marain",
+          "description": "From Princess Diana to Gigi Hadid, the red boot has long had a fashionable following. Here’s how the street style set is wearing it now.",
+          "link": "https://www.vogue.com/article/red-boots-winter-trend",
+          "publishedOn": "2026-12-18T21:07:28.000Z",
+          "wordCount": 29000,
+          "title": "Gigi Hadid Joins the Red Boot Brigade",
+          "imageUrl": "https://assets.vogue.com/photos/6b23f1d46af4e39c4ce9a9a5/16:9/w_1280,c_limit/2309793346"
+        },
         {
           "id": "6ae07a60cbf3b99ea907f5a9",
           "author": null,
@@ -5900,6 +6110,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMikgFBVV95cUxONkYybTFWRGdxdEdmTkpqWTdTNG5iMnNBOGRNcFdGMWxfcXNoV0NFdGdBUkoyVDVpMURwa2NvaDVGRVFXSGZ4V1c5S3pQVGJ2ZDRGYTBoZzZQQ3Q4Z1RHelVKanppVUZsVFlnVTBXbXdqNzJNYmctODFTUHdVWGwxalJuVDEwNFFPQmlnQjhSVVRwZ9IBlgFBVV95cUxPR01WdjZwVHYyVF9adEdpVmM1SHpPNnNQVkhXbi02S2k0ZzRQRVlhTUdvdU42Rmp6Qm5GTVdrNmdBQ0JaT18tX2FkQW9VdXhORjVYRHU4aUNYcDVwNmktQ1o2bEZmb3M1MUtJLWJkX1F4VUVaVF9ZcFhYeFhMZzZDYThPbFZvbjlaNVVBb1owZzVJTm9LWGc",
+          "author": null,
+          "description": "Heritage students shine at National Roller Skating C’ship  Daily Excelsior",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONkYybTFWRGdxdEdmTkpqWTdTNG5iMnNBOGRNcFdGMWxfcXNoV0NFdGdBUkoyVDVpMURwa2NvaDVGRVFXSGZ4V1c5S3pQVGJ2ZDRGYTBoZzZQQ3Q4Z1RHelVKanppVUZsVFlnVTBXbXdqNzJNYmctODFTUHdVWGwxalJuVDEwNFFPQmlnQjhSVVRwZ9IBlgFBVV95cUxPR01WdjZwVHYyVF9adEdpVmM1SHpPNnNQVkhXbi02S2k0ZzRQRVlhTUdvdU42Rmp6Qm5GTVdrNmdBQ0JaT18tX2FkQW9VdXhORjVYRHU4aUNYcDVwNmktQ1o2bEZmb3M1MUtJLWJkX1F4VUVaVF9ZcFhYeFhMZzZDYThPbFZvbjlaNVVBb1owZzVJTm9LWGc?oc=5",
+          "publishedOn": "2026-12-18T22:56:56.000Z",
+          "wordCount": 12722,
+          "title": "Heritage students shine at National Roller Skating C’ship - Daily Excelsior",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMigwJBVV95cUxPMXBPMGtHNl83TFVFbzk0eGVybHYzZHY2TDNndTRBRTdzOGw2OEluVW9NUmotSURmQmFRV1dsRlFySFlkMkd3TVljeXVEd3pENnZoRUtNNi1mYkdXdk04MzdRQTJOM2dlMUVHZXVGa2NKczNXRVBZRjhVNWVOdUx3ek95TmdSMXZUUlJVWHpTRlhEY3Y1REhkMzkzcTJRU0hwQ1RSWnJlaEN0VVZ1VDV3MUUwMENQVGNlX1F5dG5WQ0VzUkQ2d0lNbU83SnBUWTUyNE12T1lTY0pKV3FuWlpwcnZzYnVzTkVzWl9iUE9QT2d2SXNtNFVvZFhqUzlMcHFzbG5R",
           "author": null,
           "description": "The National Building Museum is letting visitors lace up their roller skates this December  WUSA9",
@@ -6693,6 +6913,16 @@
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
         {
+          "id": "https://www.themarginalian.org/?p=86814",
+          "author": "Maria Popova",
+          "description": "Long before he became the world’s most beloved neurologist, Oliver Sacks was a twenty-seven-year-old medical resident on his first hospital post when an operation left one of his patients with an unstoppable hiccup. Already a bridge figure between medicine and literature, he found himself haunted by a Somerset Maugham short story about a man who dies of hiccups after a woman casts a spell on him. Fearing his patient might suffer the same fate unless something jolted his brain out of the spasmodic loop, Oliver suggested something radical yet emblematic of what would become his lifelong gift for harmonizing the… read article",
+          "link": "https://www.themarginalian.org/2026/12/18/heartbreak-hiccups/",
+          "publishedOn": "2026-12-18T21:01:12.000Z",
+          "wordCount": 2610,
+          "title": "How to Get Over Someone: Help for Heartbreak from the Evolutionary History of Hiccups",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/02/lyrebird_TheMarginalian_cr.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
           "id": "https://www.themarginalian.org/?p=87351",
           "author": "Maria Popova",
           "description": "“It is said that his time was easier than ours,” James Baldwin wrote in his magnificent essay on Shakespeare, “but I doubt it — no time can be easy if one is living through it.” The world has always been ending. It was ending when the asteroid erased the dinosaurs so that the contours of us could begin. It was ending when Seneca was building his eternal cathedral of meaning while Rome was burning, ending when Kepler was discerning the laws of planetary motion while the Thirty Years’ War was raging about him, ending when Florence Nightingale was inventing hygiene… read article",
@@ -7173,6 +7403,16 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/events061219/",
+          "author": "Good News Network",
+          "description": "250 years ago today, Thomas Paine published his first essay under the pseudonym, Common Sense, to inspire American colonists in a language that the common man could understand. Paine knew that the Colonists weren’t going to support the American Revolutionary War without proper reason to do so, so he set out to persuade them. First […]\nThe post Good News in History, December 19 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061219/",
+          "publishedOn": "2026-12-19T08:00:00.000Z",
+          "wordCount": 9378,
+          "title": "Good News in History, December 19",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/12/Thomas-Paine-Common-Sense.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245004",
           "author": "Andy Corbley",
@@ -8222,46 +8462,6 @@
           "wordCount": 9257,
           "title": "Good News in History, November 20",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/11/Robert-bobby-kennedy.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243574",
-          "author": "Daniel Kuhn",
-          "description": "Neighbors and total strangers rallied around an 87-year-old woman with Parkinson’s Disease named Carole, raising more than $109,000 and proving she was much less alone than she thought. All it took was one person to take the time to check on the person who lived upstairs. Carole had lived alone for years, with no family […]\nThe post She Checked on Her ‘Loud’ Upstairs Neighbor, Inspiring Strangers to Raise More Than $100,000 appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/",
-          "publishedOn": "2026-11-19T16:26:23.000Z",
-          "wordCount": 9136,
-          "title": "She Checked on Her ‘Loud’ Upstairs Neighbor, Inspiring Strangers to Raise More Than $100,000",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/IMG_8105-2-e1795163509463.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243623",
-          "author": "Andy Corbley",
-          "description": "This week the Empire State Building was illuminated in gold to celebrate NASA’s Voyager 1 spacecraft passing one light-day away from Earth. It now takes the farthest man-made object from Earth 24 hours to send a signal back to NASA headquarters. “The color gold is emblematic of the gold-plated copper phonograph record that is flying […]\nThe post Empire State Building Lit Up with Gold Marks Historic Milestone of NASA’s Voyager 1 This Week appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/empire-state-building-lit-up-with-gold-to-celebrate-nasa-spacecraft-passing-one-light-day-from-earth/",
-          "publishedOn": "2026-11-19T14:00:49.000Z",
-          "wordCount": 8736,
-          "title": "Empire State Building Lit Up with Gold Marks Historic Milestone of NASA’s Voyager 1 This Week",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/NYC-at-night-Empire-State-Building-lit-up-in-gold-SWNS.jpeg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243617",
-          "author": "Andy Corbley",
-          "description": "The “sensational” discovery of a cave containing the skeletons of over 100 extinct cave bears has been revealed by local authorities. Kept secret to prevent looting, the incredible assemblage of thousands of bones will remain tucked away behind iron bars until the spring thaw when an interdisciplinary team of scientists will begin studying them. Discovered […]\nThe post Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
-          "publishedOn": "2026-11-19T12:30:10.000Z",
-          "wordCount": 8702,
-          "title": "Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-USP-Ufficio-Beni-archeologici-released-e1795074752326.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/events061119/",
-          "author": "Good News Network",
-          "description": "41 years ago today, US President Ronald Reagan and Soviet Union leader Mikhail Gorbachev met for the first time. The Geneva Summit in Switzerland was the first step toward a thawing of Cold War tensions, as Reagan and Gorbachev talked about all topics and got to know each other’s positions. The new relationship led to […]\nThe post Good News in History, November 19 appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/events061119/",
-          "publishedOn": "2026-11-19T08:00:00.000Z",
-          "wordCount": 9754,
-          "title": "Good News in History, November 19",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/11/Reagan-and-Gorbachev-relax-at-geneva-summit-Reagan-library.jpg"
         }
       ]
     },
@@ -8270,6 +8470,16 @@
       "feedUrl": "https://reactormag.com/feed/",
       "siteUrl": "https://reactormag.com/",
       "articles": [
+        {
+          "id": "https://reactormag.com/?p=865494",
+          "author": "Molly Templeton",
+          "description": "*chanting* PLANTS! PLANTS! PLANTS!\nThe post An Animated Adaptation of <i>Violet Thistlewaite Is Not a Villain Anymore</i> Is in Development appeared first on Reactor.",
+          "link": "https://reactormag.com/violet-thistlewaite-is-not-a-villain-anymore-adaptation/",
+          "publishedOn": "2026-12-18T20:23:18.000Z",
+          "wordCount": null,
+          "title": "An Animated Adaptation of Violet Thistlewaite Is Not a Villain Anymore Is in Development",
+          "imageUrl": null
+        },
         {
           "id": "https://reactormag.com/?p=865480",
           "author": "Matthew Byrd",
