@@ -1440,6 +1440,46 @@
       "siteUrl": "https://www.theverge.com",
       "articles": [
         {
+          "id": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+          "author": null,
+          "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+          "publishedOn": "2026-12-20T18:00:00.000Z",
+          "wordCount": 13581,
+          "title": "The Verge’s 2026 holiday gift guide",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+          "author": null,
+          "description": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+          "publishedOn": "2026-12-20T14:00:00.000Z",
+          "wordCount": 3885,
+          "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+          "author": null,
+          "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the [&#8230;]",
+          "link": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+          "publishedOn": "2026-12-20T13:00:00.000Z",
+          "wordCount": 6841,
+          "title": "The US is supercharging car dependency",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=0%2C10.752607989199%2C100%2C78.494784021602&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "author": null,
+          "description": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "publishedOn": "2026-12-20T11:59:15.000Z",
+          "wordCount": 5449,
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
           "id": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
           "author": null,
           "description": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying [&#8230;]",
@@ -2206,6 +2246,26 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3201781",
+          "author": "Anthony Ha",
+          "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+          "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+          "publishedOn": "2026-12-20T17:26:34.000Z",
+          "wordCount": 3165,
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/chalamet-screenshot.jpg?resize=1200,597"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201327",
+          "author": "Julie Bort",
+          "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+          "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+          "publishedOn": "2026-12-20T16:10:00.000Z",
+          "wordCount": 3644,
+          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/11/yp94aOXzuqcQHva90B3jxLfnOO9.jpg?resize=1200,675"
+        },
         {
           "id": "https://techcrunch.com/?p=3201744",
           "author": "Anthony Ha",
@@ -4111,6 +4171,26 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238914455",
+          "author": "Jonah Flicker",
+          "description": "Vinea is a blend of rye whiskey and neutral grain spirit aged in Cognac casks.",
+          "link": "https://robbreport.com/food-drink/spirits/whiskey-review-ampersand-vinea-blend-rye-grain-spirit-1238914455/",
+          "publishedOn": "2026-12-20T18:00:00.000Z",
+          "wordCount": 8893,
+          "title": "Taste Test: This Oddball ‘Whiskey’ Is a Strange Experiment That Somehow Works",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Ampersand_Vinea.png?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238871772&preview=true&preview_id=1238871772",
+          "author": "Heidi Mitchell",
+          "description": "Can optimization, streamlining, and expansion unlock outsize growth—or slowly drain the cultural capital on which these labels depend?",
+          "link": "https://robbreport.com/style/fashion/private-equity-firms-buying-heritage-brands-1238871772/",
+          "publishedOn": "2026-12-20T14:00:00.000Z",
+          "wordCount": 11939,
+          "title": "Private-Equity Firms Have Been Snatching up Heritage Brands—But at What Cost?",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/1226_RR_F_PrivateEquity_MMI1219_Robbs-Report_Barbarians-at-the-boutique_DPS_Rough_V10.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238871767&preview=true&preview_id=1238871767",
           "author": "Mark Ellwood",
           "description": "Five-star comforts range from design-savvy dwellings to Champagne picnics.",
@@ -4657,6 +4737,86 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b27ec9acba9bc69cdb6fdef",
+          "author": "Christian Allaire",
+          "description": "Shimmering sequins, plushy velvets—this week’s red carpets were a playful primer in holiday dressing.",
+          "link": "https://www.vogue.com/slideshow/10-best-dressed-stars-zendaya-anya-taylor-joy-rihanna",
+          "publishedOn": "2026-12-20T15:59:38.000Z",
+          "wordCount": 24386,
+          "title": "The Best Dressed Stars of the Week Went Fabulously Festive",
+          "imageUrl": "https://assets.vogue.com/photos/6b27f5daa9f3411ee932e6ee/16:9/w_1280,c_limit/PhotoFunia-1797780901.jpg"
+        },
+        {
+          "id": "6b27f693f4f19d883a0b2b0b",
+          "author": "Anna Cafolla",
+          "description": "From matching Arc’teryx jackets to piece of sportswear paying tribute to Kendall Jenner, Jacob Elordi embraces a new era of couple dressing on the slopes.",
+          "link": "https://www.vogue.com/article/in-aspen-jacob-elordi-wears-his-heart-on-his-hockey-jersey-2026-12-20",
+          "publishedOn": "2026-12-20T15:52:05.000Z",
+          "wordCount": 25988,
+          "title": "In Aspen, Jacob Elordi Wears His Heart on His Hockey Jersey",
+          "imageUrl": "https://assets.vogue.com/photos/6b27f83ca553d728f37de59b/16:9/w_1280,c_limit/BGUS_3764582_010.jpg"
+        },
+        {
+          "id": "6b27f31a11eaab92a7e66807",
+          "author": "Anna Cafolla",
+          "description": "Two after-parties, two little black dresses, and two very stylish dates: Kylie Jenner rounded out her week in NYC with her boyfriend and best friend in tow.",
+          "link": "https://www.vogue.com/article/kylie-jenner-timothee-chalamet-double-date-night-dressing-snl-2026-20-12",
+          "publishedOn": "2026-12-20T15:37:45.000Z",
+          "wordCount": 26413,
+          "title": "Kylie Jenner and Timothée Chalamet Double Down on Date-Night Dressing for SNL",
+          "imageUrl": "https://assets.vogue.com/photos/6b27f5bd11eaab92a7e6682c/16:9/w_1280,c_limit/BGUS_3764772_003.jpg"
+        },
+        {
+          "id": "6b2503958ad25c548ba666ed",
+          "author": "Anna Cafolla",
+          "description": "From Prince George’s first term at Eton to Kate’s full return to royal duties, it’s been a landmark year for the Wales family—and their latest multi-photo Christmas card offers a candid insight into how they’re spending the holidays.",
+          "link": "https://www.vogue.com/article/the-wales-family-annual-christmas-card-2026-12-18",
+          "publishedOn": "2026-12-20T13:49:12.000Z",
+          "wordCount": 27301,
+          "title": "Kate Middleton Marks a Year of Milestones With a Joyful Family Christmas Card",
+          "imageUrl": "https://assets.vogue.com/photos/6b27da92e1fcaf8eb913858d/16:9/w_1280,c_limit/snapgram.io_qopwb28xkr9r.jpg"
+        },
+        {
+          "id": "6b202096947b80b61a5186e6",
+          "author": null,
+          "description": "Christmas gifts give shape and sparkle to these stained-glass-window pictures—gifts chosen by Vogue’s Editors as some of the season’s best.",
+          "link": "https://www.vogue.com/article/1944/11/from-the-archives-christmas-window-shopping",
+          "publishedOn": "2026-12-20T13:00:00.000Z",
+          "wordCount": 27459,
+          "title": "“Get Yourself Extremely Thanked.” Vogue’s 1944 Take on Christmas Window Shopping",
+          "imageUrl": "https://assets.vogue.com/photos/6b2038e68a906aa902780621/16:9/w_1280,c_limit/Vogue_1944-11-15_p86.jpg"
+        },
+        {
+          "id": "64778764bbb79c09d48cd57d",
+          "author": "Gab Waller",
+          "description": "Gab Waller’s monthly cheat sheet of things to shop now before the most dreaded three words in online shopping appear (“out of stock”).",
+          "link": "https://www.vogue.com/article/the-hot-list-with-gab-waller",
+          "publishedOn": "2026-12-20T11:00:00.000Z",
+          "wordCount": 38222,
+          "title": "The Hot List: 20 Must-Have Pieces, According to Instagram’s Favorite Fashion Sourcer",
+          "imageUrl": "https://assets.vogue.com/photos/6b22e40f54d3c1c11453cbe8/16:9/w_1280,c_limit/121626_Gab%20Waller%20Hot%20List%20Collage%2016x9.jpg"
+        },
+        {
+          "id": "6b25500c8968f23dd6d577e4",
+          "author": "Elly Leavitt",
+          "description": "From the Alps to Upstate New York, Vogue editors have quite the varied winter travel itineraries—here, 12 ideas to steal for your own trips.",
+          "link": "https://www.vogue.com/article/where-vogue-editors-are-traveling-this-winter",
+          "publishedOn": "2026-12-20T11:00:00.000Z",
+          "wordCount": 32776,
+          "title": "Here’s Where Vogue Editors Are Traveling This Winter",
+          "imageUrl": "https://assets.vogue.com/photos/6b257ca594f323da9c9e943c/16:9/w_1280,c_limit/1090072400"
+        },
+        {
+          "id": "6b27a29911eaab92a7e664db",
+          "author": "Anna Cafolla",
+          "description": "The star and her makeup artist Yasmin Istanbouli exclusively break down that signature undone smoky eye, their YSL Beauty musts, and 2027 beauty resolutions.",
+          "link": "https://www.vogue.com/article/charli-xcx-snl-beauty-glam-interview-2026-12-20",
+          "publishedOn": "2026-12-20T10:21:41.000Z",
+          "wordCount": 27652,
+          "title": "Charli XCX on Her Rock ’n’ Roll ‘SNL’ Glam and What She’s Leaving Behind in 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b27a900e7ced9173f99f0f5/16:9/w_1280,c_limit/IMG_4951.jpeg"
+        },
         {
           "id": "6b25527a9b2161d925451170",
           "author": "Emma Specter",
@@ -6325,6 +6485,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMingFBVV95cUxQV0dmYl9QSE5hbWE4QXRCdXotaDAwTjNGWlNFMWNSak5LU0d2d09ud1ZMNy01bWh5VlNaTVRvcXJ2RUFoTzNiVHJXWl9nU0ZXUXdzSTlycUFJXzltekZ2VVN5S2V4aGZWQ194S1VncHA5Mm1ST1RxRWU5UXdsdnZOTkRPR094LWlGa1F6MWxqYjA4M2lEYkhNeFh0RHNudw",
+          "author": null,
+          "description": "Guyana’s first roller skating rink to be established in Georgetown  News Room Guyana",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV0dmYl9QSE5hbWE4QXRCdXotaDAwTjNGWlNFMWNSak5LU0d2d09ud1ZMNy01bWh5VlNaTVRvcXJ2RUFoTzNiVHJXWl9nU0ZXUXdzSTlycUFJXzltekZ2VVN5S2V4aGZWQ194S1VncHA5Mm1ST1RxRWU5UXdsdnZOTkRPR094LWlGa1F6MWxqYjA4M2lEYkhNeFh0RHNudw?oc=5",
+          "publishedOn": "2026-12-20T17:49:13.000Z",
+          "wordCount": 12722,
+          "title": "Guyana’s first roller skating rink to be established in Georgetown - News Room Guyana",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMikgFBVV95cUxPdTE1RE43ZjUwd1hBYTE0WE1oTno2NThldGNtSVZLMHRaMHlGQ2tSRzJpNXpYT2RnM2pPNnhzS19HMFBRd2lBZUI4ckwxbUJjb3g5dmpGekdjVHFjTG9uc3NvcDY4MUZ1dUwtYnN2MG1WbHNDc1k4N0hBOENYZ2RRVUpmQWFqZGtYZTFmRzNRWHFDUQ",
           "author": null,
           "description": "Work begins on Guyana’s first roller skating rink  Guyana Chronicle",
@@ -6785,6 +6955,16 @@
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         {
+          "id": "CBMi7gFBVV95cUxPX2VtWFdFM2dfRk9Zc214dzlkT1dFRGljeE9BT1FNcG53SVhWa0NiN2ZobFlJSWJZMEloX2h2ZTdYN2NON043UXpNUGx5bXdCcVUtZk9sa2pmM3ZwT0NSQW8wOElGcE5PbHdDeDQxVlhFMVhMRTZfWVN3SUxSb2pYY2hRMHRVSTAwT0VNTkowUlNpUmNMYUtrSTVoaWRXaTJfQzB4SktaYUtPc21wYlE2UGhFUGltLXd4NjhVZVdLZmNHR2RlVl9QRHZTZ1c1dXM2MU1ldHN5R181dWpTdmlzMDZwYjZuSmk3TWxmMktn0gHuAUFVX3lxTFBFTWtqQVF1eUxXOUZ6aVdkd1pQWU5MeUNEcEh5aXBQeHNZWWlCT2ExZXUwX1kzZWNGUlg2RXhpaHg2NFo3Um9nal9VZzFOZ3E4TDMyVlVnWFcwQV92SWtXM3ByOHZpVjh5dWxwZGtsSGxHZ2lyaWVaSUNvTTJlQ19hTVRGTDZUWHVUZ2p3ekZEVGN1R1cwWmVQcUFabkVfMU1qdmU0RFpkZzlWams5dnM0MWFUN1MxSTlkNUVYcHRfWTRWZ0J5VkZIbDRZOVBMMTZweHVDODRJVTNUcVo2YW5ENnpyejVISUtCYVV3WlE",
+          "author": null,
+          "description": "Travis Kelce's ex Kayla Nicole flexes incredible physique in tight roller skating outfit  MARCA",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPX2VtWFdFM2dfRk9Zc214dzlkT1dFRGljeE9BT1FNcG53SVhWa0NiN2ZobFlJSWJZMEloX2h2ZTdYN2NON043UXpNUGx5bXdCcVUtZk9sa2pmM3ZwT0NSQW8wOElGcE5PbHdDeDQxVlhFMVhMRTZfWVN3SUxSb2pYY2hRMHRVSTAwT0VNTkowUlNpUmNMYUtrSTVoaWRXaTJfQzB4SktaYUtPc21wYlE2UGhFUGltLXd4NjhVZVdLZmNHR2RlVl9QRHZTZ1c1dXM2MU1ldHN5R181dWpTdmlzMDZwYjZuSmk3TWxmMktn0gHuAUFVX3lxTFBFTWtqQVF1eUxXOUZ6aVdkd1pQWU5MeUNEcEh5aXBQeHNZWWlCT2ExZXUwX1kzZWNGUlg2RXhpaHg2NFo3Um9nal9VZzFOZ3E4TDMyVlVnWFcwQV92SWtXM3ByOHZpVjh5dWxwZGtsSGxHZ2lyaWVaSUNvTTJlQ19hTVRGTDZUWHVUZ2p3ekZEVGN1R1cwWmVQcUFabkVfMU1qdmU0RFpkZzlWams5dnM0MWFUN1MxSTlkNUVYcHRfWTRWZ0J5VkZIbDRZOVBMMTZweHVDODRJVTNUcVo2YW5ENnpyejVISUtCYVV3WlE?oc=5",
+          "publishedOn": "2026-12-05T08:00:00.000Z",
+          "wordCount": 12722,
+          "title": "Travis Kelce's ex Kayla Nicole flexes incredible physique in tight roller skating outfit - MARCA",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMirwFBVV95cUxPaWUydjVLS3prbHctc2V2d0hpckpSdVFsQzBrZnRpT0lpQUxWVHBWcUlSN19PU1VKN2h2NGZXRGM2QnlrSmlsRTVlTHdEY05SV0sxQ1Y2SE9oRjVFT3JnZnhmVEZVR1NuLS1aaFgyeUxXVDR5d1JMWk9PVzBTZnRtdmQ2VFNvRlVkWFRXT29TTmFHbHVkT1A4YkJheG5KWXlfY2ZDWXI5MkFUQkZ4VDZZ",
           "author": null,
           "description": "Family-run roller skating company keeps 80s nostalgia alive in Salem  Salem Reporter",
@@ -6985,6 +7165,36 @@
       "feedUrl": "https://so-sew-easy.com/feed/",
       "siteUrl": "https://so-sew-easy.com/",
       "articles": [
+        {
+          "id": "https://so-sew-easy.com/?p=86380",
+          "author": "Mayra Cecilia",
+          "description": "Do you need a point turner, or will a chopstick do? What a point turner is for, bamboo versus plastic versus metal, and the one I would buy.  Continue reading →",
+          "link": "https://so-sew-easy.com/tool-tips-budget-or-quality-point-turners/",
+          "publishedOn": "2026-12-20T12:15:19.000Z",
+          "wordCount": 4769,
+          "title": "Tool Tips: Budget Or Quality? Point Turners",
+          "enclosure": {
+            "url": "https://so-sew-easy.com/wp-content/uploads/2026/12/tool-tips-budget-or-quality-point-turners-v3-hero-500x419.jpg",
+            "length": "199745",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2026/12/tool-tips-budget-or-quality-point-turners-v3-hero-500x419.jpg"
+        },
+        {
+          "id": "https://so-sew-easy.com/?p=86384",
+          "author": "Mayra Cecilia",
+          "description": "From Bronze Age brooches to a New York inventor paying off a fifteen dollar debt, the safety pin has a longer and stranger story than you might expect.  Continue reading →",
+          "link": "https://so-sew-easy.com/short-history-of-the-safety-pin/",
+          "publishedOn": "2026-12-20T12:14:19.000Z",
+          "wordCount": 4764,
+          "title": "A Short History of the Safety Pin",
+          "enclosure": {
+            "url": "https://so-sew-easy.com/wp-content/uploads/2026/12/short-history-of-the-safety-pin-v2-hero-500x419.jpg",
+            "length": "94963",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2026/12/short-history-of-the-safety-pin-v2-hero-500x419.jpg"
+        },
         {
           "id": "https://so-sew-easy.com/?p=16980",
           "author": "So Sew Easy",
@@ -7703,6 +7913,26 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245071",
+          "author": "Good News Network",
+          "description": "Walnuts have been linked to lowering cholesterol, boosting heart health, and may could even prevent Alzheimer’s disease. Now, a new study shows that eating the tree nut can lower the risk of diabetes. Researchers at Harvard found that regularly munching the festive favorite is linked to particular gut microbes, which, in turn, are strongly linked […]\nThe post Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+          "publishedOn": "2026-12-20T17:21:55.000Z",
+          "wordCount": 8696,
+          "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Walnuts-in-bowl-SWNS.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061220/",
+          "author": "Good News Network",
+          "description": "23 years ago today, Gangs of New York premiered in theaters. Martin Scorsese’s colorful and gritty depiction of gangland violence among the poor immigrant residents of New York City’s Five Points received 10 Academy Award nominations. While winning none, Daniel Day Lewis’ mesmeric portrayal of street gang leader Bill the Butcher won him several other awards. […]\nThe post Good News in History, December 20 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061220/",
+          "publishedOn": "2026-12-20T08:00:00.000Z",
+          "wordCount": 9341,
+          "title": "Good News in History, December 20",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Gangs-of-New-York-Fair-Use-Copy-e1671458586179.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245045",
           "author": "Good News Network",
@@ -9387,6 +9617,17 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=428924",
+          "author": "Michael Kozlowski",
+          "description": "The 2026 Kindle Paperwhite Signature Edition is Amazon's sleekest, fastest e-reader yet—pairing a sharp 7-inch display, aluminum back, 32GB of ad-free storage, and multi-month battery life.\nThe post Amazon Kindle Paperwhite Signature Edition 2026 Review first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/kindle/amazon-kindle-paperwhite-signature-edition-2026-review/",
+          "publishedOn": "2026-12-20T18:28:31.000Z",
+          "wordCount": null,
+          "title": "Amazon Kindle Paperwhite Signature Edition 2026 Review",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=428917",
           "author": "Markus Reily",
