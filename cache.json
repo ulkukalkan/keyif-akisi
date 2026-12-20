@@ -923,6 +923,16 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+          "publishedOn": "2026-12-20T05:05:00.000Z",
+          "wordCount": 2987,
+          "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=566&h=1024&fit=clip"
+        },
+        {
           "id": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
           "author": null,
           "description": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
@@ -2196,6 +2206,26 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3201744",
+          "author": "Anthony Ha",
+          "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+          "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "publishedOn": "2026-12-19T20:43:28.000Z",
+          "wordCount": 3087,
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201736",
+          "author": "Anthony Ha",
+          "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "publishedOn": "2026-12-19T20:05:57.000Z",
+          "wordCount": 3771,
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+        },
         {
           "id": "https://techcrunch.com/?p=3201166",
           "author": "Julie Bort",
@@ -4081,6 +4111,16 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238871767&preview=true&preview_id=1238871767",
+          "author": "Mark Ellwood",
+          "description": "Five-star comforts range from design-savvy dwellings to Champagne picnics.",
+          "link": "https://robbreport.com/travel/destinations/white-desert-echo-base-antarctica-1238871767/",
+          "publishedOn": "2026-12-19T20:00:00.000Z",
+          "wordCount": 8727,
+          "title": "These Otherworldly Pods Offer a Luxe Home Base Set Amid Antarctica’s Tundra",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/1226_RR_Destination_WhiteDesert_AntarcticaEcho_3.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238912768&preview=true&preview_id=1238912768",
           "author": "Jason O'Bryan",
           "description": "Here's how to make the season merry and bright.",
@@ -4617,6 +4657,16 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b25527a9b2161d925451170",
+          "author": "Emma Specter",
+          "description": "The new Season 52 cast member, who got her start skewering New York City gentrification on TikTok, has been an exciting addition to the late-night show’s lineup.",
+          "link": "https://www.vogue.com/article/saidah-belo-osagie-snl-season-52-interview",
+          "publishedOn": "2026-12-20T00:57:29.000Z",
+          "wordCount": 27174,
+          "title": "Saidah Belo-Osagie May Be New to ‘Saturday Night Live,’ but She’s True to New York",
+          "imageUrl": "https://assets.vogue.com/photos/6b2727318968f23dd6d5a153/16:9/w_1280,c_limit/2307555729"
+        },
         {
           "id": "6b26c1468ad25c548ba692eb",
           "author": "Anna Cafolla",
@@ -6275,6 +6325,26 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMikgFBVV95cUxPdTE1RE43ZjUwd1hBYTE0WE1oTno2NThldGNtSVZLMHRaMHlGQ2tSRzJpNXpYT2RnM2pPNnhzS19HMFBRd2lBZUI4ckwxbUJjb3g5dmpGekdjVHFjTG9uc3NvcDY4MUZ1dUwtYnN2MG1WbHNDc1k4N0hBOENYZ2RRVUpmQWFqZGtYZTFmRzNRWHFDUQ",
+          "author": null,
+          "description": "Work begins on Guyana’s first roller skating rink  Guyana Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdTE1RE43ZjUwd1hBYTE0WE1oTno2NThldGNtSVZLMHRaMHlGQ2tSRzJpNXpYT2RnM2pPNnhzS19HMFBRd2lBZUI4ckwxbUJjb3g5dmpGekdjVHFjTG9uc3NvcDY4MUZ1dUwtYnN2MG1WbHNDc1k4N0hBOENYZ2RRVUpmQWFqZGtYZTFmRzNRWHFDUQ?oc=5",
+          "publishedOn": "2026-12-20T08:45:39.000Z",
+          "wordCount": 12722,
+          "title": "Work begins on Guyana’s first roller skating rink - Guyana Chronicle",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMiiwFBVV95cUxQOERCZkt3engzTG0zenoxNlVyMk1wMHJQNzI3eEp5U0Nubm5yYnFOUm5MeGJuYUJJRV81b1dKallfLVRTazMyNkVMMExMWElrUHpiMW52ZGdTLVp5ZGRablZnZm1XemJQVkwtV0xzclFfWjhXcGVIM1FPWjVsX1VnOHBzdDJJM1d0eklZ",
+          "author": null,
+          "description": "New Citrus Heights arcade brings games and roller skating to longtime rink location  Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOERCZkt3engzTG0zenoxNlVyMk1wMHJQNzI3eEp5U0Nubm5yYnFOUm5MeGJuYUJJRV81b1dKallfLVRTazMyNkVMMExMWElrUHpiMW52ZGdTLVp5ZGRablZnZm1XemJQVkwtV0xzclFfWjhXcGVIM1FPWjVsX1VnOHBzdDJJM1d0eklZ?oc=5",
+          "publishedOn": "2026-12-20T08:41:26.000Z",
+          "wordCount": 12722,
+          "title": "New Citrus Heights arcade brings games and roller skating to longtime rink location - Yahoo",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMiwwFBVV95cUxNUmQ2TmlRYUUtNTQxLWs1cXFuLU1RZzZ2T3lYUWNaX2NMS3ZyQ1RxVXBnMkdCZVVKQ2Zhc21tOHpkdFZDUDhFbzZnZzg1cTBDcGlLM2ZPaWNPRGhyTzNvTnM3UDBna2Rkckl3V3hpUEN3NEdfR2ZFbGdkMEFRUU9RM182bGxFVXlTWXkwLVBScVpXYU11UG1nRDVFVVlSazNpWk1mbGJpN3NHWUl4allSRFlLOF8xWmtJcElmRjJIOElncmM",
           "author": null,
           "description": "See photos as skaters preview Vortex Roller Rink at old Macy's in Salem  Statesman Journal",
@@ -6292,6 +6362,16 @@
           "publishedOn": "2026-12-19T12:00:00.000Z",
           "wordCount": 12722,
           "title": "Atlanta Hawks bring the skating rink to center court - https://www.uatl.com/",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMiqAFBVV95cUxPUWExaXR6VHRyM0lKZjJDdzJNX0JZbDhtZ2ZBZUo1d3I3MkVTQzh6WlU3bFlTMHFkRFd4ZmxrbkhNRl9kNW9UQzU2OFd4dk1meklBWlpvSTNmUXhlVlgwWXBvU2dWWFM4UjgtdGNJajlOVkVsX0hkZUxrWjAzUmc2Y09rOU82dWxRb2FZUTFYNVR1dnYzRDlFNm9zWU5ZNE16VEhPX0xOZ2E",
+          "author": null,
+          "description": "Your Holiday Destination for Figure and Roller Skating in Saint Louis  FOX 2",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUWExaXR6VHRyM0lKZjJDdzJNX0JZbDhtZ2ZBZUo1d3I3MkVTQzh6WlU3bFlTMHFkRFd4ZmxrbkhNRl9kNW9UQzU2OFd4dk1meklBWlpvSTNmUXhlVlgwWXBvU2dWWFM4UjgtdGNJajlOVkVsX0hkZUxrWjAzUmc2Y09rOU82dWxRb2FZUTFYNVR1dnYzRDlFNm9zWU5ZNE16VEhPX0xOZ2E?oc=5",
+          "publishedOn": "2026-12-19T05:34:37.000Z",
+          "wordCount": 12722,
+          "title": "Your Holiday Destination for Figure and Roller Skating in Saint Louis - FOX 2",
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         {
@@ -6773,26 +6853,6 @@
           "wordCount": 12706,
           "title": "Vijayawada girl selected for National Roller Skating Championship - The Hindu",
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        {
-          "id": "CBMifkFVX3lxTE50NUIxYlRicmUydzlHS0RVSzdhakwtQks5WE5UVlNYdXU4NVQ3cnAzaC0xdURZTDYxMjVPMksyV3RMc0xGQlQ4dENQdUdUd2RZM1ZvOF92T0hBM0I5cktGM3VhN3BIQTNCT1pyakx1M3hKSm5ERXEwaVd0dDg1QQ",
-          "author": null,
-          "description": "HOLIDAY FUN IS ON A ROLL AT THE NATIONAL BUILDING MUSEUM  National Building Museum",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE50NUIxYlRicmUydzlHS0RVSzdhakwtQks5WE5UVlNYdXU4NVQ3cnAzaC0xdURZTDYxMjVPMksyV3RMc0xGQlQ4dENQdUdUd2RZM1ZvOF92T0hBM0I5cktGM3VhN3BIQTNCT1pyakx1M3hKSm5ERXEwaVd0dDg1QQ?oc=5",
-          "publishedOn": "2026-11-20T08:00:00.000Z",
-          "wordCount": 12704,
-          "title": "HOLIDAY FUN IS ON A ROLL AT THE NATIONAL BUILDING MUSEUM - National Building Museum",
-          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        {
-          "id": "CBMiaEFVX3lxTFBMM0hMc3BkN0xWazhwLTdROXdJeVJrUHAwWFEyaE5DNnV1U2JZOE4tb01LcV9uR2ctenZVSElSdFM1ZTZOdWNnak9BWHJMdTlzcGN4QTVVdUl4bWZ1b25vUVVYSnlJWTU0",
-          "author": null,
-          "description": "Retro fun spins into Oxbow Commons with Wheel Life Napa  The Press Democrat",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMM0hMc3BkN0xWazhwLTdROXdJeVJrUHAwWFEyaE5DNnV1U2JZOE4tb01LcV9uR2ctenZVSElSdFM1ZTZOdWNnak9BWHJMdTlzcGN4QTVVdUl4bWZ1b25vUVVYSnlJWTU0?oc=5",
-          "publishedOn": "2026-11-20T08:00:00.000Z",
-          "wordCount": 12706,
-          "title": "Retro fun spins into Oxbow Commons with Wheel Life Napa - The Press Democrat",
-          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         }
       ]
     },
@@ -7112,6 +7172,16 @@
       "feedUrl": "https://www.themarginalian.org/feed/",
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
+        {
+          "id": "https://www.themarginalian.org/?p=88610",
+          "author": "Maria Popova",
+          "description": "“The love for and dedication to one’s work seems to me the basis for happiness,” the Nobel-winning biochemist Gerty Cori reflected in her short and splendid meditation on the good life. Pulsating beneath this elemental truth is the disquieting reminder that the hardest thing in life isn’t getting what you want but knowing what you want — knowing what kind of life you would like to make of your finite store of hours. This is why it is so wonderful, so strangely assuring, to encounter people who do what they do with passionate rigor, whether it is carpentry or cosmology… read article",
+          "link": "https://www.themarginalian.org/2026/12/19/the-weather-keeper/",
+          "publishedOn": "2026-12-20T02:24:23.000Z",
+          "wordCount": 2149,
+          "title": "The Weather Keeper: An Illustrated Ode to Hearing the Call of Your Calling",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/WeatherKeeper0.jpg?fit=1200%2C630&ssl=1"
+        },
         {
           "id": "https://www.themarginalian.org/?p=88599",
           "author": "Maria Popova",
@@ -7633,6 +7703,26 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245045",
+          "author": "Good News Network",
+          "description": "A hearing test may help detect potentially deadly diseases – including cancer – before other symptoms show, according to new research. The American engineer who developed the system says noise sensitivity can be an “early indicator” of several health conditions, such as brain tumors and an irregular heartbeat. When Bonnie Schnitta was an acoustic engineer […]\nThe post Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
+          "publishedOn": "2026-12-19T21:24:54.000Z",
+          "wordCount": 8539,
+          "title": "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Audio-hearing-test-detects-diseaase-by-Bonnie-Schnitta-SWNS.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245037",
+          "author": "Good News Network",
+          "description": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrology, is a syndicated weekly column appearing in over a hundred publications. He is also the author of Pronoia Is the Antidote for Paranoia: […]\nThe post Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
+          "publishedOn": "2026-12-19T20:54:38.000Z",
+          "wordCount": 9484,
+          "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/events061219/",
           "author": "Good News Network",
@@ -8652,46 +8742,6 @@
           "wordCount": 9657,
           "title": "Good News in History, November 21",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/11/Files-pixabay.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243665",
-          "author": "Andy Corbley",
-          "description": "When a Kansas business owner suffered the theft of some $20,000 in landscaping machinery, his community raised money to replace all of it. Sonny Gallardo started a landscape company when he was just in 6th grade. The teen from Prairie Village would go door to door raking leaves after school with supplies dropped off by […]\nThe post Community Steps Up to Replace Teen Business Owner’s Stolen Landscaping Equipment appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/community-steps-up-to-replace-teen-business-owners-stolen-landscaping-equipment/",
-          "publishedOn": "2026-11-20T16:00:53.000Z",
-          "wordCount": 8669,
-          "title": "Community Steps Up to Replace Teen Business Owner’s Stolen Landscaping Equipment",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Sonny-Gallardo-on-his-first-riding-lawnmower-credit-Monica-Gallardo-via-GoFundMe.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243669",
-          "author": "Andy Corbley",
-          "description": "A father-daughter entrepreneurial duo in India have pioneered a method of paper making with rhino dung harvested by locals. Suddenly, they say, villagers who may come into conflict with rhino see them as a continual source of income, giving them a reason to protect these majestic beasts while also supporting their livelihoods. Elrhino Stationery was […]\nThe post Rhino Dung Paper Is How This Family Makes Money and Protects These Amazing Animals appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/father-daughter-business-sells-paper-and-stationery-made-from-rhino-dung/",
-          "publishedOn": "2026-11-20T14:00:46.000Z",
-          "wordCount": 8662,
-          "title": "Rhino Dung Paper Is How This Family Makes Money and Protects These Amazing Animals",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Peter-Neumann-unsplash.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243658",
-          "author": "Andy Corbley",
-          "description": "Cooking content can be extremely popular on social media, but watching Toronto-area Chef Maddy Goldberg narrate her made-from-scratch recipes, it suddenly all tastes a little sweeter. That’s because every Tuesday for years, Goldberg has been donating her time to prepare banquets for 100 people in need out of what she finds at the local food […]\nThe post Every Tuesday, This Chef Cooks for 100 People in Need Using Random Food Bank Ingredients appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/every-tuesday-this-chef-cooks-for-100-people-in-need-using-random-food-bank-ingredients/",
-          "publishedOn": "2026-11-20T12:30:29.000Z",
-          "wordCount": 8636,
-          "title": "Every Tuesday, This Chef Cooks for 100 People in Need Using Random Food Bank Ingredients",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screengrabs-@maddygoldberg-via-Instagram.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/events061120/",
-          "author": "Good News Network",
-          "description": "101 years ago today, Robert F. Kennedy was born. The US Senator from New York became Attorney General during his brother John Kennedy’s years in the White House—and would eventually launch his own race for president after JFK’s assassination. READ more… (1925) Many of the civil rights initiatives championed by the Kennedy Administration and its […]\nThe post Good News in History, November 20 appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/events061120/",
-          "publishedOn": "2026-11-20T08:00:00.000Z",
-          "wordCount": 9257,
-          "title": "Good News in History, November 20",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/11/Robert-bobby-kennedy.jpg"
         }
       ]
     },
