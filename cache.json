@@ -1440,6 +1440,16 @@
       "siteUrl": "https://www.theverge.com",
       "articles": [
         {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "author": null,
+          "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+          "publishedOn": "2026-12-21T02:03:04.000Z",
+          "wordCount": 4540,
+          "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
           "id": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
           "author": null,
           "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]",
@@ -2246,6 +2256,36 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3201732",
+          "author": "Jagmeet Singh",
+          "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+          "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+          "publishedOn": "2026-12-21T01:00:00.000Z",
+          "wordCount": 3694,
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201818",
+          "author": "Anthony Ha",
+          "description": "\"If it replaces human creativity, then there's a problem.\"",
+          "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+          "publishedOn": "2026-12-20T21:48:42.000Z",
+          "wordCount": 3006,
+          "title": "‘Dune’ director says ‘there’s no AI in the film’",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/dune-part-3.jpg?resize=1200,800"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201807",
+          "author": "Anthony Ha",
+          "description": "The House could take up the bill on Monday.",
+          "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "publishedOn": "2026-12-20T21:05:06.000Z",
+          "wordCount": 2994,
+          "title": "US Senate passes new chip export controls",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800"
+        },
         {
           "id": "https://techcrunch.com/?p=3201781",
           "author": "Anthony Ha",
@@ -4171,6 +4211,16 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238914435&preview=true&preview_id=1238914435",
+          "author": "Mike DeSimone and Jeff Jenssen",
+          "description": "Make yourself familiar with this lesser-known style of bubbly.",
+          "link": "https://robbreport.com/food-drink/wine/multi-vintage-champagnes-1238914435/",
+          "publishedOn": "2026-12-20T20:00:00.000Z",
+          "wordCount": 9388,
+          "title": "Why Multi-Vintage Champagne Is Having a Moment",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/RR_20261214_Multi_Vintage_Champagne_lead.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238914455",
           "author": "Jonah Flicker",
           "description": "Vinea is a blend of rye whiskey and neutral grain spirit aged in Cognac casks.",
@@ -4737,6 +4787,16 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b2563f583f29b1a2ab7b367",
+          "author": "Manolo Blahnik, as told to Laure Guilbault",
+          "description": "The Spanish shoe designer started as an assistant at Feathers, the London boutique opened by legendary retailers Joan and Sidney Burstein. He didn’t do much selling there.",
+          "link": "https://www.vogue.com/article/my-first-job-in-fashion-manolo-blahnik",
+          "publishedOn": "2026-12-21T05:30:00.000Z",
+          "wordCount": 27011,
+          "title": "My First Job in Fashion: Manolo Blahnik",
+          "imageUrl": "https://assets.vogue.com/photos/6b25654183f29b1a2ab7b36f/16:9/w_1280,c_limit/-social-link%20-%202026-12-18T165406.968.jpg"
+        },
         {
           "id": "6b27ec9acba9bc69cdb6fdef",
           "author": "Christian Allaire",
@@ -7023,16 +7083,6 @@
           "wordCount": 12706,
           "title": "‘In real life activities are on the rise,’ says Dubliner behind Canadian roller-skating firm - The Irish Times",
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        {
-          "id": "CBMi1gFBVV95cUxONWh3SkhXZFNGR3hIbzNGMTBSZm9RY0NBTzg1cFliV00ybV9VbmpyTmM0ZEl4ak9JOUNNLWwtVVM0MnoteDdGS0cyQzFRLVVCaTZUYzMyUlFBbGhzZnR3VEtwbXF2NF9md3lXYlVyYWM4bUNoWlRkZHlyTlR3QXUxLU5fd1dzLTFIVGdNQmlLVGtteTVwOUI3QzVPbkxjMXpXNkVRUVlyZS0xdjNraUVYWTF3Y2MxUi14UjhrWTZwNnk1YjRSbGtRSzRjNmFMOUFJd3JnVC1R0gHcAUFVX3lxTE0ybGdycjZlVEwwLVF2UkNNZFptLUVLY0p1UmVPLVppVllJQk1wd3NBNEpXUDNxczc4cHYzbG9kdk53N0tjZXFCbEN1a0pkZDVtNmhCNkR2alZ1ckdjbnFFa21qUjlmd21FYlhWb0hkbmxZbE1oYWdWSWx1Ym00MU41VjRkSFpCWDM2VkJ3QnNWMW5FU1pudXBKTWZGZmVDUkhOMmxYendWQjQ2ZmR4YTJXSHJKZjByVXktNjBVLVlWUjFtd0NYRGpCUWE5WnBXb2E1VUZiVC16Wlg1Uks",
-          "author": null,
-          "description": "Vijayawada girl selected for National Roller Skating Championship  The Hindu",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONWh3SkhXZFNGR3hIbzNGMTBSZm9RY0NBTzg1cFliV00ybV9VbmpyTmM0ZEl4ak9JOUNNLWwtVVM0MnoteDdGS0cyQzFRLVVCaTZUYzMyUlFBbGhzZnR3VEtwbXF2NF9md3lXYlVyYWM4bUNoWlRkZHlyTlR3QXUxLU5fd1dzLTFIVGdNQmlLVGtteTVwOUI3QzVPbkxjMXpXNkVRUVlyZS0xdjNraUVYWTF3Y2MxUi14UjhrWTZwNnk1YjRSbGtRSzRjNmFMOUFJd3JnVC1R0gHcAUFVX3lxTE0ybGdycjZlVEwwLVF2UkNNZFptLUVLY0p1UmVPLVppVllJQk1wd3NBNEpXUDNxczc4cHYzbG9kdk53N0tjZXFCbEN1a0pkZDVtNmhCNkR2alZ1ckdjbnFFa21qUjlmd21FYlhWb0hkbmxZbE1oYWdWSWx1Ym00MU41VjRkSFpCWDM2VkJ3QnNWMW5FU1pudXBKTWZGZmVDUkhOMmxYendWQjQ2ZmR4YTJXSHJKZjByVXktNjBVLVlWUjFtd0NYRGpCUWE5WnBXb2E1VUZiVC16Wlg1Uks?oc=5",
-          "publishedOn": "2026-11-21T08:00:00.000Z",
-          "wordCount": 12706,
-          "title": "Vijayawada girl selected for National Roller Skating Championship - The Hindu",
-          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         }
       ]
     },
@@ -7382,6 +7432,26 @@
       "feedUrl": "https://www.themarginalian.org/feed/",
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
+        {
+          "id": "https://www.themarginalian.org/?p=88625",
+          "author": "Maria Popova",
+          "description": "“That best fact, the Moon,” Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the first photograph of the Moon through the world’s largest telescope. For centuries, our glowing satellite had been a figment of the religious imagination — a heavenly body, ethereal and numinous, not made of the same lowly matter as Earth, until Galileo looked through one of the first telescopes and saw its raw face, rendering its rugged materiality in his revolutionary drawings of the lunar surface. It took another generation for… read article",
+          "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
+          "publishedOn": "2026-12-21T01:43:24.000Z",
+          "wordCount": 2333,
+          "title": "The Woman Who Mapped the Moon",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/moon_TheMarginalian.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "http://www.brainpickings.org/?p=44373",
+          "author": "Maria Popova",
+          "description": "“Art can die; what matters is that it should have sown seeds on the earth... It must give birth to a world.”",
+          "link": "https://www.themarginalian.org/2026/12/20/i-work-like-a-gardener-joan-miro/",
+          "publishedOn": "2026-12-20T23:08:47.000Z",
+          "wordCount": 3104,
+          "title": "I Work Like a Gardener: Artist Joan Miró on the Proper Pace for Creative Work",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2015/09/miro.jpg?fit=600%2C315&ssl=1"
+        },
         {
           "id": "https://www.themarginalian.org/?p=88610",
           "author": "Maria Popova",
@@ -7913,6 +7983,36 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/events061221/",
+          "author": "Good News Network",
+          "description": "Today is the magical Winter Solstice, bringing the longest night of the year to the Northern Hemisphere, and marking the start of more daylight every day for the rest of the season, until June 20. The ancient cultures knew the Sun’s path across the sky, length of daylight, and location of the sunrise and sunset, […]\nThe post Good News in History, December 21 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061221/",
+          "publishedOn": "2026-12-21T08:00:00.000Z",
+          "wordCount": 9082,
+          "title": "Good News in History, December 21",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2018/12/yellowstone-park-river-sunset-winter-solstice-public-domain-NPS.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245092",
+          "author": "Good News Network",
+          "description": "A dog walker found a human jawbone washed up on a beach—and it’s thought to have belonged to a Viking. David Shand was strolling along the east side of the coastal stream known as the Dunnet Burn when he saw a mandible with five teeth sitting on the sand. The 66-year-old was walking at the […]\nThe post Human Jawbone Found on the Beach Believed to Belong to Viking appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
+          "publishedOn": "2026-12-20T22:08:26.000Z",
+          "wordCount": 8678,
+          "title": "Human Jawbone Found on the Beach Believed to Belong to Viking",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/human-jawbone-by-David-Shand-via-SWNS.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245076",
+          "author": "Good News Network",
+          "description": "A festive new collection of images unveiled from NASA’s Chandra and other telescopes is providing cheerful greetings of the season. The seasonal showcase released Wednesday features four star-forming regions of the universe that resemble familiar Christmas sights. The four cosmic images evoke a snow angel, a red-nosed reindeer, and a Christmas tree, with their unusual […]\nThe post Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+          "publishedOn": "2026-12-20T19:26:50.000Z",
+          "wordCount": 8488,
+          "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Snow-angel-and-xmas-tree-in-the-stars-NASA-CXC-SAO-SWNS.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245071",
           "author": "Good News Network",
@@ -8922,56 +9022,6 @@
           "wordCount": 9371,
           "title": "Good News in History, November 22",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/11/Toy-Story-film-poster-mashup.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243736",
-          "author": "Good News Network",
-          "description": "The exhale from a whale’s blowhole has been captured by drones, and used to complete the genome sequencing of one of the ocean giants for the first time. Researchers from the University of St. Andrews in Scotland were part of an international team to sequence a whole genome using samples from whale breath collected by […]\nThe post Breath of a Whale Captured by Drone Allows Full Genome Sequencing Without Intrusion appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/breath-of-whale-captured-via-drone-to-complete-genome-sequence/",
-          "publishedOn": "2026-11-21T17:30:30.000Z",
-          "wordCount": 8686,
-          "title": "Breath of a Whale Captured by Drone Allows Full Genome Sequencing Without Intrusion",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Whale-spout-by-NorthCoastCetaceanSociety-via-SWNS-.jpeg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243726",
-          "author": "Good News Network",
-          "description": "A pub owner took advantage of the Christmas season, spending thousands on a festive light display to cheer up his town’s locals. Christian Ogley says this year has been particularly tough for residents in the picturesque town of Knaresborough, England, as the cost of living soared. “It has been a turbulent year for everyone in […]\nThe post Pub Owner Spends Thousands on Stunning Holiday Display–All to Cheer Up Depressed Locals appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/pub-owner-spends-thousands-on-stunning-holiday-display-all-to-cheer-up-depressed-locals/",
-          "publishedOn": "2026-11-21T15:53:53.000Z",
-          "wordCount": 8664,
-          "title": "Pub Owner Spends Thousands on Stunning Holiday Display–All to Cheer Up Depressed Locals",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Christian-Ogley-w-Christmas-lights-on-his-pub-SWNS.jpeg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243722",
-          "author": "Good News Network",
-          "description": "A one-time infusion of CRISPR gene editing therapy slashed dangerous cholesterol by 52%, with the patients still experiencing the benefit 12 months after initial treatment, and without side effects. The Cleveland Clinic in Ohio reported that their Phase 1 human trial showed a one-time infusion of a gene-editing therapy using CRISPR-Cas9 was effective and safe […]\nThe post First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection/",
-          "publishedOn": "2026-11-21T14:24:30.000Z",
-          "wordCount": 8662,
-          "title": "First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/07/DNA-strand-break-CRISPR-by-Sangharsh-Lohakare-8o_LkMpo8ug-unsplash.jpeg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243649",
-          "author": "Good News Network",
-          "description": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrology, is a syndicated weekly column appearing in over a hundred publications. He is also the author of Pronoia Is the Antidote for Paranoia: […]\nThe post Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-11-21-2026/",
-          "publishedOn": "2026-11-21T11:00:55.000Z",
-          "wordCount": 9526,
-          "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/events061121/",
-          "author": "Good News Network",
-          "description": "This daily column features all the good news, anniversaries and birthdays from this day in history—November 21.\nThe post Good News in History, November 21 appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/events061121/",
-          "publishedOn": "2026-11-21T08:00:00.000Z",
-          "wordCount": 9657,
-          "title": "Good News in History, November 21",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/11/Files-pixabay.jpg"
         }
       ]
     },
@@ -9617,6 +9667,28 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=428939",
+          "author": "Michael Kozlowski",
+          "description": "Anna's Archive was shut down this week, but do not despair, there are plenty of other Shadow Libraries out there and also some very legitimate ones. Here is everything you need to know.\nThe post What are the alternatives to Anna’s Archive? first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/electronic-readers/what-are-the-alternatives-to-the-new-defunct-annas-archive/",
+          "publishedOn": "2026-12-21T02:01:38.000Z",
+          "wordCount": null,
+          "title": "What are the alternatives to Anna’s Archive?",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428936",
+          "author": "Markus Reily",
+          "description": "Wondershare PDFelement combines AI summaries, reading modes, annotation tools, and Read Aloud features. It also offers free basic PDF reading. This guide explores how these features improve reading comfort and simplify long document reviews.\nThe post PDF Reader for Long Documents: AI Summaries, Notes, and Audio first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/technology/pdf-reader-for-long-documents-ai-summaries-notes-and-audio/",
+          "publishedOn": "2026-12-20T21:16:53.000Z",
+          "wordCount": null,
+          "title": "PDF Reader for Long Documents: AI Summaries, Notes, and Audio",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=428924",
           "author": "Michael Kozlowski",
