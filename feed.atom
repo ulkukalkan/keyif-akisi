@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ulkukalkan.github.io/keyif-akisi/index.html</id>
     <title>Keyif Akisi</title>
-    <updated>2026-12-21T08:20:45.002Z</updated>
+    <updated>2026-12-21T08:21:09.794Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ulkukalkan.github.io/keyif-akisi/index.html"/>
     <link rel="self" href="https://ulkukalkan.github.io/keyif-akisi/feed.atom"/>
@@ -25,6 +25,16 @@ The post Good News in History, December 21 appeared first on Good News Network.]
         <summary type="html"><![CDATA[The Spanish shoe designer started as an assistant at Feathers, the London boutique opened by legendary retailers Joan and Sidney Burstein. He didn’t do much selling there.]]></summary>
         <author>
             <name>Manolo Blahnik, as told to Laure Guilbault</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy]]></title>
+        <id>https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/</id>
+        <link href="https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"/>
+        <updated>2026-12-21T05:05:00.000Z</updated>
+        <summary type="html"><![CDATA[APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]]]></summary>
+        <author>
+            <name>NASA</name>
         </author>
     </entry>
     <entry>
