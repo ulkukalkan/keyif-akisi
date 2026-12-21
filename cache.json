@@ -1033,6 +1033,86 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://www.nasa.gov/?post_type=press-release&p=1075540",
+          "author": "Jessica Taveau",
+          "description": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
+          "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "publishedOn": "2026-12-21T22:06:50.000Z",
+          "wordCount": 4367,
+          "title": "NASA Awards Contracts to Expand Moon Base Development",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg"
+        },
+        {
+          "id": "https://www.nasa.gov/?post_type=press-release&p=1074792",
+          "author": "Laura Aguiar",
+          "description": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
+          "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+          "publishedOn": "2026-12-21T21:27:20.000Z",
+          "wordCount": 4285,
+          "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg"
+        },
+        {
+          "id": "https://www.nasa.gov/?post_type=image-article&p=1075467",
+          "author": "Briana R. Zamora",
+          "description": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+          "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+          "publishedOn": "2026-12-21T21:05:16.000Z",
+          "wordCount": 4125,
+          "title": "NASA Looks Ahead to Moon Base Mission Control",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e434193.jpg"
+        },
+        {
+          "id": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+          "author": null,
+          "description": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+          "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+          "publishedOn": "2026-12-21T20:28:21.000Z",
+          "wordCount": 3741,
+          "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a011200/a011271/image1_original.jpg?w=1024&h=576&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+          "author": null,
+          "description": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
+          "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+          "publishedOn": "2026-12-21T20:25:40.000Z",
+          "wordCount": 5085,
+          "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/creative/calendars/2026/nasa-2026-gallery-thumbnail-english.jpg?w=1024&h=768&fit=clip"
+        },
+        {
+          "id": "https://www.nasa.gov/?post_type=image-article&p=1075422",
+          "author": "HQ Web Team",
+          "description": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
+          "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+          "publishedOn": "2026-12-21T19:56:24.000Z",
+          "wordCount": 3891,
+          "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
+        },
+        {
+          "id": "https://www.nasa.gov/?p=1075154",
+          "author": "Jet Propulsion Laboratory",
+          "description": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
+          "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+          "publishedOn": "2026-12-21T16:36:57.000Z",
+          "wordCount": 4592,
+          "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg"
+        },
+        {
+          "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+          "author": null,
+          "description": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+          "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+          "publishedOn": "2026-12-21T15:00:28.000Z",
+          "wordCount": 4117,
+          "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1024&h=576&fit=clip"
+        },
+        {
           "id": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
           "author": null,
           "description": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
@@ -1559,6 +1639,96 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+          "author": null,
+          "description": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;]",
+          "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+          "publishedOn": "2026-12-21T22:37:01.000Z",
+          "wordCount": 5927,
+          "title": "Congress approves warrantless surveillance but swears change is coming",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STK471_Government_Surveillance_CVirginia_E.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "author": null,
+          "description": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]",
+          "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "publishedOn": "2026-12-21T21:42:20.000Z",
+          "wordCount": 3498,
+          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/268581_Steam_Machine_AKrales_0443.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+          "author": null,
+          "description": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including [&#8230;]",
+          "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+          "publishedOn": "2026-12-21T20:50:41.000Z",
+          "wordCount": 3402,
+          "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa1.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "author": null,
+          "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "publishedOn": "2026-12-21T19:00:00.000Z",
+          "wordCount": 4963,
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+          "author": null,
+          "description": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+          "publishedOn": "2026-12-21T17:57:29.000Z",
+          "wordCount": 3882,
+          "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0122.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "author": null,
+          "description": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that [&#8230;]",
+          "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+          "publishedOn": "2026-12-21T17:22:16.000Z",
+          "wordCount": 3752,
+          "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+          "author": null,
+          "description": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates [&#8230;]",
+          "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+          "publishedOn": "2026-12-21T15:45:26.000Z",
+          "wordCount": 3229,
+          "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/elite3.jpg?quality=90&strip=all&crop=0,10.752375412061,100,78.495249175877"
+        },
+        {
+          "id": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+          "author": null,
+          "description": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+          "publishedOn": "2026-12-21T15:42:24.000Z",
+          "wordCount": 5291,
+          "title": "The AirPods Max 2 are still down to their lowest price",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/AirPods-Max-2-Deal-Image.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+          "author": null,
+          "description": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]",
+          "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+          "publishedOn": "2026-12-21T15:00:00.000Z",
+          "wordCount": 41435,
+          "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
         {
           "id": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
           "author": null,
@@ -2407,6 +2577,116 @@
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
         {
+          "id": "https://techcrunch.com/?p=3201977",
+          "author": "Julie Bort",
+          "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+          "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "publishedOn": "2026-12-21T21:55:48.000Z",
+          "wordCount": 3414,
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3202086",
+          "author": "Tim Fernholz",
+          "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "publishedOn": "2026-12-21T21:35:40.000Z",
+          "wordCount": 3366,
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3202041",
+          "author": "Sarah Perez",
+          "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "publishedOn": "2026-12-21T20:14:47.000Z",
+          "wordCount": 3480,
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201963",
+          "author": "Russell Brandom",
+          "description": "Pricing will remain the same for both models.",
+          "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "publishedOn": "2026-12-21T19:30:00.000Z",
+          "wordCount": 3125,
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3202001",
+          "author": "Rebecca Bellan",
+          "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+          "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "publishedOn": "2026-12-21T18:13:37.000Z",
+          "wordCount": 3294,
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/05/Demis-Hassabis-Google-Deepmind-IO.png?resize=1200,706"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201974",
+          "author": "Tim Fernholz",
+          "description": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+          "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "publishedOn": "2026-12-21T18:05:35.000Z",
+          "wordCount": 3403,
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201973",
+          "author": "Sarah Perez",
+          "description": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+          "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+          "publishedOn": "2026-12-21T17:42:29.000Z",
+          "wordCount": 3190,
+          "title": "Proton takes on Google Translate with a privacy-focused translation service",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201163",
+          "author": "Tim Fernholz",
+          "description": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+          "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "publishedOn": "2026-12-21T17:00:00.000Z",
+          "wordCount": 3763,
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201927",
+          "author": "Rebecca Bellan",
+          "description": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+          "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "publishedOn": "2026-12-21T16:42:11.000Z",
+          "wordCount": 3840,
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg?w=1024"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201831",
+          "author": "Sarah Perez",
+          "description": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+          "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "publishedOn": "2026-12-21T14:52:36.000Z",
+          "wordCount": 3301,
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/lifestyle-01.jpg?resize=1200,675"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201834",
+          "author": "Aditya Mehta",
+          "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "publishedOn": "2026-12-21T14:34:10.000Z",
+          "wordCount": 5404,
+          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+        },
+        {
           "id": "https://techcrunch.com/?p=3201732",
           "author": "Jagmeet Singh",
           "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
@@ -3153,6 +3433,21 @@
       "feedUrl": "https://fashionista.com/.rss/excerpt/",
       "siteUrl": "https://fashionista.com",
       "articles": [
+        {
+          "id": "https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2",
+          "author": "Cierra Black",
+          "description": "Viral videos spotlighting under-the-radar labels may be changing how shoppers discover and support independent designers.",
+          "link": "https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2",
+          "publishedOn": "2026-12-21T15:00:00.000Z",
+          "wordCount": null,
+          "title": "Inside Fashion’s 'Niche Cool Girl' Obsession (Best of 2026)",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg0Mzc2/ella-mae.jpg?profile=rss&x=53&y=59",
+            "length": "6803447",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg0Mzc2/ella-mae.jpg?profile=rss&x=53&y=59"
+        },
         {
           "id": "https://fashionista.com/2026/12/fashion-news-you-need-to-know-december-19",
           "author": "Fashionista",
@@ -4361,6 +4656,76 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238924235&preview=true&preview_id=1238924235",
+          "author": "Rachel Cormack",
+          "description": "Designed by Nauta and built by Cantiere delle Marche, the 110-footer was inspired by the owners' favorite cruising grounds.",
+          "link": "https://robbreport.com/motors/marine/ammonite-explorer-yacht-1238924235/",
+          "publishedOn": "2026-12-21T22:00:00.000Z",
+          "wordCount": 8806,
+          "title": "Inside ‘Ammonite,’ a 110-Foot Explorer Yacht With the Feel of a South Pacific Beach House",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Ammonite-Explorer-Yacht-3.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238923123",
+          "author": "Jonah Flicker",
+          "description": "This is a special cask-finished bourbon bottled at higher proof than regular Maker's.",
+          "link": "https://robbreport.com/food-drink/spirits/makers-mark-new-york-knicks-single-barrel-bourbon-1238923123/",
+          "publishedOn": "2026-12-21T20:00:00.000Z",
+          "wordCount": 8674,
+          "title": "Maker’s Mark Just Dropped New Single-Barrel Bourbon to Celebrate the Knicks’ 2026 NBA Title",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Makers_Mark_Knicks_Edition.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238915101&preview=true&preview_id=1238915101",
+          "author": "Abby Montanez",
+          "description": "Dating to 1847, the five-bedroom home pairs original details with contemporary interiors, a skylit kitchen, and a landscaped backyard.",
+          "link": "https://robbreport.com/shelter/homes-for-sale/christian-bense-designed-brooklyn-heights-townhouse-1238915101/",
+          "publishedOn": "2026-12-21T19:00:00.000Z",
+          "wordCount": 8908,
+          "title": "A 19th-Century Brooklyn Townhouse With an Elegant, Modern Twist Lists for $13.3 Million",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/22-Schermerhorn-Street3.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238924506&preview=true&preview_id=1238924506",
+          "author": "Bryan Hood",
+          "description": "The third example of the track-focused Sadair's Spear is bound for the U.S.",
+          "link": "https://robbreport.com/motors/cars/koenigsegg-sadairs-spear-rangarok-hypercar-1238924506/",
+          "publishedOn": "2026-12-21T18:00:00.000Z",
+          "wordCount": 9255,
+          "title": "Koenigsegg Unveils a Bonkers One-Off Hypercar Called Rangarök",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/koenigsegg-sadairs-spear-ragnarok-01.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238924240&preview=true&preview_id=1238924240",
+          "author": "Hikmat Mohammed for ARTnews",
+          "description": "The collection includes fashion and artworks by Andy Warhol, Piet Mondrian, and Les Lalanne.",
+          "link": "https://robbreport.com/shelter/art-collectibles/yves-saint-laurent-christies-couture-week-1238924240/",
+          "publishedOn": "2026-12-21T17:00:00.000Z",
+          "wordCount": 9480,
+          "title": "Yves Saint Laurent’s Personal Collection of Art, Fashion, and More Is Heading to Auction",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/YSL_Christies.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238924222&preview=true&preview_id=1238924222",
+          "author": "Nicole Hoey",
+          "description": "BlackJet is entering the market in 2027.",
+          "link": "https://robbreport.com/motors/aviation/jettly-blackjet-fractional-ownership-program-1238924222/",
+          "publishedOn": "2026-12-21T16:00:00.000Z",
+          "wordCount": 8637,
+          "title": "Private Charter Firm Jettly Is Launching a New Fractional Ownership Program",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/blackjet-signature-livery.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238914055&preview=true&preview_id=1238914055",
+          "author": "Victoria Gomelsky",
+          "description": "We asked some of the most well-informed watch lovers we know which titles they consider essential to any collector’s library.",
+          "link": "https://robbreport.com/style/watch-collector/watch-books-buy-now-1238914055/",
+          "publishedOn": "2026-12-21T15:00:00.000Z",
+          "wordCount": 9081,
+          "title": "The Watch Books Every Serious Collector Should Own",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/rolex-the-impossible-collection-book.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238917892&preview=true&preview_id=1238917892",
           "author": "Wendy Bowman",
           "description": "Tim Trella’s updated Bell Canyon residence sits on more than an acre with an infinity pool and sweeping mountain views.",
@@ -4967,6 +5332,126 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b299ce69bd365397affd0c1",
+          "author": "Laura Hawkins",
+          "description": "Individuality, authenticity, and imperfection are taking center stage as brides trade classic solitaires for vintage cuts, chunky bezels, and colorful stones in the new year. 2027’s biggest engagement ring trends are all about individuality, character, and personal flair.",
+          "link": "https://www.vogue.com/article/engagement-ring-trends-2027",
+          "publishedOn": "2026-12-21T21:49:10.000Z",
+          "wordCount": 27913,
+          "title": "6 Engagement Ring Trends to Fall in Love With in 2027",
+          "imageUrl": "https://assets.vogue.com/photos/6206d2705e9c40c592223655/16:9/w_1280,c_limit/VO120118_jewelry_03.jpg"
+        },
+        {
+          "id": "6b293edb1862fe8ef56ecb34",
+          "author": "Raven Smith",
+          "description": "After a year in which machines became increasingly adept at impersonating people, I’ve developed a renewed affection for the things that make us catastrophically human: vanity, eccentricity, wild misjudgments of social etiquette.",
+          "link": "https://www.vogue.com/article/2026-felt-inappropriate-and-i-loved-it",
+          "publishedOn": "2026-12-21T20:59:27.000Z",
+          "wordCount": 26134,
+          "title": "2026 Was the Year of Being Weird at the Function",
+          "imageUrl": "https://assets.vogue.com/photos/6b2981e094b09d1cf0692908/16:9/w_1280,c_limit/2276544763"
+        },
+        {
+          "id": "6b23f55f4dd138ec40dfece4",
+          "author": "Amy de Klerk",
+          "description": "From Hailey Bieber’s archival Yohji Yamamoto to Matthieu Blazy’s Chanel runway, the case for a more feminine approach to tailoring is mounting.",
+          "link": "https://www.vogue.com/article/collarless-jacket-trend",
+          "publishedOn": "2026-12-21T20:07:31.000Z",
+          "wordCount": 29332,
+          "title": "Is This the End of the Oversized Blazer? It's All About Fitted Jackets",
+          "imageUrl": "https://assets.vogue.com/photos/6b23f55feccccfc051b0e4b3/16:9/w_1280,c_limit/GettyImages-2305734807.jpg"
+        },
+        {
+          "id": "6b0041857b3b85c5da4532b9",
+          "author": "Lindsay Cohn",
+          "description": "Move over, juice cleanses: the wellness-obsessed are now booking holidays around bio-hacking shots and cellular repair—even as doctors urge travelers to do their homework.",
+          "link": "https://www.vogue.com/article/are-peptides-the-next-frontier-of-wellness-travel",
+          "publishedOn": "2026-12-21T18:36:48.000Z",
+          "wordCount": 28863,
+          "title": "Are Peptides the Next Frontier of Wellness Travel?",
+          "imageUrl": "https://assets.vogue.com/photos/669ac6618db7bb8016630d2f/16:9/w_1280,c_limit/0106-VO-WE64.01.jpg"
+        },
+        {
+          "id": "6b295a43900368eef2ce29d9",
+          "author": "Margaux Anbouba",
+          "description": "The actor and founder talks handmade gifts, launching Blake Brown’s new Curl Collection, and why she’s skipping New Year’s resolutions altogether.",
+          "link": "https://www.vogue.com/article/blake-livelys-holiday-plans-dont-include-resolutions-but-there-will-be-good-hair",
+          "publishedOn": "2026-12-21T18:29:39.000Z",
+          "wordCount": 25582,
+          "title": "Blake Lively’s Holiday Plans Don’t Include Resolutions—But There Will Be Good Hair",
+          "imageUrl": "https://assets.vogue.com/photos/6b29653bc09698248352547a/16:9/w_1280,c_limit/2302978074"
+        },
+        {
+          "id": "6b2965adfc1cf4134d2c3a71",
+          "author": "Hannah Jackson",
+          "description": "While Kylie Jenner has embraced New York style with aplomb, it’s the black satin minidress and the sneakily see-through shoe that put the cap on her East Coast jaunt.",
+          "link": "https://www.vogue.com/article/kylie-jenner-unexpected-twist-holiday-party-lbd-2026-12-21",
+          "publishedOn": "2026-12-21T18:25:06.000Z",
+          "wordCount": 25697,
+          "title": "Kylie Jenner Adds an Unexpected Twist to the Holiday Party LBD",
+          "imageUrl": "https://assets.vogue.com/photos/6b296667f29406a3dc7e11a6/16:9/w_1280,c_limit/BGUS_3765170_006.jpg"
+        },
+        {
+          "id": "6b2936ebe6eb5bd124ba81c2",
+          "author": "Corey Seymour",
+          "description": "Her announcement, in October, that she and husband Gael Monfils were separating surprised many. We chatted with her about it all.",
+          "link": "https://www.vogue.com/article/elina-svitolina-interview-2026",
+          "publishedOn": "2026-12-21T18:23:47.000Z",
+          "wordCount": 30339,
+          "title": "Ukraine’s Elina Svitolina on the War, Her Mental Health, and the Separation That Shocked the Tennis World",
+          "imageUrl": "https://assets.vogue.com/photos/6b29375ba6e59ab09634a872/16:9/w_1280,c_limit/Tennis.jpg"
+        },
+        {
+          "id": "6b2085f3a2183ffdaf645fd3",
+          "author": "Elly Leavitt",
+          "description": "Go inside a stay at Miiro Palais Rudolf, a charming boutique hotel right in the center of Vienna. Here's what to know before you book.",
+          "link": "https://www.vogue.com/article/the-editor-guestbook-miiro-palais-rudolf-vienna",
+          "publishedOn": "2026-12-21T17:12:57.000Z",
+          "wordCount": 29703,
+          "title": "The Editor Guestbook: A Stately Boutique Hotel in the Heart of Historic Vienna",
+          "imageUrl": "https://assets.vogue.com/photos/6b2953943de0cf7793506e7b/16:9/w_1280,c_limit/122126_Vogue_TheEditorGuestbook_HoldingTemplate_Revised%20(1).jpg"
+        },
+        {
+          "id": "6b293fbc94b09d1cf069148c",
+          "author": "Rachel Marlowe",
+          "description": "The opening of Eli Russell Linnetz's ERL store marks a new chapter; the designer recently parted ways with the Dover Street Market incubator after six years.",
+          "link": "https://www.vogue.com/article/erls-eli-russell-linnetz-begins-his-independent-era-at-his-first-ever-shop-in-venice-beach",
+          "publishedOn": "2026-12-21T16:39:30.000Z",
+          "wordCount": 28434,
+          "title": "ERL’s Eli Russell Linnetz Enters His Independent Era With a New Shop in Venice Beach",
+          "imageUrl": "https://assets.vogue.com/photos/6b293fd9fb4e5b4936056833/16:9/w_1280,c_limit/VOGUE%20ERL%20STELLA%203.jpg"
+        },
+        {
+          "id": "6b29415985891959273cadf2",
+          "author": "Christian Allaire",
+          "description": "The actor bundled up in New York City by piling on the animal prints.",
+          "link": "https://www.vogue.com/article/jennifer-lawrence-leopard-print-winter-style",
+          "publishedOn": "2026-12-21T16:30:12.000Z",
+          "wordCount": 25879,
+          "title": "For Jennifer Lawrence, Leopard Is a Neutral—Right Down to the Vintage Bag",
+          "imageUrl": "https://assets.vogue.com/photos/6b2942d194b09d1cf0691497/16:9/w_1280,c_limit/BGUS_3765032_015-1.jpg"
+        },
+        {
+          "id": "6b29507743efbf26d79f733c",
+          "author": "Lisa Stardust",
+          "description": "Arriving on December 23, the super full moon in Cancer invites emotional release and a much-needed reset amid the holiday rush. Here’s what it means for your sign.",
+          "link": "https://www.vogue.com/article/full-moon-in-cancer-2026-12-23-astrology-every-star-sign",
+          "publishedOn": "2026-12-21T16:24:01.000Z",
+          "wordCount": 27017,
+          "title": "The Final Supermoon of 2026 Is Coming—Here’s What It Means for Every Star Sign",
+          "imageUrl": "https://assets.vogue.com/photos/6b295133900368eef2ce2979/16:9/w_1280,c_limit/GettyImages-1330810926.jpg"
+        },
+        {
+          "id": "6b293d159bd365397affb86d",
+          "author": "Hannah Jackson",
+          "description": "Even in a top-notch winter ’fit, Margot Robbie still found a way to incorporate her summery style with this trendy shoe.",
+          "link": "https://www.vogue.com/article/margot-robbie-summer-wedge-heel-shoe-trend-winter-2027-2026-12-21",
+          "publishedOn": "2026-12-21T15:41:54.000Z",
+          "wordCount": 25972,
+          "title": "Margot Robbie Is Bringing This Summery Shoe Trend Into Winter 2027",
+          "imageUrl": "https://assets.vogue.com/photos/6b293d33e1fcaf8eb91391ca/16:9/w_1280,c_limit/BGUS_3765114_002.jpg"
+        },
         {
           "id": "6b003faa76d111df5d56c1d4",
           "author": null,
@@ -6855,6 +7340,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMilwFBVV95cUxQSXVtaUZ5QTZFR1UxNm5SeE5VN21Uc01mU1VWd1lqT3RvTnRQMm9ya2l3T19ETmxEQk1tX3dESUNrTXdNN2o5RkgyYVJjaVFHbFBOUUxWQ2hsSlBzYjE5ZmZHNFFwbUpuWWdKLXkzOE9ic05ndk0tenJDNzZrWm1uNldFZUxoZ3JJMDh3ZndyenJYSnROV3l3",
+          "author": null,
+          "description": "Atlanta Hawks Introduce First-Ever Roller-Skating Team  Streetz 94.5",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXVtaUZ5QTZFR1UxNm5SeE5VN21Uc01mU1VWd1lqT3RvTnRQMm9ya2l3T19ETmxEQk1tX3dESUNrTXdNN2o5RkgyYVJjaVFHbFBOUUxWQ2hsSlBzYjE5ZmZHNFFwbUpuWWdKLXkzOE9ic05ndk0tenJDNzZrWm1uNldFZUxoZ3JJMDh3ZndyenJYSnROV3l3?oc=5",
+          "publishedOn": "2026-12-21T18:20:10.000Z",
+          "wordCount": 12722,
+          "title": "Atlanta Hawks Introduce First-Ever Roller-Skating Team - Streetz 94.5",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMingFBVV95cUxQV0dmYl9QSE5hbWE4QXRCdXotaDAwTjNGWlNFMWNSak5LU0d2d09ud1ZMNy01bWh5VlNaTVRvcXJ2RUFoTzNiVHJXWl9nU0ZXUXdzSTlycUFJXzltekZ2VVN5S2V4aGZWQ194S1VncHA5Mm1ST1RxRWU5UXdsdnZOTkRPR094LWlGa1F6MWxqYjA4M2lEYkhNeFh0RHNudw",
           "author": null,
           "description": "Guyana’s first roller skating rink to be established in Georgetown  News Room Guyana",
@@ -7743,6 +8238,26 @@
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
         {
+          "id": "https://www.themarginalian.org/?p=83796",
+          "author": "Maria Popova",
+          "description": "Suppose we agree that we are here to love anyway — to love even though the work is almost unbearably difficult, even though we know that everything alive is dying, that everything beautiful is perishable, that everything we love will eventually be taken from us by one form of entropy or another, culminating with life itself. Suppose we agree that, as Rilke so passionately insisted, “for one human being to love another… is perhaps the most difficult of all our tasks, the ultimate, the last test and proof, the work for which all other work is but preparation.” This, then,… read article",
+          "link": "https://www.themarginalian.org/2026/12/21/brian-doyle-humility-love/",
+          "publishedOn": "2026-12-21T21:08:02.000Z",
+          "wordCount": 2927,
+          "title": "How to Live a Miraculous Life",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2024/11/snakebird1.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=87883",
+          "author": "Maria Popova",
+          "description": "“Whatever inspiration is, it’s born from a continuous ‘I don’t know,'” the Polish poet Wisława Szymborska observed in her magnificent Nobel Prize acceptance speech. But despite all we know about the power of liminality and threshold states, we yearn for a firm foothold on one side of every blurry line and move through the fundamental mystery of life armored in opinions, mistaking the magnitude of our surety for the measure of the truth, resisting with every fiber of our being the fertile, flickering in-betweenness that beckons us to not-know in order to touch the beating heart of reality with something… read article",
+          "link": "https://www.themarginalian.org/2026/12/21/ma/",
+          "publishedOn": "2026-12-21T18:10:36.000Z",
+          "wordCount": 2210,
+          "title": "How to Break Free from the Tyranny of Certainty: The Japanese Concept of “Ma”",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/09/hasuikawase00.jpg?fit=1078%2C567&ssl=1"
+        },
+        {
           "id": "https://www.themarginalian.org/?p=86597",
           "author": "Maria Popova",
           "description": "Time is the book we fill with the story of our lives. All great storytelling has the shape of music. All music is a shelter in time. In these lives hounded by restlessness, trembling with urgency, we need this shelter, need a place still enough and quiet enough to hear the story of our becoming, the song of life evolution encoded in our cells: “Life is exquisitely a time-thing, like music,” wrote the pioneering marine biologist Ernest Everett Just as he was revolutionizing our understanding of what makes life alive. Rebecca West (December 21, 1892–March 15, 1983) offers an uncommonly… read article",
@@ -8303,6 +8818,36 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245139",
+          "author": "Andy Corbley",
+          "description": "Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its reservoir. Generating the same amount of power with half the land as a conventional solar farm, the 2 megawatt array also saved the city 3.5 acres for other real estate […]\nThe post Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+          "publishedOn": "2026-12-21T19:30:28.000Z",
+          "wordCount": 8438,
+          "title": "Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Limas-2MW-floating-solar-panel-array-credit-retrieved-from-D3Energy.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245145",
+          "author": "Daniel Kuhn",
+          "description": "The Amazon driver whose Christmas carol rang out from a Georgia family’s doorbell camera has received more than $5,170 from the family and strangers who were touched by his song. Richard and Natasha Dunn, along with their daughter, Bailey, had set out snacks on their porch in Canton, Georgia, beside a sign that challenged delivery […]\nThe post Singing Amazon Driver Receives More than $5,000 After Viral Video appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+          "publishedOn": "2026-12-21T16:40:35.000Z",
+          "wordCount": 8476,
+          "title": "Singing Amazon Driver Receives More than $5,000 After Viral Video",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-23.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245129",
+          "author": "Andy Corbley",
+          "description": "A barber in Brazil is helping children find the confidence to face the world again, one custom hairpiece at a time. Behind the chair and scissors for 9 years down in São Paulo, Francisco Oliveira has been creating custom hair prostheses for children that have suffered burns, alopecia, or other injuries and conditions that have […]\nThe post Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+          "publishedOn": "2026-12-21T16:30:17.000Z",
+          "wordCount": 8559,
+          "title": "Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-by-Francisco-Oliveira.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245121",
           "author": "Andy Corbley",
@@ -9352,16 +9897,6 @@
           "wordCount": 8790,
           "title": "‘Extraordinary’ Drug May Actually Cure High Blood Pressure Caused by Hormones, And it’s FDA-Approved",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Doctor-takes-blood-pressure-by-Vitaly-Gariev-NDOYHZ_98Rw-unsplash.jpeg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/events061122/",
-          "author": "Good News Network",
-          "description": "31 years ago today, Toy Story, the world’s first computer-animated film was released to critical acclaim. Made out of a small studio called Pixar which released some of the most beloved children’s films in American history, the story revolves around the life and times of a boy’s favorite cowboy action figure named Woody, who’s position […]\nThe post Good News in History, November 22 appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/events061122/",
-          "publishedOn": "2026-11-22T08:00:00.000Z",
-          "wordCount": 9371,
-          "title": "Good News in History, November 22",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/11/Toy-Story-film-poster-mashup.jpg"
         }
       ]
     },
@@ -9370,6 +9905,66 @@
       "feedUrl": "https://reactormag.com/feed/",
       "siteUrl": "https://reactormag.com/",
       "articles": [
+        {
+          "id": "https://reactormag.com/?p=865667",
+          "author": "Matthew Byrd",
+          "description": "Early reports suggest the movie will be a more direct adaptation of the novels\nThe post Taika Waititi to <i>Direct Dungeon Crawler Carl</i> Movie Separate From Peacock Series appeared first on Reactor.",
+          "link": "https://reactormag.com/taika-waititi-direct-dungeon-crawler-carl-movie/",
+          "publishedOn": "2026-12-21T19:51:07.000Z",
+          "wordCount": null,
+          "title": "Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=865222",
+          "author": "Natalie Zutter",
+          "description": "They may have survived the Wilderness, but they’re still the bottom of the cafeteria food chain.\nThe post The <i>Yellowjackets</i> Try Cliques and Cootie Catchers in “Feed on the Weak” appeared first on Reactor.",
+          "link": "https://reactormag.com/tv-review-the-yellowjackets-try-cliques-and-cootie-catchers-in-feed-on-the-weak/",
+          "publishedOn": "2026-12-21T19:00:00.000Z",
+          "wordCount": null,
+          "title": "The Yellowjackets Try Cliques and Cootie Catchers in “Feed on the Weak”",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=865631",
+          "author": "Matthew Byrd",
+          "description": "Close enough, welcome back The Exorcist III\nThe post Mike Flanagan’s <i>The Exorcist: Martyrs</i> May Be a More Direct Sequel Than We Thought appeared first on Reactor.",
+          "link": "https://reactormag.com/mike-flanagans-the-exorcist-martyrs-sequel/",
+          "publishedOn": "2026-12-21T18:24:12.000Z",
+          "wordCount": null,
+          "title": "Mike Flanagan’s The Exorcist: Martyrs May Be a More Direct Sequel Than We Thought",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=865157",
+          "author": "Alex Brown",
+          "description": "30 of the most interesting, compelling, creative, and noteworthy YA titles from the year\nThe post Notable Young Adult Science Fiction, Fantasy, and Horror of 2026 appeared first on Reactor.",
+          "link": "https://reactormag.com/notable-young-adult-science-fiction-fantasy-and-horror-of-2026/",
+          "publishedOn": "2026-12-21T18:00:00.000Z",
+          "wordCount": null,
+          "title": "Notable Young Adult Science Fiction, Fantasy, and Horror of 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=865587",
+          "author": "Matthew Byrd",
+          "description": "Marvel Studios may be following Marvel Comics' playbook once more\nThe post Kevin Feige’s Plans for a “Streamlined” Marvel Multiverse Have a Precedent in the <i>Secret Wars</i> Comics appeared first on Reactor.",
+          "link": "https://reactormag.com/kevin-feige-marvel-multiverse-plans-secret-wars/",
+          "publishedOn": "2026-12-21T17:05:57.000Z",
+          "wordCount": null,
+          "title": "Kevin Feige’s Plans for a “Streamlined” Marvel Multiverse Have a Precedent in the Secret Wars Comics",
+          "imageUrl": null
+        },
+        {
+          "id": "https://reactormag.com/?p=865348",
+          "author": "Lish McBride",
+          "description": "Some delightful shorter reads to close out the year with a bang!\nThe post The Perfect Way to Meet Your Unreasonably High Reading Goals for the Year (and Have Fun Doing It) appeared first on Reactor.",
+          "link": "https://reactormag.com/the-perfect-way-to-meet-your-unreasonable-high-reading-goals-for-the-year-and-have-fun-doing-it/",
+          "publishedOn": "2026-12-21T16:00:00.000Z",
+          "wordCount": null,
+          "title": "The Perfect Way to Meet Your Unreasonably High Reading Goals for the Year (and Have Fun Doing It)",
+          "imageUrl": null
+        },
         {
           "id": "https://reactormag.com/?p=865494",
           "author": "Molly Templeton",

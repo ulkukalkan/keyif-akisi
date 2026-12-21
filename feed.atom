@@ -2,10 +2,619 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://ulkukalkan.github.io/keyif-akisi/index.html</id>
     <title>Keyif Akisi</title>
-    <updated>2026-12-21T14:19:49.955Z</updated>
+    <updated>2026-12-21T22:38:12.124Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://ulkukalkan.github.io/keyif-akisi/index.html"/>
     <link rel="self" href="https://ulkukalkan.github.io/keyif-akisi/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Congress approves warrantless surveillance but swears change is coming]]></title>
+        <id>https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed</id>
+        <link href="https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"/>
+        <updated>2026-12-21T22:37:01.000Z</updated>
+        <summary type="html"><![CDATA[After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;]]]></summary>
+        <author>
+            <name>The Verge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NASA Awards Contracts to Expand Moon Base Development]]></title>
+        <id>https://www.nasa.gov/?post_type=press-release&amp;p=1075540</id>
+        <link href="https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"/>
+        <updated>2026-12-21T22:06:50.000Z</updated>
+        <summary type="html"><![CDATA[NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]]]></summary>
+        <author>
+            <name>Jessica Taveau</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Inside ‘Ammonite,’ a 110-Foot Explorer Yacht With the Feel of a South Pacific Beach House]]></title>
+        <id>https://robbreport.com/?p=1238924235&amp;preview=true&amp;preview_id=1238924235</id>
+        <link href="https://robbreport.com/motors/marine/ammonite-explorer-yacht-1238924235/"/>
+        <updated>2026-12-21T22:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Designed by Nauta and built by Cantiere delle Marche, the 110-footer was inspired by the owners' favorite cruising grounds.]]></summary>
+        <author>
+            <name>Rachel Cormack</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it]]></title>
+        <id>https://techcrunch.com/?p=3201977</id>
+        <link href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"/>
+        <updated>2026-12-21T21:55:48.000Z</updated>
+        <summary type="html"><![CDATA[In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.]]></summary>
+        <author>
+            <name>Julie Bort</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[6 Engagement Ring Trends to Fall in Love With in 2027]]></title>
+        <id>6b299ce69bd365397affd0c1</id>
+        <link href="https://www.vogue.com/article/engagement-ring-trends-2027"/>
+        <updated>2026-12-21T21:49:10.000Z</updated>
+        <summary type="html"><![CDATA[Individuality, authenticity, and imperfection are taking center stage as brides trade classic solitaires for vintage cuts, chunky bezels, and colorful stones in the new year. 2027’s biggest engagement ring trends are all about individuality, character, and personal flair.]]></summary>
+        <author>
+            <name>Laura Hawkins</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards]]></title>
+        <id>https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1</id>
+        <link href="https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"/>
+        <updated>2026-12-21T21:42:20.000Z</updated>
+        <summary type="html"><![CDATA[With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]]]></summary>
+        <author>
+            <name>The Verge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI is loosening restrictions on its models for cybersecurity pros]]></title>
+        <id>https://techcrunch.com/?p=3202086</id>
+        <link href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"/>
+        <updated>2026-12-21T21:35:40.000Z</updated>
+        <summary type="html"><![CDATA[Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.]]></summary>
+        <author>
+            <name>Tim Fernholz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers]]></title>
+        <id>https://www.nasa.gov/?post_type=press-release&amp;p=1074792</id>
+        <link href="https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"/>
+        <updated>2026-12-21T21:27:20.000Z</updated>
+        <summary type="html"><![CDATA[Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]]]></summary>
+        <author>
+            <name>Laura Aguiar</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Live a Miraculous Life]]></title>
+        <id>https://www.themarginalian.org/?p=83796</id>
+        <link href="https://www.themarginalian.org/2026/12/21/brian-doyle-humility-love/"/>
+        <updated>2026-12-21T21:08:02.000Z</updated>
+        <summary type="html"><![CDATA[Suppose we agree that we are here to love anyway — to love even though the work is almost unbearably difficult, even though we know that everything alive is dying, that everything beautiful is perishable, that everything we love will eventually be taken from us by one form of entropy or another, culminating with life itself. Suppose we agree that, as Rilke so passionately insisted, “for one human being to love another… is perhaps the most difficult of all our tasks, the ultimate, the last test and proof, the work for which all other work is but preparation.” This, then,… read article]]></summary>
+        <author>
+            <name>Maria Popova</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NASA Looks Ahead to Moon Base Mission Control]]></title>
+        <id>https://www.nasa.gov/?post_type=image-article&amp;p=1075467</id>
+        <link href="https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/"/>
+        <updated>2026-12-21T21:05:16.000Z</updated>
+        <summary type="html"><![CDATA[NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.]]></summary>
+        <author>
+            <name>Briana R. Zamora</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026 Was the Year of Being Weird at the Function]]></title>
+        <id>6b293edb1862fe8ef56ecb34</id>
+        <link href="https://www.vogue.com/article/2026-felt-inappropriate-and-i-loved-it"/>
+        <updated>2026-12-21T20:59:27.000Z</updated>
+        <summary type="html"><![CDATA[After a year in which machines became increasingly adept at impersonating people, I’ve developed a renewed affection for the things that make us catastrophically human: vanity, eccentricity, wild misjudgments of social etiquette.]]></summary>
+        <author>
+            <name>Raven Smith</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored]]></title>
+        <id>https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended</id>
+        <link href="https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"/>
+        <updated>2026-12-21T20:50:41.000Z</updated>
+        <summary type="html"><![CDATA[After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including [&#8230;]]]></summary>
+        <author>
+            <name>The Verge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel]]></title>
+        <id>https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/</id>
+        <link href="https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"/>
+        <updated>2026-12-21T20:28:21.000Z</updated>
+        <summary type="html"><![CDATA[LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.]]></summary>
+        <author>
+            <name>NASA</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2026: The Year of Extraordinary Science – Let’s Take a Look Back]]></title>
+        <id>https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/</id>
+        <link href="https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"/>
+        <updated>2026-12-21T20:25:40.000Z</updated>
+        <summary type="html"><![CDATA[2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.]]></summary>
+        <author>
+            <name>NASA</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines]]></title>
+        <id>https://techcrunch.com/?p=3202041</id>
+        <link href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"/>
+        <updated>2026-12-21T20:14:47.000Z</updated>
+        <summary type="html"><![CDATA[The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.]]></summary>
+        <author>
+            <name>Sarah Perez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Is This the End of the Oversized Blazer? It's All About Fitted Jackets]]></title>
+        <id>6b23f55f4dd138ec40dfece4</id>
+        <link href="https://www.vogue.com/article/collarless-jacket-trend"/>
+        <updated>2026-12-21T20:07:31.000Z</updated>
+        <summary type="html"><![CDATA[From Hailey Bieber’s archival Yohji Yamamoto to Matthieu Blazy’s Chanel runway, the case for a more feminine approach to tailoring is mounting.]]></summary>
+        <author>
+            <name>Amy de Klerk</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Maker’s Mark Just Dropped New Single-Barrel Bourbon to Celebrate the Knicks’ 2026 NBA Title]]></title>
+        <id>https://robbreport.com/?p=1238923123</id>
+        <link href="https://robbreport.com/food-drink/spirits/makers-mark-new-york-knicks-single-barrel-bourbon-1238923123/"/>
+        <updated>2026-12-21T20:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This is a special cask-finished bourbon bottled at higher proof than regular Maker's.]]></summary>
+        <author>
+            <name>Jonah Flicker</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SpaceX Super Heavy Booster Heads to Launch Pad]]></title>
+        <id>https://www.nasa.gov/?post_type=image-article&amp;p=1075422</id>
+        <link href="https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"/>
+        <updated>2026-12-21T19:56:24.000Z</updated>
+        <summary type="html"><![CDATA[SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]]]></summary>
+        <author>
+            <name>HQ Web Team</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Taika Waititi to Direct Dungeon Crawler Carl Movie Separate From Peacock Series]]></title>
+        <id>https://reactormag.com/?p=865667</id>
+        <link href="https://reactormag.com/taika-waititi-direct-dungeon-crawler-carl-movie/"/>
+        <updated>2026-12-21T19:51:07.000Z</updated>
+        <summary type="html"><![CDATA[Early reports suggest the movie will be a more direct adaptation of the novels
+The post Taika Waititi to <i>Direct Dungeon Crawler Carl</i> Movie Separate From Peacock Series appeared first on Reactor.]]></summary>
+        <author>
+            <name>Matthew Byrd</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir]]></title>
+        <id>https://www.goodnewsnetwork.org/?p=245139</id>
+        <link href="https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/"/>
+        <updated>2026-12-21T19:30:28.000Z</updated>
+        <summary type="html"><![CDATA[Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its reservoir. Generating the same amount of power with half the land as a conventional solar farm, the 2 megawatt array also saved the city 3.5 acres for other real estate […]
+The post Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir appeared first on Good News Network.]]></summary>
+        <author>
+            <name>Andy Corbley</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic releases new Sonnet and Opus models with enhanced 3D skills]]></title>
+        <id>https://techcrunch.com/?p=3201963</id>
+        <link href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"/>
+        <updated>2026-12-21T19:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Pricing will remain the same for both models.]]></summary>
+        <author>
+            <name>Russell Brandom</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic debuts new models with controversial restrictions on AI research]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"/>
+        <updated>2026-12-21T19:00:00.000Z</updated>
+        <summary type="html"><![CDATA[On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as "smarter models for everyday coding and professional work." But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]]]></summary>
+        <author>
+            <name>The Verge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A 19th-Century Brooklyn Townhouse With an Elegant, Modern Twist Lists for $13.3 Million]]></title>
+        <id>https://robbreport.com/?p=1238915101&amp;preview=true&amp;preview_id=1238915101</id>
+        <link href="https://robbreport.com/shelter/homes-for-sale/christian-bense-designed-brooklyn-heights-townhouse-1238915101/"/>
+        <updated>2026-12-21T19:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Dating to 1847, the five-bedroom home pairs original details with contemporary interiors, a skylit kitchen, and a landscaped backyard.]]></summary>
+        <author>
+            <name>Abby Montanez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Yellowjackets Try Cliques and Cootie Catchers in “Feed on the Weak”]]></title>
+        <id>https://reactormag.com/?p=865222</id>
+        <link href="https://reactormag.com/tv-review-the-yellowjackets-try-cliques-and-cootie-catchers-in-feed-on-the-weak/"/>
+        <updated>2026-12-21T19:00:00.000Z</updated>
+        <summary type="html"><![CDATA[They may have survived the Wilderness, but they’re still the bottom of the cafeteria food chain.
+The post The <i>Yellowjackets</i> Try Cliques and Cootie Catchers in “Feed on the Weak” appeared first on Reactor.]]></summary>
+        <author>
+            <name>Natalie Zutter</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Are Peptides the Next Frontier of Wellness Travel?]]></title>
+        <id>6b0041857b3b85c5da4532b9</id>
+        <link href="https://www.vogue.com/article/are-peptides-the-next-frontier-of-wellness-travel"/>
+        <updated>2026-12-21T18:36:48.000Z</updated>
+        <summary type="html"><![CDATA[Move over, juice cleanses: the wellness-obsessed are now booking holidays around bio-hacking shots and cellular repair—even as doctors urge travelers to do their homework.]]></summary>
+        <author>
+            <name>Lindsay Cohn</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Blake Lively’s Holiday Plans Don’t Include Resolutions—But There Will Be Good Hair]]></title>
+        <id>6b295a43900368eef2ce29d9</id>
+        <link href="https://www.vogue.com/article/blake-livelys-holiday-plans-dont-include-resolutions-but-there-will-be-good-hair"/>
+        <updated>2026-12-21T18:29:39.000Z</updated>
+        <summary type="html"><![CDATA[The actor and founder talks handmade gifts, launching Blake Brown’s new Curl Collection, and why she’s skipping New Year’s resolutions altogether.]]></summary>
+        <author>
+            <name>Margaux Anbouba</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kylie Jenner Adds an Unexpected Twist to the Holiday Party LBD]]></title>
+        <id>6b2965adfc1cf4134d2c3a71</id>
+        <link href="https://www.vogue.com/article/kylie-jenner-unexpected-twist-holiday-party-lbd-2026-12-21"/>
+        <updated>2026-12-21T18:25:06.000Z</updated>
+        <summary type="html"><![CDATA[While Kylie Jenner has embraced New York style with aplomb, it’s the black satin minidress and the sneakily see-through shoe that put the cap on her East Coast jaunt.]]></summary>
+        <author>
+            <name>Hannah Jackson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mike Flanagan’s The Exorcist: Martyrs May Be a More Direct Sequel Than We Thought]]></title>
+        <id>https://reactormag.com/?p=865631</id>
+        <link href="https://reactormag.com/mike-flanagans-the-exorcist-martyrs-sequel/"/>
+        <updated>2026-12-21T18:24:12.000Z</updated>
+        <summary type="html"><![CDATA[Close enough, welcome back The Exorcist III
+The post Mike Flanagan’s <i>The Exorcist: Martyrs</i> May Be a More Direct Sequel Than We Thought appeared first on Reactor.]]></summary>
+        <author>
+            <name>Matthew Byrd</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ukraine’s Elina Svitolina on the War, Her Mental Health, and the Separation That Shocked the Tennis World]]></title>
+        <id>6b2936ebe6eb5bd124ba81c2</id>
+        <link href="https://www.vogue.com/article/elina-svitolina-interview-2026"/>
+        <updated>2026-12-21T18:23:47.000Z</updated>
+        <summary type="html"><![CDATA[Her announcement, in October, that she and husband Gael Monfils were separating surprised many. We chatted with her about it all.]]></summary>
+        <author>
+            <name>Corey Seymour</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Atlanta Hawks Introduce First-Ever Roller-Skating Team - Streetz 94.5]]></title>
+        <id>CBMilwFBVV95cUxQSXVtaUZ5QTZFR1UxNm5SeE5VN21Uc01mU1VWd1lqT3RvTnRQMm9ya2l3T19ETmxEQk1tX3dESUNrTXdNN2o5RkgyYVJjaVFHbFBOUUxWQ2hsSlBzYjE5ZmZHNFFwbUpuWWdKLXkzOE9ic05ndk0tenJDNzZrWm1uNldFZUxoZ3JJMDh3ZndyenJYSnROV3l3</id>
+        <link href="https://news.google.com/rss/articles/CBMilwFBVV95cUxQSXVtaUZ5QTZFR1UxNm5SeE5VN21Uc01mU1VWd1lqT3RvTnRQMm9ya2l3T19ETmxEQk1tX3dESUNrTXdNN2o5RkgyYVJjaVFHbFBOUUxWQ2hsSlBzYjE5ZmZHNFFwbUpuWWdKLXkzOE9ic05ndk0tenJDNzZrWm1uNldFZUxoZ3JJMDh3ZndyenJYSnROV3l3?oc=5"/>
+        <updated>2026-12-21T18:20:10.000Z</updated>
+        <summary type="html"><![CDATA[Atlanta Hawks Introduce First-Ever Roller-Skating Team  Streetz 94.5]]></summary>
+        <author>
+            <name>""roller skating"" - Google News</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Another AI employee leaves Google over frontier pacing concerns]]></title>
+        <id>https://techcrunch.com/?p=3202001</id>
+        <link href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"/>
+        <updated>2026-12-21T18:13:37.000Z</updated>
+        <summary type="html"><![CDATA[Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.]]></summary>
+        <author>
+            <name>Rebecca Bellan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Break Free from the Tyranny of Certainty: The Japanese Concept of “Ma”]]></title>
+        <id>https://www.themarginalian.org/?p=87883</id>
+        <link href="https://www.themarginalian.org/2026/12/21/ma/"/>
+        <updated>2026-12-21T18:10:36.000Z</updated>
+        <summary type="html"><![CDATA[“Whatever inspiration is, it’s born from a continuous ‘I don’t know,'” the Polish poet Wisława Szymborska observed in her magnificent Nobel Prize acceptance speech. But despite all we know about the power of liminality and threshold states, we yearn for a firm foothold on one side of every blurry line and move through the fundamental mystery of life armored in opinions, mistaking the magnitude of our surety for the measure of the truth, resisting with every fiber of our being the fertile, flickering in-betweenness that beckons us to not-know in order to touch the beating heart of reality with something… read article]]></summary>
+        <author>
+            <name>Maria Popova</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI wants partners for GPT-Ada, a powerful unreleased AI model]]></title>
+        <id>https://techcrunch.com/?p=3201974</id>
+        <link href="https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"/>
+        <updated>2026-12-21T18:05:35.000Z</updated>
+        <summary type="html"><![CDATA[OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.]]></summary>
+        <author>
+            <name>Tim Fernholz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Koenigsegg Unveils a Bonkers One-Off Hypercar Called Rangarök]]></title>
+        <id>https://robbreport.com/?p=1238924506&amp;preview=true&amp;preview_id=1238924506</id>
+        <link href="https://robbreport.com/motors/cars/koenigsegg-sadairs-spear-rangarok-hypercar-1238924506/"/>
+        <updated>2026-12-21T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The third example of the track-focused Sadair's Spear is bound for the U.S.]]></summary>
+        <author>
+            <name>Bryan Hood</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Notable Young Adult Science Fiction, Fantasy, and Horror of 2026]]></title>
+        <id>https://reactormag.com/?p=865157</id>
+        <link href="https://reactormag.com/notable-young-adult-science-fiction-fantasy-and-horror-of-2026/"/>
+        <updated>2026-12-21T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[30 of the most interesting, compelling, creative, and noteworthy YA titles from the year
+The post Notable Young Adult Science Fiction, Fantasy, and Horror of 2026 appeared first on Reactor.]]></summary>
+        <author>
+            <name>Alex Brown</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas]]></title>
+        <id>https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale</id>
+        <link href="https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale"/>
+        <updated>2026-12-21T17:57:29.000Z</updated>
+        <summary type="html"><![CDATA[With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when [&#8230;]]]></summary>
+        <author>
+            <name>The Verge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Proton takes on Google Translate with a privacy-focused translation service]]></title>
+        <id>https://techcrunch.com/?p=3201973</id>
+        <link href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"/>
+        <updated>2026-12-21T17:42:29.000Z</updated>
+        <summary type="html"><![CDATA[The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.]]></summary>
+        <author>
+            <name>Sarah Perez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Coinbase customers’ identity verification data was exposed in a data breach]]></title>
+        <id>https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix</id>
+        <link href="https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"/>
+        <updated>2026-12-21T17:22:16.000Z</updated>
+        <summary type="html"><![CDATA[Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that [&#8230;]]]></summary>
+        <author>
+            <name>The Verge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Editor Guestbook: A Stately Boutique Hotel in the Heart of Historic Vienna]]></title>
+        <id>6b2085f3a2183ffdaf645fd3</id>
+        <link href="https://www.vogue.com/article/the-editor-guestbook-miiro-palais-rudolf-vienna"/>
+        <updated>2026-12-21T17:12:57.000Z</updated>
+        <summary type="html"><![CDATA[Go inside a stay at Miiro Palais Rudolf, a charming boutique hotel right in the center of Vienna. Here's what to know before you book.]]></summary>
+        <author>
+            <name>Elly Leavitt</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kevin Feige’s Plans for a “Streamlined” Marvel Multiverse Have a Precedent in the Secret Wars Comics]]></title>
+        <id>https://reactormag.com/?p=865587</id>
+        <link href="https://reactormag.com/kevin-feige-marvel-multiverse-plans-secret-wars/"/>
+        <updated>2026-12-21T17:05:57.000Z</updated>
+        <summary type="html"><![CDATA[Marvel Studios may be following Marvel Comics' playbook once more
+The post Kevin Feige’s Plans for a “Streamlined” Marvel Multiverse Have a Precedent in the <i>Secret Wars</i> Comics appeared first on Reactor.]]></summary>
+        <author>
+            <name>Matthew Byrd</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Earendil releases Pi Roam, an open source agentic operating system]]></title>
+        <id>https://techcrunch.com/?p=3201163</id>
+        <link href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"/>
+        <updated>2026-12-21T17:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.]]></summary>
+        <author>
+            <name>Tim Fernholz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Yves Saint Laurent’s Personal Collection of Art, Fashion, and More Is Heading to Auction]]></title>
+        <id>https://robbreport.com/?p=1238924240&amp;preview=true&amp;preview_id=1238924240</id>
+        <link href="https://robbreport.com/shelter/art-collectibles/yves-saint-laurent-christies-couture-week-1238924240/"/>
+        <updated>2026-12-21T17:00:00.000Z</updated>
+        <summary type="html"><![CDATA[The collection includes fashion and artworks by Andy Warhol, Piet Mondrian, and Les Lalanne.]]></summary>
+        <author>
+            <name>Hikmat Mohammed for ARTnews</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence]]></title>
+        <id>https://techcrunch.com/?p=3201927</id>
+        <link href="https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"/>
+        <updated>2026-12-21T16:42:11.000Z</updated>
+        <summary type="html"><![CDATA[OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.]]></summary>
+        <author>
+            <name>Rebecca Bellan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Singing Amazon Driver Receives More than $5,000 After Viral Video]]></title>
+        <id>https://www.goodnewsnetwork.org/?p=245145</id>
+        <link href="https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/"/>
+        <updated>2026-12-21T16:40:35.000Z</updated>
+        <summary type="html"><![CDATA[The Amazon driver whose Christmas carol rang out from a Georgia family’s doorbell camera has received more than $5,170 from the family and strangers who were touched by his song. Richard and Natasha Dunn, along with their daughter, Bailey, had set out snacks on their porch in Canton, Georgia, beside a sign that challenged delivery […]
+The post Singing Amazon Driver Receives More than $5,000 After Viral Video appeared first on Good News Network.]]></summary>
+        <author>
+            <name>Daniel Kuhn</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ERL’s Eli Russell Linnetz Enters His Independent Era With a New Shop in Venice Beach]]></title>
+        <id>6b293fbc94b09d1cf069148c</id>
+        <link href="https://www.vogue.com/article/erls-eli-russell-linnetz-begins-his-independent-era-at-his-first-ever-shop-in-venice-beach"/>
+        <updated>2026-12-21T16:39:30.000Z</updated>
+        <summary type="html"><![CDATA[The opening of Eli Russell Linnetz's ERL store marks a new chapter; the designer recently parted ways with the Dover Street Market incubator after six years.]]></summary>
+        <author>
+            <name>Rachel Marlowe</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NASA Odyssey’s Final Images of Mars Show Cratered Landscape]]></title>
+        <id>https://www.nasa.gov/?p=1075154</id>
+        <link href="https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"/>
+        <updated>2026-12-21T16:36:57.000Z</updated>
+        <summary type="html"><![CDATA[For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]]]></summary>
+        <author>
+            <name>Jet Propulsion Laboratory</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries]]></title>
+        <id>https://www.goodnewsnetwork.org/?p=245129</id>
+        <link href="https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/"/>
+        <updated>2026-12-21T16:30:17.000Z</updated>
+        <summary type="html"><![CDATA[A barber in Brazil is helping children find the confidence to face the world again, one custom hairpiece at a time. Behind the chair and scissors for 9 years down in São Paulo, Francisco Oliveira has been creating custom hair prostheses for children that have suffered burns, alopecia, or other injuries and conditions that have […]
+The post Barber’s Custom Hairpieces Help Over 200 Kids Reclaim Confidence After Injuries appeared first on Good News Network.]]></summary>
+        <author>
+            <name>Andy Corbley</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[For Jennifer Lawrence, Leopard Is a Neutral—Right Down to the Vintage Bag]]></title>
+        <id>6b29415985891959273cadf2</id>
+        <link href="https://www.vogue.com/article/jennifer-lawrence-leopard-print-winter-style"/>
+        <updated>2026-12-21T16:30:12.000Z</updated>
+        <summary type="html"><![CDATA[The actor bundled up in New York City by piling on the animal prints.]]></summary>
+        <author>
+            <name>Christian Allaire</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Final Supermoon of 2026 Is Coming—Here’s What It Means for Every Star Sign]]></title>
+        <id>6b29507743efbf26d79f733c</id>
+        <link href="https://www.vogue.com/article/full-moon-in-cancer-2026-12-23-astrology-every-star-sign"/>
+        <updated>2026-12-21T16:24:01.000Z</updated>
+        <summary type="html"><![CDATA[Arriving on December 23, the super full moon in Cancer invites emotional release and a much-needed reset amid the holiday rush. Here’s what it means for your sign.]]></summary>
+        <author>
+            <name>Lisa Stardust</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Private Charter Firm Jettly Is Launching a New Fractional Ownership Program]]></title>
+        <id>https://robbreport.com/?p=1238924222&amp;preview=true&amp;preview_id=1238924222</id>
+        <link href="https://robbreport.com/motors/aviation/jettly-blackjet-fractional-ownership-program-1238924222/"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <summary type="html"><![CDATA[BlackJet is entering the market in 2027.]]></summary>
+        <author>
+            <name>Nicole Hoey</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Perfect Way to Meet Your Unreasonably High Reading Goals for the Year (and Have Fun Doing It)]]></title>
+        <id>https://reactormag.com/?p=865348</id>
+        <link href="https://reactormag.com/the-perfect-way-to-meet-your-unreasonable-high-reading-goals-for-the-year-and-have-fun-doing-it/"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Some delightful shorter reads to close out the year with a bang!
+The post The Perfect Way to Meet Your Unreasonably High Reading Goals for the Year (and Have Fun Doing It) appeared first on Reactor.]]></summary>
+        <author>
+            <name>Lish McBride</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[More Xbox Elite 3 controller leaks reveal customizable faceplates]]></title>
+        <id>https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate</id>
+        <link href="https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate"/>
+        <updated>2026-12-21T15:45:26.000Z</updated>
+        <summary type="html"><![CDATA[New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by "verified sources unauthorized to share Microsoft's plans" show the controller with multiple faceplate styles. The images appear to confirm earlier leaks shared to Reddit about swappable faceplates [&#8230;]]]></summary>
+        <author>
+            <name>The Verge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The AirPods Max 2 are still down to their lowest price]]></title>
+        <id>https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale</id>
+        <link href="https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale"/>
+        <updated>2026-12-21T15:42:24.000Z</updated>
+        <summary type="html"><![CDATA[It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers, and they’re still selling [&#8230;]]]></summary>
+        <author>
+            <name>The Verge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Margot Robbie Is Bringing This Summery Shoe Trend Into Winter 2027]]></title>
+        <id>6b293d159bd365397affb86d</id>
+        <link href="https://www.vogue.com/article/margot-robbie-summer-wedge-heel-shoe-trend-winter-2027-2026-12-21"/>
+        <updated>2026-12-21T15:41:54.000Z</updated>
+        <summary type="html"><![CDATA[Even in a top-notch winter ’fit, Margot Robbie still found a way to incorporate her summery style with this trendy shoe.]]></summary>
+        <author>
+            <name>Hannah Jackson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior]]></title>
+        <id>https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/</id>
+        <link href="https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"/>
+        <updated>2026-12-21T15:00:28.000Z</updated>
+        <summary type="html"><![CDATA[Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.]]></summary>
+        <author>
+            <name>NASA</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI]]></title>
+        <id>https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic</id>
+        <link href="https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"/>
+        <updated>2026-12-21T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the [&#8230;]]]></summary>
+        <author>
+            <name>The Verge</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Inside Fashion’s 'Niche Cool Girl' Obsession (Best of 2026)]]></title>
+        <id>https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2</id>
+        <link href="https://fashionista.com/2026/12/niche-cool-girl-indie-fashion-trend-tiktok-2"/>
+        <updated>2026-12-21T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Viral videos spotlighting under-the-radar labels may be changing how shoppers discover and support independent designers.]]></summary>
+        <author>
+            <name>Cierra Black</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Watch Books Every Serious Collector Should Own]]></title>
+        <id>https://robbreport.com/?p=1238914055&amp;preview=true&amp;preview_id=1238914055</id>
+        <link href="https://robbreport.com/style/watch-collector/watch-books-buy-now-1238914055/"/>
+        <updated>2026-12-21T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[We asked some of the most well-informed watch lovers we know which titles they consider essential to any collector’s library.]]></summary>
+        <author>
+            <name>Victoria Gomelsky</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out]]></title>
+        <id>https://techcrunch.com/?p=3201831</id>
+        <link href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"/>
+        <updated>2026-12-21T14:52:36.000Z</updated>
+        <summary type="html"><![CDATA[Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.]]></summary>
+        <author>
+            <name>Sarah Perez</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots]]></title>
+        <id>https://techcrunch.com/?p=3201834</id>
+        <link href="https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"/>
+        <updated>2026-12-21T14:34:10.000Z</updated>
+        <summary type="html"><![CDATA[Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.]]></summary>
+        <author>
+            <name>Aditya Mehta</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Sportmax Pre-Fall 2027]]></title>
         <id>6b003faa76d111df5d56c1d4</id>
@@ -10105,17 +10714,6 @@ The post First Museum Built Inside a Children’s Hospital Fulfills Dying Boy’
         <updated>2026-11-22T14:58:57.000Z</updated>
         <summary type="html"><![CDATA[Millions of people with high blood pressure may be offered an actual cure for its root cause that would bring long-lasting relief. Doctors were stunned by the latest study of patients who took the FDA-approved drug called baxdrostat, which showed that it reversed the condition—even for years after patients stopped taking the medication. Baxdrostat (aka […]
 The post ‘Extraordinary’ Drug May Actually Cure High Blood Pressure Caused by Hormones, And it’s FDA-Approved appeared first on Good News Network.]]></summary>
-        <author>
-            <name>Good News Network</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Good News in History, November 22]]></title>
-        <id>https://www.goodnewsnetwork.org/events061122/</id>
-        <link href="https://www.goodnewsnetwork.org/events061122/"/>
-        <updated>2026-11-22T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[31 years ago today, Toy Story, the world’s first computer-animated film was released to critical acclaim. Made out of a small studio called Pixar which released some of the most beloved children’s films in American history, the story revolves around the life and times of a boy’s favorite cowboy action figure named Woody, who’s position […]
-The post Good News in History, November 22 appeared first on Good News Network.]]></summary>
         <author>
             <name>Good News Network</name>
         </author>
