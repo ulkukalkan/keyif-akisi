@@ -25,6 +25,8 @@ jobs:
         run: npm i
       - name: Build the feed
         run: npm run build
+      - name: Make small headlines file
+        run: node headlines.js
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:
