@@ -1033,6 +1033,26 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+          "publishedOn": "2026-12-22T05:05:00.000Z",
+          "wordCount": 2898,
+          "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/gaia-frame.png?w=1024&h=512&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+          "author": null,
+          "description": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
+          "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+          "publishedOn": "2026-12-21T23:43:48.000Z",
+          "wordCount": 3592,
+          "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip"
+        },
+        {
           "id": "https://www.nasa.gov/?post_type=press-release&p=1075540",
           "author": "Jessica Taveau",
           "description": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
@@ -1639,6 +1659,26 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "author": null,
+          "description": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page [&#8230;]",
+          "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+          "publishedOn": "2026-12-22T10:41:22.000Z",
+          "wordCount": 4978,
+          "title": "Meta Muses can now talk to each other",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "author": null,
+          "description": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+          "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+          "publishedOn": "2026-12-21T23:05:26.000Z",
+          "wordCount": 5419,
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
         {
           "id": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
           "author": null,
@@ -5333,6 +5373,86 @@
       "siteUrl": "https://www.vogue.com",
       "articles": [
         {
+          "id": "69c07f2d48b9d3c99dae0783",
+          "author": "Conçetta Ciarlo",
+          "description": "Body-care is still having it’s skincare moment. From serums, K-body, red-light therapy, and more—these body-care trends read like a facialist’s menu.",
+          "link": "https://www.vogue.com/article/body-care-trends-2027",
+          "publishedOn": "2026-12-22T11:00:00.000Z",
+          "wordCount": 33336,
+          "title": "7 Body-Care Trends Set to Define 2027, According to Vogue’s Beauty Board",
+          "imageUrl": "https://assets.vogue.com/photos/6b240d156afda0391d36e9cb/16:9/w_1280,c_limit/121726_VBB%20body%20care%20review%20holding%2016x9.jpg"
+        },
+        {
+          "id": "67fe498a9543ce2db0f1d526",
+          "author": "Christina Liao",
+          "description": "While Kyoto may be steeped in tradition, it has the most exciting hotel scene in all of Japan—find Vogue’s guide to the best hotels in Kyoto here.",
+          "link": "https://www.vogue.com/article/best-hotels-in-kyoto",
+          "publishedOn": "2026-12-22T11:00:00.000Z",
+          "wordCount": 40834,
+          "title": "The 18 Best Hotels in Kyoto, From Private Retreats to Modern Ryokan",
+          "imageUrl": "https://assets.vogue.com/photos/67fe4d2e384d3e40b8f4e2f8/16:9/w_1280,c_limit/Guest%20Room%20_Tsukihashi_%204%20-%20HOSHINOYA%20Kyoto.jpg"
+        },
+        {
+          "id": "6b255de56188402522aa48cf",
+          "author": "Conçetta Ciarlo",
+          "description": "Powered by botanically derived ingredients, Prada Touch Blush is designed to melt into skin. Lightweight, velvety, and creamy, it achieves a blurred look with minimal effort. Here’s how it wears throughout the day.",
+          "link": "https://www.vogue.com/article/prada-beauty-touch-blush",
+          "publishedOn": "2026-12-22T11:00:00.000Z",
+          "wordCount": 28983,
+          "title": "12 Hours With the Prada Beauty Touch Cream-to-Powder Blush",
+          "imageUrl": "https://assets.vogue.com/photos/6b25685c9ca7f2cfa518f3f9/16:9/w_1280,c_limit/120926_pradabeauty12HW_polaroid_beautyholding.jpg"
+        },
+        {
+          "id": "6b268dab091412cf396aa54d",
+          "author": "Laird Borrelli-Persson",
+          "description": "From fashionable hats to statement shoes, from flirty skirts to jazz shoes, behold the Vogue Runway details of the fall 2026 and spring 2027 mens- and ready-to-wear collections.",
+          "link": "https://www.vogue.com/article/a-top-to-toe-roundup-of-the-best-vogue-runway-detail-shots-of-2026",
+          "publishedOn": "2026-12-22T11:00:00.000Z",
+          "wordCount": 37698,
+          "title": "A Top-to-Toe Roundup of the Best Vogue Runway Details of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b29a33711ea329914b5b58f/16:9/w_1280,c_limit/Top_To_Toe.jpg"
+        },
+        {
+          "id": "6b28f88d900368eef2ce2389",
+          "author": "Amy O’Brien",
+          "description": "From the advent of AI shopping agents to the growing cultural cachet of being offline, these were the technological shifts that mattered most to fashion in 2026.",
+          "link": "https://www.vogue.com/article/how-2026-became-a-turning-point-for-fashion-tech",
+          "publishedOn": "2026-12-22T10:30:00.000Z",
+          "wordCount": 31086,
+          "title": "How 2026 Became a Turning Point for Fashion Tech",
+          "imageUrl": "https://assets.vogue.com/photos/6b293f8e43efbf26d79f716b/16:9/w_1280,c_limit/-social-link%20-%202026-12-21T150218.424.jpg"
+        },
+        {
+          "id": "6b2a41a2c60f84f0d8184822",
+          "author": "Lisa Stardust",
+          "description": "The numerology of the year ahead reveals the energy that will shape our collective experience—and in 2027, we’re entering a master-number year, encouraging us to elevate our power.",
+          "link": "https://www.vogue.com/article/2027-master-number-11-year-numerology-tarot",
+          "publishedOn": "2026-12-22T09:46:26.000Z",
+          "wordCount": 26768,
+          "title": "2027 Is a Master Number 11 Year—Here’s What Numerology and Tarot Predict",
+          "imageUrl": "https://assets.vogue.com/photos/645abcff72eba0212f62b09c/16:9/w_1280,c_limit/GettyImages-542919771.jpg"
+        },
+        {
+          "id": "6b25703be7e88536f87525f4",
+          "author": "Ella Graveney",
+          "description": "The terms that influenced and defined culture in 2026 across fashion, beauty, sustainability and tech.",
+          "link": "https://www.vogue.com/article/vogue-businesss-top-10-words-of-the-year-2026",
+          "publishedOn": "2026-12-22T05:30:00.000Z",
+          "wordCount": 23942,
+          "title": "Vogue Business’s Top 10 Words of the Year",
+          "imageUrl": "https://assets.vogue.com/photos/6b2573ee8968f23dd6d58203/16:9/w_1280,c_limit/-social-link.jpg"
+        },
+        {
+          "id": "60008debf17b3f7e4bfde9f1",
+          "author": "Jenny Berg, Valeriya Chupinina",
+          "description": "From quick everyday neutrals to full-on party shimmer, these are the compacts worth the space in your makeup bag.",
+          "link": "https://www.vogue.com/article/eyeshadow-palette",
+          "publishedOn": "2026-12-21T23:17:45.000Z",
+          "wordCount": 38678,
+          "title": "The Best Eyeshadow Palettes for Every Makeup Mood",
+          "imageUrl": "https://assets.vogue.com/photos/6712caedbefcc0111792d9f2/16:9/w_1280,c_limit/0924_VogueBeauty_FujioEmura_Eyeshadow.jpg"
+        },
+        {
           "id": "6b299ce69bd365397affd0c1",
           "author": "Laura Hawkins",
           "description": "Individuality, authenticity, and imperfection are taking center stage as brides trade classic solitaires for vintage cuts, chunky bezels, and colorful stones in the new year. 2027’s biggest engagement ring trends are all about individuality, character, and personal flair.",
@@ -7340,6 +7460,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMiZ0FVX3lxTFBSRVM1b1VMTl9uSDhaRmxSTFZtYV8xclg2dmZzLXlwWnlKR292VVJnSTRvcGViSHNldVJqWU5HZFhSVlBDUHpycDhIYkV6SEluYy15TkVYM1R2SGsxOVdmS2lzX1FPR00",
+          "author": null,
+          "description": "Tacoma Indoor Roller Skating  TacomaWeekly",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSRVM1b1VMTl9uSDhaRmxSTFZtYV8xclg2dmZzLXlwWnlKR292VVJnSTRvcGViSHNldVJqWU5HZFhSVlBDUHpycDhIYkV6SEluYy15TkVYM1R2SGsxOVdmS2lzX1FPR00?oc=5",
+          "publishedOn": "2026-12-22T00:08:42.000Z",
+          "wordCount": 12722,
+          "title": "Tacoma Indoor Roller Skating - TacomaWeekly",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMilwFBVV95cUxQSXVtaUZ5QTZFR1UxNm5SeE5VN21Uc01mU1VWd1lqT3RvTnRQMm9ya2l3T19ETmxEQk1tX3dESUNrTXdNN2o5RkgyYVJjaVFHbFBOUUxWQ2hsSlBzYjE5ZmZHNFFwbUpuWWdKLXkzOE9ic05ndk0tenJDNzZrWm1uNldFZUxoZ3JJMDh3ZndyenJYSnROV3l3",
           "author": null,
           "description": "Atlanta Hawks Introduce First-Ever Roller-Skating Team  Streetz 94.5",
@@ -8819,6 +8949,16 @@
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
         {
+          "id": "https://www.goodnewsnetwork.org/events061222/",
+          "author": "Good News Network",
+          "description": "166 years ago today, Giacomo Puccini was born. Considered as the greatest composer of Italian opera in history alongside or perhaps just behind Verdi, his work includes many of the most-performed spectacles in Italian opera, including La Boheme, Tosca, Turandot, and Madame Butterfly. Often regarded as a romanticist who honored 18th-century Italian tradition, Puccini would go on to […]\nThe post Good News in History, December 22 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061222/",
+          "publishedOn": "2026-12-22T08:00:00.000Z",
+          "wordCount": 9206,
+          "title": "Good News in History, December 22",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Giacomo-Puccini.jpg"
+        },
+        {
           "id": "https://www.goodnewsnetwork.org/?p=245139",
           "author": "Andy Corbley",
           "description": "Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its reservoir. Generating the same amount of power with half the land as a conventional solar farm, the 2 megawatt array also saved the city 3.5 acres for other real estate […]\nThe post Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir appeared first on Good News Network.",
@@ -9877,26 +10017,6 @@
           "wordCount": 8728,
           "title": "New Method Treats Severe Thumb Arthritis With Joint Replacement – Just like a New Hip or Shoulder",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/TOUCH-Thumb-transplant-RELEASED.jpeg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243788",
-          "author": "Good News Network",
-          "description": "While a little boy was fighting a deadly disease in the Children’s Hospital of New Orleans he longed for a place to go get some fresh air or distraction from his woes. Before he died, he and his family started a foundation to raise money—and five years later his wish was fulfilled. Last week, his […]\nThe post First Museum Built Inside a Children’s Hospital Fulfills Dying Boy’s Wish For Diversion During Chemo appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/the-first-museum-built-in-a-childrens-hospital-fulfills-dying-boys-wish/",
-          "publishedOn": "2026-11-22T18:41:56.000Z",
-          "wordCount": 8899,
-          "title": "First Museum Built Inside a Children’s Hospital Fulfills Dying Boy’s Wish For Diversion During Chemo",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Music-dance-stage-display-in-kids-museum-Walkers-Imaginarium-released-by-Manning-Family-Childrens.jpeg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243780",
-          "author": "Good News Network",
-          "description": "Millions of people with high blood pressure may be offered an actual cure for its root cause that would bring long-lasting relief. Doctors were stunned by the latest study of patients who took the FDA-approved drug called baxdrostat, which showed that it reversed the condition—even for years after patients stopped taking the medication. Baxdrostat (aka […]\nThe post ‘Extraordinary’ Drug May Actually Cure High Blood Pressure Caused by Hormones, And it’s FDA-Approved appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/drug-may-actually-cure-high-blood-pressure-caused-by-hormones/",
-          "publishedOn": "2026-11-22T14:58:57.000Z",
-          "wordCount": 8790,
-          "title": "‘Extraordinary’ Drug May Actually Cure High Blood Pressure Caused by Hormones, And it’s FDA-Approved",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Doctor-takes-blood-pressure-by-Vitaly-Gariev-NDOYHZ_98Rw-unsplash.jpeg"
         }
       ]
     },
@@ -9905,6 +10025,16 @@
       "feedUrl": "https://reactormag.com/feed/",
       "siteUrl": "https://reactormag.com/",
       "articles": [
+        {
+          "id": "https://reactormag.com/?p=865702",
+          "author": "Matthew Byrd",
+          "description": "Did Aslan invent rock and roll?\nThe post Why Greta Gerwig’s <i>The Magician’s Nephew</i> Takes Place 55 Years Later Than the Novel appeared first on Reactor.",
+          "link": "https://reactormag.com/why-greta-gerwigs-the-magicians-nephew-set-in-1955/",
+          "publishedOn": "2026-12-21T22:37:37.000Z",
+          "wordCount": null,
+          "title": "Why Greta Gerwig’s The Magician’s Nephew Takes Place 55 Years Later Than the Novel",
+          "imageUrl": null
+        },
         {
           "id": "https://reactormag.com/?p=865667",
           "author": "Matthew Byrd",
@@ -10602,6 +10732,28 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=428953",
+          "author": "Michael Kozlowski",
+          "description": "The base 2026 Kindle Colorsoft has struggled to gain traction, though the upgraded Signature Edition is selling noticeably better.\nThe post Amazon Kindle Colorsoft 2026 is not very popular first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/kindle/amazon-kindle-colorsoft-2026-is-not-very-popular/",
+          "publishedOn": "2026-12-22T01:46:35.000Z",
+          "wordCount": null,
+          "title": "Amazon Kindle Colorsoft 2026 is not very popular",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428949",
+          "author": "Markus Reily",
+          "description": "Experienced narrators already know how to do that. Present it clearly, back it with real numbers, and match your demo to the role, and you can stop chasing the next project and move into a steady position in the wider audio industry.\nThe post Audiobook Narration Work Drying Up? How Narrators Can Apply for Steady Roles in Audio and Media first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/audiobooks/audiobook-narration-work-drying-up-how-narrators-can-apply-for-steady-roles-in-audio-and-media/",
+          "publishedOn": "2026-12-22T01:30:49.000Z",
+          "wordCount": null,
+          "title": "Audiobook Narration Work Drying Up? How Narrators Can Apply for Steady Roles in Audio and Media",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=428939",
           "author": "Michael Kozlowski",
