@@ -6,6 +6,56 @@
       "siteUrl": "https://www.sciencedaily.com/news/top/",
       "articles": [
         {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+          "author": null,
+          "description": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+          "publishedOn": "2026-12-23T17:27:40.000Z",
+          "wordCount": 1832,
+          "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/strong-flexible-transparent-wood.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+          "author": null,
+          "description": "The James Webb Space Telescope has uncovered the most distant Little Red Dot ever discovered, dating back to just 400 to 500 million years after the Big Bang. These mysterious cosmic objects may represent an early stage in the formation of supermassive black holes. The discovery offers a rare glimpse into the infant universe and could help explain how enormous black holes grew so astonishingly quickly.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+          "publishedOn": "2026-12-23T12:41:56.000Z",
+          "wordCount": 2139,
+          "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/farthest-little-red-dot.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+          "author": null,
+          "description": "The dramatic rescue and reunion of an orphaned elephant calf reveals the remarkable intelligence, communication skills, and lifelong family bonds of African elephants. Scientists are uncovering the secrets of these complex societies to help protect elephants in a rapidly changing world.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+          "publishedOn": "2026-12-23T12:20:43.000Z",
+          "wordCount": 2501,
+          "title": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/george-wittemyer-with-elephant-calf.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+          "author": null,
+          "description": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+          "publishedOn": "2026-12-22T19:08:51.000Z",
+          "wordCount": 2338,
+          "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/star-near-supermassive-black-hole.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+          "author": null,
+          "description": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+          "publishedOn": "2026-12-22T18:40:30.000Z",
+          "wordCount": 2749,
+          "title": "A bizarre contagious cancer is spreading from fish to fish",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/catfish-with-melanoma-cancer.webp"
+        },
+        {
           "id": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
           "author": null,
           "description": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
@@ -1093,6 +1143,66 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://www.nasa.gov/?p=1074293",
+          "author": "Jet Propulsion Laboratory",
+          "description": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
+          "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+          "publishedOn": "2026-12-23T17:00:09.000Z",
+          "wordCount": 5132,
+          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg"
+        },
+        {
+          "id": "https://www.nasa.gov/?p=1075877",
+          "author": "Jet Propulsion Laboratory",
+          "description": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
+          "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "publishedOn": "2026-12-23T16:02:41.000Z",
+          "wordCount": 4675,
+          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg"
+        },
+        {
+          "id": "https://www.nasa.gov/?post_type=image-article&p=1075738",
+          "author": "HQ Web Team",
+          "description": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
+          "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+          "publishedOn": "2026-12-23T15:53:02.000Z",
+          "wordCount": 3872,
+          "title": "Christmas in Low Earth Orbit",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg"
+        },
+        {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+          "author": null,
+          "description": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss  APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+          "publishedOn": "2026-12-23T05:05:00.000Z",
+          "wordCount": 3049,
+          "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.jpg?w=1024&fit=clip"
+        },
+        {
+          "id": "https://www.nasa.gov/?post_type=press-release&p=1075871",
+          "author": "Jennifer M. Dooren",
+          "description": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
+          "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+          "publishedOn": "2026-12-22T22:28:49.000Z",
+          "wordCount": 4448,
+          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+          "imageUrl": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg"
+        },
+        {
+          "id": "https://www.nasa.gov/?post_type=press-release&p=1075853",
+          "author": "Jessica Taveau",
+          "description": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
+          "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+          "publishedOn": "2026-12-22T21:57:06.000Z",
+          "wordCount": 4316,
+          "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+          "imageUrl": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg"
+        },
+        {
           "id": "https://www.nasa.gov/?post_type=press-release&p=1075692",
           "author": "Jessica Taveau",
           "description": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
@@ -1739,6 +1849,106 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+          "author": null,
+          "description": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and Kobo for $229.99 ($30 off), [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+          "publishedOn": "2026-12-23T18:47:35.000Z",
+          "wordCount": 4319,
+          "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25382590/S8___LIBRA_HERO_MARK_UPS___EN.jpg?quality=90&strip=all&crop=0%2C10.75214828329%2C100%2C78.49570343342&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+          "author": null,
+          "description": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over [&#8230;]",
+          "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+          "publishedOn": "2026-12-23T16:46:55.000Z",
+          "wordCount": 3242,
+          "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&strip=all&crop=0,10.667430009877,100,78.665139980246"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "author": null,
+          "description": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "publishedOn": "2026-12-23T16:07:21.000Z",
+          "wordCount": 4553,
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+          "author": null,
+          "description": "I have to admit, I&#8217;m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro. I joined The Verge in October [&#8230;]",
+          "link": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
+          "publishedOn": "2026-12-23T16:00:00.000Z",
+          "wordCount": 7237,
+          "title": "2026, shipped",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+          "author": null,
+          "description": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they&#8217;re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39.99 ($20 off) at Walmart. The [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
+          "publishedOn": "2026-12-23T15:15:42.000Z",
+          "wordCount": 4808,
+          "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/vergepikmin4.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "author": null,
+          "description": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "publishedOn": "2026-12-23T15:13:22.000Z",
+          "wordCount": 8199,
+          "title": "Claude is refusing to do a ton of math now",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+          "author": null,
+          "description": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend terror with obsessive attention to period detail. For [&#8230;]",
+          "link": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
+          "publishedOn": "2026-12-23T15:00:00.000Z",
+          "wordCount": 5843,
+          "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/4251_D053_00167_R.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "author": null,
+          "description": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+          "publishedOn": "2026-12-23T14:03:21.000Z",
+          "wordCount": 3613,
+          "title": "Friend’s AI pendant is now $999 per month",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+          "author": null,
+          "description": "Windows laptop makers have had most of the year to step up to the MacBook Neo, and the competition is finally here. And most of them are actually good! When the Neo landed in March, the Windows laptops in its price range were mostly clunkers: cheap-feeling, plastic notebooks with crappy screens and cut corners everywhere. [&#8230;]",
+          "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+          "publishedOn": "2026-12-23T13:30:00.000Z",
+          "wordCount": 14694,
+          "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268928_MacBook_Neo_competitors_late2026_HP_Asus_Acer_Lenovo_Dell_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+          "author": null,
+          "description": "Meta's Ray-Ban glasses entered 2026 with momentum. There were new models, boasted-of sales figures, and more style options than you could count. But that momentum seemed to hit a halt just two months into the year, when The New York Times reported that Meta was mulling adding facial recognition to its smart glasses - and [&#8230;]",
+          "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+          "publishedOn": "2026-12-23T13:00:00.000Z",
+          "wordCount": 8113,
+          "title": "The year wearables got creepy",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/WEARABLES.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
         {
           "id": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
           "author": null,
@@ -2817,6 +3027,26 @@
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
         {
+          "id": "https://techcrunch.com/?p=3203045",
+          "author": "Tim Fernholz",
+          "description": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+          "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "publishedOn": "2026-12-23T18:51:10.000Z",
+          "wordCount": 3708,
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3203042",
+          "author": "Sarah Perez",
+          "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+          "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "publishedOn": "2026-12-23T16:43:29.000Z",
+          "wordCount": 3241,
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800"
+        },
+        {
           "id": "https://techcrunch.com/?p=3202787",
           "author": "Sarah Perez",
           "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
@@ -3733,6 +3963,66 @@
       "feedUrl": "https://fashionista.com/.rss/excerpt/",
       "siteUrl": "https://fashionista.com",
       "articles": [
+        {
+          "id": "https://fashionista.com/2026/12/coile-crown-hair-care-brand",
+          "author": "Fashionista",
+          "description": "Founder Aniquila Grant approaches Type 4 hair care with \"greater intention.\"",
+          "link": "https://fashionista.com/2026/12/coile-crown-hair-care-brand",
+          "publishedOn": "2026-12-23T15:00:00.000Z",
+          "wordCount": null,
+          "title": "Coilé Crown: A Textured Hair-Care Brand Making 'Luxurious' Botanical Oil-Based Formulas",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMzAz/coile-crown-2.jpg?profile=rss",
+            "length": "444057",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMzAz/coile-crown-2.jpg?profile=rss"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026",
+          "author": "Janelle Sessoms",
+          "description": "Including Zendaya's multiple press runs, McKenna Grace's \"Hunger Games\" method dressing and Margot Robbie's \"Wuthering Heights\" style.",
+          "link": "https://fashionista.com/2026/12/best-celebrity-press-tour-fashion-looks-2026",
+          "publishedOn": "2026-12-23T13:45:00.000Z",
+          "wordCount": null,
+          "title": "We're Still Not Over These 2026 Press Tour Fashion Moments",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExNjc2/press-tour.png?profile=rss",
+            "length": "3730845",
+            "type": "image/png"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExNjc2/press-tour.png?profile=rss"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/gen-z-tanning-culture-independent-sun-care-brands-dermatologists-2",
+          "author": "Catie Pusateri",
+          "description": "To reach a younger generation, sunscreen and sunless tanning brands alike are leaving fear mongering behind in favor of authentic messaging and elevated formulas.",
+          "link": "https://fashionista.com/2026/12/gen-z-tanning-culture-independent-sun-care-brands-dermatologists-2",
+          "publishedOn": "2026-12-23T13:30:00.000Z",
+          "wordCount": null,
+          "title": "Can Indie Sun-Care Brands Reach ‘Tanmaxxing’ Gen Zs? (Best of 2026)",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzkwNDA1/bask-suncare-gen-z-tanning.jpg?profile=rss",
+            "length": "31792426",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzkwNDA1/bask-suncare-gen-z-tanning.jpg?profile=rss"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/fashion-careers-fashion-design-schools-students-social-media-presence-2",
+          "author": "Janelle Sessoms",
+          "description": "Fashion school educators and students discuss the role social media now plays in curricula and creative processes.",
+          "link": "https://fashionista.com/2026/12/fashion-careers-fashion-design-schools-students-social-media-presence-2",
+          "publishedOn": "2026-12-23T13:00:00.000Z",
+          "wordCount": null,
+          "title": "Are Fashion Students Designing for the Algorithm? (Best of 2026)",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzgxOTYx/scad.jpg?profile=rss",
+            "length": "532712",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzgxOTYx/scad.jpg?profile=rss"
+        },
         {
           "id": "https://fashionista.com/2026/12/margaux-is-seeking-a-product-development-intern-in-new-york-ny-paid-internship",
           "author": "Winnie Liu",
@@ -5076,6 +5366,56 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238924232&preview=true&preview_id=1238924232",
+          "author": "Mike DeSimone and Jeff Jenssen",
+          "description": "The cashmere connoisseur has been making small-production luxury wine in the Umbrian village called Solomeo.",
+          "link": "https://robbreport.com/food-drink/spirits/brunello-cucinelli-castello-di-solomeo-1238924232/",
+          "publishedOn": "2026-12-23T20:00:00.000Z",
+          "wordCount": 8874,
+          "title": "How Brunello Cucinelli Started His Own Wine Label",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/RR_20261201_Brunello_Cucinelli_lead.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238924862&preview=true&preview_id=1238924862",
+          "author": "Bryan Hood",
+          "description": "Chassis no. 007, expected to fetch up to $1.5 million at auction, raced 71 times in Europe and earned six outright wins.",
+          "link": "https://robbreport.com/motors/cars/2001-chevrolet-corvette-c5-r-race-car-auction-1238924862/",
+          "publishedOn": "2026-12-23T18:00:00.000Z",
+          "wordCount": 8779,
+          "title": "This Corvette C5-R Has Done More Races Than Any Other. Now It Can Be Yours.",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/2001-chevrolet-corvette-cr-5-r-gt-01.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238929538&preview=true&preview_id=1238929538",
+          "author": "Hikmat Mohammed for ARTnews",
+          "description": "The tomb includes the coffins of Ramses II's wife, Queen Isetnofret I, and their son, Prince Khaemwaset.",
+          "link": "https://robbreport.com/shelter/art-collectibles/egypt-tomb-discovery-king-ramses-ii-wife-son-1238929538/",
+          "publishedOn": "2026-12-23T16:00:00.000Z",
+          "wordCount": 8502,
+          "title": "Archaeologists Discovered a Tomb in Egypt Connected to King Ramses II’s Wife and Son",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/KingRamses_II_GrandEgyptian_Museum.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238925242&preview=true&preview_id=1238925242",
+          "author": "Wendy Bowman",
+          "description": "The renovated five-story Manhattan residence has had nearly $5 million shaved off its asking price since March.",
+          "link": "https://robbreport.com/shelter/homes-for-sale/10-million-townhouse-indoor-lap-pool-manhattan-1238925242/",
+          "publishedOn": "2026-12-23T14:00:00.000Z",
+          "wordCount": 8839,
+          "title": "A 19th-Century Upper West Side Brownstone With an Indoor Pool Lists for $10 Million",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/238W74thTowhouse_NY_FI.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238929023&preview=true&preview_id=1238929023",
+          "author": "Viju Mathew",
+          "description": "Charles Richmond shares his plan for exporting the “spirit of Goodwood” stateside with help from Willow Springs International Raceway.",
+          "link": "https://robbreport.com/motors/cars/duke-richmond-goodwood-road-racing-club-america-1238929023/",
+          "publishedOn": "2026-12-23T13:00:00.000Z",
+          "wordCount": 9615,
+          "title": "The Duke of Richmond Is Bringing the Goodwood Road Racing Club to America",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/The-Duke-of-Richmond-at-the-Goodwood-Estate.-Ph.-by-Uli-Weber-opener4.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238928419&preview=true&preview_id=1238928419",
           "author": "Bryan Hood",
           "description": "The couple who commissioned the EV were married at the hotel.",
@@ -5832,6 +6172,146 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b2a9b8cda6b04ec1184c30c",
+          "author": null,
+          "description": "Masu Fall 2027 Menswear collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/fall-2027-menswear/masu",
+          "publishedOn": "2026-12-23T20:40:17.000Z",
+          "wordCount": 28307,
+          "title": "Masu Fall 2027 Menswear",
+          "imageUrl": "https://assets.vogue.com/photos/6b2b95722526cb8c9c73915f/16:9/pass/00001-masu-fall-2027-menswear-credit-brand.jpg"
+        },
+        {
+          "id": "6b184f97f5fce92e347f8b17",
+          "author": "Hamish Bowles",
+          "description": "Vicki Woods, who died this month at 79, was feisty, funny, and fearless. Here, Hamish Bowles remembers some of her greatest stories for Vogue.",
+          "link": "https://www.vogue.com/article/vicki-woods-remembrance-hamish-bowles",
+          "publishedOn": "2026-12-23T18:30:45.000Z",
+          "wordCount": 28400,
+          "title": "Remembering the Keen Eye and Great Wit of Longtime Vogue Writer Vicki Woods",
+          "imageUrl": "https://assets.vogue.com/photos/6b2bf4c7b27599508a5ceb08/16:9/w_1280,c_limit/Print%20Article_%20Paul%20Theroux_Tina%20Howe...%20_%20Vogue%20_%20DECEMBER%201994%20(1).jpeg"
+        },
+        {
+          "id": "6b2c0dff2526cb8c9c73a44b",
+          "author": "María Diez",
+          "description": "For her outdoor ceremony—which she mapped out in a 180-page document—the bride wore a custom Ludovic de Saint Sernin gown inspired by Rapunzel.",
+          "link": "https://www.vogue.com/slideshow/tini-stoessel-and-rodrigo-de-paul-wedding",
+          "publishedOn": "2026-12-23T18:14:51.000Z",
+          "wordCount": 25119,
+          "title": "Inside Argentine Pop Star Tini Stoessel and Soccer Star Rodrigo De Paul’s Fairy Tale Wedding in Buenos Aires",
+          "imageUrl": "https://assets.vogue.com/photos/6b2c0dfd27f781f8f667814c/16:9/w_1280,c_limit/boda-de-tini-stoessel-y-rodrigo-de-paul-7.jpg"
+        },
+        {
+          "id": "6b299658fc1cf4134d2c455f",
+          "author": "Luna Adler",
+          "description": "“I think that the rules we are living by are entirely fabricated and, on some level, we all know that,” Carrie Coon says. “And I think young people, young women in particular, are waking up to the idea that they’ve been sold a bill of goods.”",
+          "link": "https://www.vogue.com/article/carrie-coon-the-liberation-interview",
+          "publishedOn": "2026-12-23T18:10:44.000Z",
+          "wordCount": 27625,
+          "title": "‘The Liberation’ Star Carrie Coon Can See the Appeal of a Cult",
+          "imageUrl": "https://assets.vogue.com/photos/6b2996fe41c3300195417910/16:9/w_1280,c_limit/DSC_1934%20copy%20-%20Luke%20Fontana%20%E2%80%93.jpg"
+        },
+        {
+          "id": "6b241f4007c14f8708245451",
+          "author": "Jenny Berg",
+          "description": "Vogue’s best Beauty Secrets of 2026 proved that some of the best skin care happens at the bathroom sink, starting with ice-cold wake-up calls that tone and snatch",
+          "link": "https://www.vogue.com/article/vogues-best-celebrity-beauty-secrets-of-2026",
+          "publishedOn": "2026-12-23T17:00:00.000Z",
+          "wordCount": 25286,
+          "title": "Vogue’s Best Celebrity Beauty Secrets of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b29a30d1862fe8ef56ee657/16:9/w_1280,c_limit/VO_Beauty_Secrets_2026_bestof2.jpg"
+        },
+        {
+          "id": "6b2a8a4394b09d1cf0693c90",
+          "author": "Olivia Allen",
+          "description": "Whether it was vintage-inspired Balmain at the Golden Globes or liquid-gold Gucci at the Albies, human rights lawyer Amal Clooney spent 2026 topping the best-dressed list.",
+          "link": "https://www.vogue.com/slideshow/amal-clooney-best-looks-2026",
+          "publishedOn": "2026-12-23T17:00:00.000Z",
+          "wordCount": 23843,
+          "title": "Amal Clooney’s 8 Best Looks of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b2a8a426cab77bb5b816543/16:9/w_1280,c_limit/OA-AC-211226.jpg"
+        },
+        {
+          "id": "6a73aca073d88f829c81da16",
+          "author": "Vogue",
+          "description": "From dancefloor bangers to Swedish rap and indie heartbreakers, check out Vogue’s 52 picks for the best albums of 2026.",
+          "link": "https://www.vogue.com/article/best-albums-of-2026",
+          "publishedOn": "2026-12-23T17:00:00.000Z",
+          "wordCount": 47666,
+          "title": "The Best Albums of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6a7cd3b71e7cf264870f7e15/16:9/w_1280,c_limit/album_col_final.jpg"
+        },
+        {
+          "id": "6aecb83490c7ab495c40950c",
+          "author": "Anna Grace Lee",
+          "description": "Between styling FKA Twigs on tour and planning a wedding in three months, ‘Club Kid’ costume designer Emily Costantino worked with a handful of designers to craft four custom looks—including a tea-dyed silk gown designed to feel like an antique artifact.",
+          "link": "https://www.vogue.com/slideshow/emily-costantino-and-jordan-alexander-wedding",
+          "publishedOn": "2026-12-23T16:17:12.000Z",
+          "wordCount": 33870,
+          "title": "This Costume Designer Bride Made a ‘Deconstructed Ballet Slipper’ Dress for Her Hometown Wedding",
+          "imageUrl": "https://assets.vogue.com/photos/6aecd2612965544636a97c17/16:9/w_1280,c_limit/39%20-%20CEREMONY%20-%20KARLSSON.jpg"
+        },
+        {
+          "id": "6b2bde0d27f781f8f6677cb9",
+          "author": "Hannah Jackson",
+          "description": "We may have good skiing at home, but that doesn’t mean Mariah Carey can’t add a little Italian glamour to her Aspen style.",
+          "link": "https://www.vogue.com/article/mariah-carey-new-favorite-christmas-outfit-2026-12-23",
+          "publishedOn": "2026-12-23T15:48:33.000Z",
+          "wordCount": 25583,
+          "title": "Mariah Carey Has Found Her New Favorite Christmas Outfit",
+          "imageUrl": "https://assets.vogue.com/photos/6b2be04aae9833c2540d6e14/16:9/w_1280,c_limit/BGUS_3766067_010.jpg"
+        },
+        {
+          "id": "6b2bc64ccb8879c636686cf1",
+          "author": "Jocelyn Silver",
+          "description": "After a year of British pubs, steakhouses, and impossible-to-book tables, here’s where the restaurant winds are blowing in the year ahead—from the return of the clubstaurant to the end of overflowing butter sculptures.",
+          "link": "https://www.vogue.com/article/restaurant-dining-food-trends-2027",
+          "publishedOn": "2026-12-23T14:20:29.000Z",
+          "wordCount": 28838,
+          "title": "Handwritten Menus, Bouncers, and “Gen Z Brown”: 5 Restaurant Trends You’ll See Everywhere in 2027",
+          "imageUrl": "https://assets.vogue.com/photos/64011529c2ffac15758b87db/16:9/w_1280,c_limit/SHOT_01_259_v3_QC_R300.jpg"
+        },
+        {
+          "id": "6b21a7a8d431e2a0901b6c9d",
+          "author": "Alexandra Hildreth",
+          "description": "Take it fresh from the runways: sometimes a designer's moodboard is the perfect place to find your next holiday read.",
+          "link": "https://www.vogue.com/article/ten-books-that-inspired-the-2026-runways-to-read-this-holiday-break",
+          "publishedOn": "2026-12-23T13:00:00.000Z",
+          "wordCount": 28367,
+          "title": "Ten Books That Inspired the 2026 Runways to Read This Holiday Break",
+          "imageUrl": "https://assets.vogue.com/photos/6b22e55d33c85ec872eb24f3/16:9/w_1280,c_limit/Alex_Books.jpg"
+        },
+        {
+          "id": "6b21aecc9759dd7edeb59c32",
+          "author": "Max Berlinger",
+          "description": "A catch-up with longtime male model Simon Nessman: on his first big break, personal style, and why he loves to sail.",
+          "link": "https://www.vogue.com/article/simon-nessman-model-interview-2026-12-18",
+          "publishedOn": "2026-12-23T13:00:00.000Z",
+          "wordCount": 27399,
+          "title": "When He’s Not on a Runway, You Can Find Male Model Simon Nessman On His Boat",
+          "imageUrl": "https://assets.vogue.com/photos/6b2442e76188402522aa2b07/16:9/w_1280,c_limit/19-simon-nessman-sailing-for-vogue-article-2026-area-talent-management.jpg"
+        },
+        {
+          "id": "6afe4fb55e31ddc2e5d5d009",
+          "author": "María Diez",
+          "description": "The face-framing hair trend to try for 2027 are French bangs—flattering, versatile, and low-maintenance, with just the right touch of nonchalance.",
+          "link": "https://www.vogue.com/article/french-bangs",
+          "publishedOn": "2026-12-23T13:00:00.000Z",
+          "wordCount": 27586,
+          "title": "French Bangs: The Effortlessly Chic Hair Trend to Try for 2027",
+          "imageUrl": "https://assets.vogue.com/photos/6b2598fde7e88536f8752c49/16:9/w_1280,c_limit/2297807969"
+        },
+        {
+          "id": "6b21b22a27a09a6dac777af0",
+          "author": "Irene Kim",
+          "description": "Take a look at the 2027 pre-fall collections for some holiday dressing inspiration.",
+          "link": "https://www.vogue.com/article/let-the-2027-pre-fall-collections-inspire-your-next-holiday-fit",
+          "publishedOn": "2026-12-23T12:00:00.000Z",
+          "wordCount": 27145,
+          "title": "Let the 2027 Pre-Fall Collections Inspire Your Next Holiday ’Fit",
+          "imageUrl": "https://assets.vogue.com/photos/6b112c50d73a5fbda160599f/16:9/w_1280,c_limit/00018-erdem-pre-fall-2027-credit-brand.jpg"
+        },
         {
           "id": "68a366197eb4f40293b97bd2",
           "author": "Conçetta Ciarlo",
@@ -9545,6 +10025,16 @@
       "siteUrl": "https://tinybuddha.com/",
       "articles": [
         {
+          "id": "https://tinybuddha.com/?p=463029",
+          "author": "Christina Wong",
+          "description": "“What we do see depends mainly on what we look for.” ~John Lubbock\nI was a very quiet child.\nI observed before I spoke and didn’t always know how to advocate for myself. I was so uncomfortable speaking up that, at restaurants, I would often whisper my order to my brother and have him order for me.\nI was physically small for my age too, and people commented on it often. Somewhere along the way, “small” stopped feeling like a description and started becoming part of how I understood myself.\nI began to associate being louder, more outgoing, and more …",
+          "link": "https://tinybuddha.com/blog/how-i-learned-to-see-the-value-others-saw-in-me/",
+          "publishedOn": "2026-12-23T16:38:41.000Z",
+          "wordCount": 9443,
+          "title": "How I Learned to See the Value Others Saw in Me",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/10/Woman-looking-in-mirror.png"
+        },
+        {
           "id": "https://tinybuddha.com/?p=463012",
           "author": "Tony Collins",
           "description": "“You need to cut your beard. It makes you look old.”\nSomeone said that to me recently, and I’ve been thinking about it ever since.\nI’m nearly seventy-two years old. Of course I look old. What exactly am I supposed to look like?\nAbout two months ago, I decided to grow a long beard. Not a fashionable, carefully trimmed beard, but a real one, like the magnificent beards of Johannes Brahms or Leo Tolstoy. Something substantial, perhaps a little unruly. A beard that might eventually have a personality of its own.\nI’m not entirely sure why I want one. …",
@@ -9728,6 +10218,56 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245266",
+          "author": "Andy Corbley",
+          "description": "A nomad’s 7-year journey around Portugal’s coastline and islands has come to an end with news that he collected an estimated 1.6 tons of plastic waste and 1.1 million cigarette butts along the way. Known as the Trash Traveller and originally from Germany, Andreas Noe began the project in 2019 with a 715-mile trek along […]\nThe post Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+          "publishedOn": "2026-12-23T19:30:49.000Z",
+          "wordCount": 8550,
+          "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-The-Trash-Traveller.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245279",
+          "author": "Gabriel Kinder",
+          "description": "Memphis Judge Javier Bailey II has gone viral for the emotional speech he delivered as he overturned the conviction of Andrew Hayes, who spent nearly 20 years behind bars for a murder he did not commit. Video of the Dec. 18 hearing is spreading across the internet. In it, Bailey acknowledges the years Hayes lost […]\nThe post His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+          "publishedOn": "2026-12-23T16:30:13.000Z",
+          "wordCount": 8631,
+          "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-28.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=244975",
+          "author": "Daniel Kuhn",
+          "description": "This story came to us from PassItOn.com, which is part of The Foundation for a Better Life. They offer inspirational messages as a contribution toward promoting universal values, good role models, and a better life. Ever wonder how Santa can deliver a little Christmas magic to the most remote corners of the world? It turns […]\nThe post Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+          "publishedOn": "2026-12-23T16:00:04.000Z",
+          "wordCount": 8540,
+          "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Photo-by-Airman-1st-Class-Kayla-Karelas-374th-Airlift-Wing-via-DVIDS.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245181",
+          "author": "Daniel Kuhn",
+          "description": "Every December, a package from Naples, Florida, arrives for each of Toni Tuttle’s nine great-grandchildren. Inside is a Christmas ornament she stitched by hand, one of about 129 the 102-year-old has made for them over 22 years. Her family calls her Mimmie. The great-grandkids, now ages four to 22, are spread across four states: New […]\nThe post 102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+          "publishedOn": "2026-12-23T14:00:12.000Z",
+          "wordCount": 8589,
+          "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/christmas-bell-featured-16x9-1.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245263",
+          "author": "Andy Corbley",
+          "description": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy companies a handsome $5 billion, when all 95 of the planned offshore turbines are assembled and operational, it will pass Hornsea One to […]\nThe post Largest Wind Farm in the World Starts Powering 1 Million UK Homes appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+          "publishedOn": "2026-12-23T12:30:38.000Z",
+          "wordCount": 8394,
+          "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/East-Anglia-Three-under-construction-credit-Masdar.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/events061223/",
           "author": "Good News Network",
@@ -10767,16 +11307,6 @@
           "wordCount": 9096,
           "title": "Charity Swaps Tuition Fees for Coconuts So Every Islander Can Afford School",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/FCA-students-Shaya-Lani-and-Joyleen-with-coconuts.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/events061124/",
-          "author": "Good News Network",
-          "description": "167 years ago today, the British naturalist and geologist Charles Darwin published On the Origin of Species explaining his theory of evolution. The first edition—which has been voted by publishers and librarians as the most influential academic book ever written—introduced the scientific theory that populations evolve over the course of generations through a process of […]\nThe post Good News in History, November 24 appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/events061124/",
-          "publishedOn": "2026-11-24T08:00:00.000Z",
-          "wordCount": 9306,
-          "title": "Good News in History, November 24",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2018/11/Darwin-finches-and-On-The-Origin-of-Species.jpg"
         }
       ]
     },
@@ -11512,6 +12042,28 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=428975",
+          "author": "Michael Kozlowski",
+          "description": "AI audiobooks are the future for small presses, indie authors and big publishers who want to monetize their extensive back list.\nThe post AI Audiobook Narration is the future of digital audio first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/audiobooks/ai-audiobook-narration-is-the-future-of-digital-audio/",
+          "publishedOn": "2026-12-23T18:42:57.000Z",
+          "wordCount": null,
+          "title": "AI Audiobook Narration is the future of digital audio",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428972",
+          "author": "Alexis Boutilier",
+          "description": "Vampire fiction was made to be heard. Many of its landmark stories are confessions, journals and letters, written as if someone were talking to you late at night, and a good narrator gives that voice back.\nThe post Gothic Romance for the Ears: Vampire Classics and Modern Favourites on Audiobook first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/book-recommendations/gothic-romance-for-the-ears-vampire-classics-and-modern-favourites-on-audiobook/",
+          "publishedOn": "2026-12-23T18:32:37.000Z",
+          "wordCount": null,
+          "title": "Gothic Romance for the Ears: Vampire Classics and Modern Favourites on Audiobook",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=428967",
           "author": "Michael Kozlowski",
