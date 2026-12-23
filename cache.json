@@ -1740,6 +1740,26 @@
       "siteUrl": "https://www.theverge.com",
       "articles": [
         {
+          "id": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+          "author": null,
+          "description": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+          "publishedOn": "2026-12-23T10:39:56.000Z",
+          "wordCount": 3801,
+          "title": "This $99 phone has a vibe-codable OS",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "author": null,
+          "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "publishedOn": "2026-12-22T22:54:35.000Z",
+          "wordCount": 4372,
+          "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=9.622877930477,0,80.754244139046,100"
+        },
+        {
           "id": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
           "author": null,
           "description": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
@@ -2797,6 +2817,16 @@
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
         {
+          "id": "https://techcrunch.com/?p=3202787",
+          "author": "Sarah Perez",
+          "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+          "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "publishedOn": "2026-12-22T21:13:30.000Z",
+          "wordCount": 3401,
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000"
+        },
+        {
           "id": "https://techcrunch.com/?p=3202768",
           "author": "Amanda Silberling",
           "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
@@ -3703,6 +3733,21 @@
       "feedUrl": "https://fashionista.com/.rss/excerpt/",
       "siteUrl": "https://fashionista.com",
       "articles": [
+        {
+          "id": "https://fashionista.com/2026/12/margaux-is-seeking-a-product-development-intern-in-new-york-ny-paid-internship",
+          "author": "Winnie Liu",
+          "description": "We’re looking for a hands-on Product Development Intern to keep the physical side of our sampling running smoothly.",
+          "link": "https://fashionista.com/2026/12/margaux-is-seeking-a-product-development-intern-in-new-york-ny-paid-internship",
+          "publishedOn": "2026-12-22T23:26:10.000Z",
+          "wordCount": null,
+          "title": "Margaux Is Seeking A Product Development Intern In New York, NY (Paid Internship)",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/MjA0NTM1NTA1NDExMzg0NjM1/margaux-demi_jane_groups_v1_comp.jpg?profile=rss",
+            "length": "28349468",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/MjA0NTM1NTA1NDExMzg0NjM1/margaux-demi_jane_groups_v1_comp.jpg?profile=rss"
+        },
         {
           "id": "https://fashionista.com/2026/12/lily-rose-depp-elle-february-2027-cover",
           "author": "Neia Dizon",
@@ -5031,6 +5076,26 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238928419&preview=true&preview_id=1238928419",
+          "author": "Bryan Hood",
+          "description": "The couple who commissioned the EV were married at the hotel.",
+          "link": "https://robbreport.com/motors/cars/rolls-royce-spectre-baccarat-hotel-new-york-1238928419/",
+          "publishedOn": "2026-12-22T22:00:00.000Z",
+          "wordCount": 8782,
+          "title": "This Custom Rolls-Royce Spectre Was Inspired by an Famed NYC Hotel",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/rolls-royce-spectre-baccarat-hotel-new-york-05.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238927401&preview=true&preview_id=1238927401",
+          "author": "Rachel Cormack",
+          "description": "Mask Architects has gone all out with Siren G70.",
+          "link": "https://robbreport.com/motors/marine/mask-architects-siren-g70-superyacht-concept-1238927401/",
+          "publishedOn": "2026-12-22T21:00:00.000Z",
+          "wordCount": 8671,
+          "title": "This New Superyacht Concept Has a Waterfall Flowing Right to the Beach Club",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Mask-Architects-Siren-g70-6.jpeg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238927488",
           "author": "Jonah Flicker",
           "description": "A pour of this rare whisky from Tamdhu will set you back about $1,300.",
@@ -5767,6 +5832,126 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "68a366197eb4f40293b97bd2",
+          "author": "Conçetta Ciarlo",
+          "description": "From smoothing fine lines to boosting elasticity, at-home radio frequency devices are the easiest  way to stimulate collagen—without ever visiting the derm.",
+          "link": "https://www.vogue.com/article/best-radio-frequency-devices",
+          "publishedOn": "2026-12-23T11:00:00.000Z",
+          "wordCount": 32600,
+          "title": "These Are the Best Radio Frequency Devices to Stimulate Collagen Production",
+          "imageUrl": "https://assets.vogue.com/photos/68a394fb683b62a9d84dc004/16:9/w_1280,c_limit/GS11943899.jpg"
+        },
+        {
+          "id": "6b1088434ddf4a758f8fdec0",
+          "author": "Irene Kim",
+          "description": "Our favorite street style photos from 2026 include Emma Corrin and Alessandra Michele.",
+          "link": "https://www.vogue.com/article/vogue-editors-pick-their-favorite-street-style-photo-of-2026",
+          "publishedOn": "2026-12-23T11:00:00.000Z",
+          "wordCount": 26206,
+          "title": "Vogue Editor’s Pick Their Favorite Street Style Photo of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6ac68f04d86b448a55e58b5b/16:9/w_1280,c_limit/ParisFashionWeek_SS27_streetstyle_day9_philoh_11.jpg"
+        },
+        {
+          "id": "6a06015da73046b3e325e0a8",
+          "author": "Elly Leavitt",
+          "description": "Planning a trip? Peruse our wishlist first: From Mexico City to the Mediterranean, Vogue editors share their all-time dream Airbnbs.",
+          "link": "https://www.vogue.com/article/vogue-editors-dream-airbnbs",
+          "publishedOn": "2026-12-23T11:00:00.000Z",
+          "wordCount": 30339,
+          "title": "8 Vogue Editors on the Dream Airbnbs They Have Wishlisted",
+          "imageUrl": "https://assets.vogue.com/photos/6a066eb48c782357f3eee4c4/16:9/w_1280,c_limit/3f948c66-eb3d-45cd-9c40-d6338d4c91ed.jpg"
+        },
+        {
+          "id": "6b21b7716af4e39c4ce97d56",
+          "author": "Julia Rabinowitsch",
+          "description": "Style tips to steal from the decade’s chicest travelers.",
+          "link": "https://www.vogue.com/article/90s-airport-outfits",
+          "publishedOn": "2026-12-23T11:00:00.000Z",
+          "wordCount": 33589,
+          "title": "10 Iconic ’90s Airport Outfits to Re-create",
+          "imageUrl": "https://assets.vogue.com/photos/6b232d0a54d3c1c11453d219/16:9/w_1280,c_limit/121626_90scelebairportoutfits.jpg"
+        },
+        {
+          "id": "6b25a89e8968f23dd6d590e7",
+          "author": "Dalya Benor",
+          "description": "From Chateau Marmont, to Badrutt’s Palace, to The Carlyle, spend New Year's Eve with these party-ready looks.",
+          "link": "https://www.vogue.com/article/free-people-holiday-outfit-ideas",
+          "publishedOn": "2026-12-23T11:00:00.000Z",
+          "wordCount": 27883,
+          "title": "3 Ways To Fête The Season—With Free People",
+          "imageUrl": "https://assets.vogue.com/photos/6ab13e758ad43a0334b23fae/16:9/w_1280,c_limit/LondonFashionweek_SS27_streetstyle_day3_philoh_03.jpg"
+        },
+        {
+          "id": "6b2b842f261f349aa27ff9f3",
+          "author": "Anna Cafolla",
+          "description": "From the spaghetti Westerns that made him a star to his final appearance on screen, Clint Eastwood had a lifelong affinity for America's most democratic fabric.",
+          "link": "https://www.vogue.com/article/the-enduring-cool-of-clint-eastwoods-denim-2026-12-23",
+          "publishedOn": "2026-12-23T09:05:18.000Z",
+          "wordCount": 27423,
+          "title": "Nobody Wore Denim Quite Like Clint Eastwood",
+          "imageUrl": "https://assets.vogue.com/photos/6b2b38625264b3caee7ad916/16:9/w_1280,c_limit/GettyImages-524192136.jpg"
+        },
+        {
+          "id": "6b2b80ee2f269d17176cbcd6",
+          "author": "Anna Cafolla",
+          "description": "From candy cane stripes to a double-C-emblazoned scarf, A$AP Rocky puts a Matthieu Blazy-approved spin on festive dressing.",
+          "link": "https://www.vogue.com/article/asap-rocky-chanel-ifies-christmas-dressing-2026-12-23",
+          "publishedOn": "2026-12-23T08:12:49.000Z",
+          "wordCount": 25483,
+          "title": "A$AP Rocky Chanel-ifies Christmas Dressing",
+          "imageUrl": "https://assets.vogue.com/photos/6b2b823fb9100fa5afd06838/16:9/w_1280,c_limit/BGUS_3766024_001.jpg"
+        },
+        {
+          "id": "6b2a576046135341e4a4921a",
+          "author": "Emily Forkan",
+          "description": "Ferritin face, fashion schools, trend predictions, and the rise of Gen Alpha: here’s what Vogue Business readers clicked on this year.",
+          "link": "https://www.vogue.com/article/the-most-read-vogue-business-stories-of-2026",
+          "publishedOn": "2026-12-23T05:30:00.000Z",
+          "wordCount": 26240,
+          "title": "The Most-Read Vogue Business Stories of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b2a5f78a563cf742f1b638a/16:9/w_1280,c_limit/-social-link%20(5).jpg"
+        },
+        {
+          "id": "6b2b30abb9100fa5afd05c1c",
+          "author": "Georgina Howell",
+          "description": "“Cool Clint,” by Georgina Howell, was originally published in the February 1993 issue of Vogue.",
+          "link": "https://www.vogue.com/article/from-the-archives-on-set-with-clint-eastwood-vogue-october-1993",
+          "publishedOn": "2026-12-23T04:45:16.000Z",
+          "wordCount": 35165,
+          "title": "From the Archives: On Set With Clint Eastwood",
+          "imageUrl": "https://assets.vogue.com/photos/6b2b501573177d6b5e42946d/16:9/w_1280,c_limit/543889996"
+        },
+        {
+          "id": "6b106d16818002daccfb7447",
+          "author": "Emma Specter",
+          "description": "Clint Eastwood, the Oscar-winning director and producer whose body of work left an indelible mark on American culture, died on Tuesday at his Carmel, California, home, according to a statement from his family spokesperson. He was 96.",
+          "link": "https://www.vogue.com/slideshow/clint-eastwood-vintage-pictures",
+          "publishedOn": "2026-12-23T02:41:40.000Z",
+          "wordCount": 25495,
+          "title": "Actor and Director Clint Eastwood Has Died at 96",
+          "imageUrl": "https://assets.vogue.com/photos/6b2b348a42eaafc7ce91148a/16:9/w_1280,c_limit/1151213368"
+        },
+        {
+          "id": "6b29abea01590cc99007eb8b",
+          "author": "Vogue",
+          "description": "Should you find yourself idly scrolling through the streamers or googling showtimes over the holiday break, consider this list a guide to some of the can’t-miss performances of the year.",
+          "link": "https://www.vogue.com/article/best-films-of-2026",
+          "publishedOn": "2026-12-22T23:51:54.000Z",
+          "wordCount": 35398,
+          "title": "The Best Films of 2026, According to Vogue",
+          "imageUrl": "https://assets.vogue.com/photos/6b2b0c187816ad4da5f8e18e/16:9/w_1280,c_limit/MCDBACK_EC105.jpg"
+        },
+        {
+          "id": "6b202b98e6a4ec85c5e3ffa5",
+          "author": "Liam Hess, Anna Grace Lee",
+          "description": "Whether you’re dreaming of a grand European summer or a far-flung wilderness escape, here, find Vogue’s roundup of the buzziest new hotel openings of 2027—and all the travel inspiration you need for the year ahead.",
+          "link": "https://www.vogue.com/article/most-anticipated-hotel-openings-2027",
+          "publishedOn": "2026-12-22T23:10:58.000Z",
+          "wordCount": 41957,
+          "title": "The 50 Best New Hotels Opening in 2027",
+          "imageUrl": "https://assets.vogue.com/photos/6b2a6542a563cf742f1b639c/16:9/w_1280,c_limit/CF032036_ret.jpg"
+        },
         {
           "id": "6b2a9af3ee5f7592b0d1a01e",
           "author": "Christian Allaire",
@@ -8005,6 +8190,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMiwgFBVV95cUxON0JkT1FCMER6bC03V3M2eVZ1bXdsNkUzRU9iQTN2NGJ1anQ2X3EzMS1hZ2otaWdfVTdrM2pOZGhqcDFXTldObFJuaVl5bVBwVWpsblNJT0xKX1dUNWxXWVRxVC1WYnUtZEU3c3laRXVGaXRIYUVvMDJfajVyZVMwZk80OGJRQlYwRUNMeXBuNThGZUZsSjBmbFhFUFpyZVdudnlQcXJCRzZPc3BETV9sckdUcDRCYTQ2aGI2aTd5a0RSQQ",
+          "author": null,
+          "description": "BPD in the Community: District B-3 Hosts Holiday Party at Chez Vous Roller Skating Rink  Boston Police Department (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0JkT1FCMER6bC03V3M2eVZ1bXdsNkUzRU9iQTN2NGJ1anQ2X3EzMS1hZ2otaWdfVTdrM2pOZGhqcDFXTldObFJuaVl5bVBwVWpsblNJT0xKX1dUNWxXWVRxVC1WYnUtZEU3c3laRXVGaXRIYUVvMDJfajVyZVMwZk80OGJRQlYwRUNMeXBuNThGZUZsSjBmbFhFUFpyZVdudnlQcXJCRzZPc3BETV9sckdUcDRCYTQ2aGI2aTd5a0RSQQ?oc=5",
+          "publishedOn": "2026-12-22T21:00:37.000Z",
+          "wordCount": 12722,
+          "title": "BPD in the Community: District B-3 Hosts Holiday Party at Chez Vous Roller Skating Rink - Boston Police Department (.gov)",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMijwFBVV95cUxPWXJWdlAtWUVudzlpOFRrcTE4R0k2UGpIWjMxMHd3QnJGQXhnUEZ5RXJTWW1VeFNpMUo5c19Wb2hIYmRkRllpMzJqRTNxTzJpTklyZjBqUWw0S2tyUTB3TnFkeVItUHp6YmdtRG9VX0p0dHRpMVh4YVhjOURqZndSMV9IUUtQS2lUVUhKTVF6Z9IBowFBVV95cUxPODlOX1ltaTNhTnhENmlfZFZNdklVMGhkUF9lcWpxN0l2cUFWY0JQTFJmcXRMd25rbnc1M0ZqZzdWOUNCRENBUGtXNUFGZDZzQWZ4OFEyUFZQYURSNzFHZnJESUNGZnFZUXRNdHZEYmhvMkdxNG0tUE0wLWIta3htMFh1clNKWGhVbl85MTBLZE15X3N1Yldvc2NFbmlQN1FKS1Q0",
           "author": null,
           "description": "High Caliber Rolls Out New Roller Skating Rink In Okemos  WILX",
@@ -8571,6 +8766,16 @@
       "feedUrl": "https://pianodao.com/feed/",
       "siteUrl": "https://pianodao.com",
       "articles": [
+        {
+          "id": "https://pianodao.com/?p=164399",
+          "author": "Andrew Eales",
+          "description": "A seasonal selection of reflective highlights which I hope you will find a rewarding read this festive holiday, and a new piano recording to enjoy...",
+          "link": "https://pianodao.com/2026/12/23/a-seasonal-reflection/",
+          "publishedOn": "2026-12-23T07:30:00.000Z",
+          "wordCount": 3315,
+          "title": "A Seasonal Reflection",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9waWFub2Rhby5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjRcLzEyXC9DaHJpc3RtYXMtUGVhY2UuanBnP2ZpdD02NjAlMkM0MDgmc3NsPTEiLCJ0eHQiOiJBIFNlYXNvbmFsIFJlZmxlY3Rpb24iLCJ0ZW1wbGF0ZSI6ImZ1bGxzY3JlZW4iLCJmb250IjoiIiwiYmxvZ19pZCI6NjA0NjIzMTl9.e2AlRrDtmPzvJUFEVT6kRycQmt2i4HL47rvYKxYy980MQ"
+        },
         {
           "id": "https://pianodao.com/?p=163825",
           "author": "Andrew Eales",
@@ -9523,6 +9728,16 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/events061223/",
+          "author": "Good News Network",
+          "description": "40 years ago today, The Voyager landed after 9 days, becoming the first airplane to fly non-stop around the world without refueling—setting a world record that remains unchallenged today. It was envisioned and sketched on the back of a napkin by brothers Dick and Burt Rutan, of the Rutan Aircraft Factory, and Dick’s girlfriend Jeana Yeager at […]\nThe post Good News in History, December 23 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061223/",
+          "publishedOn": "2026-12-23T08:00:00.000Z",
+          "wordCount": 9301,
+          "title": "Good News in History, December 23",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/12/Voyager-Rutan-Aircraft.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245220",
           "author": "Andy Corbley",
@@ -10562,66 +10777,6 @@
           "wordCount": 9306,
           "title": "Good News in History, November 24",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2018/11/Darwin-finches-and-On-The-Origin-of-Species.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243627",
-          "author": "Andy Corbley",
-          "description": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam. None of them had any idea of the impact their letters had on the veteran, until his son, almost 60 years later, began searching them out. “I just needed to […]\nThe post 33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
-          "publishedOn": "2026-11-23T22:00:41.000Z",
-          "wordCount": 9213,
-          "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screenshot-2026-11-19-124524.png"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243842",
-          "author": "Andy Corbley",
-          "description": "An Arizona community is celebrating a local grandfather who found a missing toddler in the middle of the cold desert night. Honored by the sheriff’s office as an outstanding citizen, Jay Stewart said he felt what everyone else who was searching felt, saying “she may not be our child, but she could be.” The story […]\nThe post Determined Volunteer Rescues Lost Toddler in the Desert: ‘She may not be our child, but she could be’ appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
-          "publishedOn": "2026-11-23T18:00:29.000Z",
-          "wordCount": 8742,
-          "title": "Determined Volunteer Rescues Lost Toddler in the Desert: ‘She may not be our child, but she could be’",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Pinal-County-Sheriffs-Office.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243838",
-          "author": "Andy Corbley",
-          "description": "American conservationists have secured protections for a truly unique-in-the-world ecosystem along the state’s Bering Sea coastline. Home to the largest concentrations of Pacific walrus found anywhere in North America, the barrier islands off the coast of the tiny northern village of Point Lay provide a critical refuge for these marine megafauna. Now ensconced within a […]\nThe post One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/one-of-a-kind-refuge-to-200000-walrus-protected-forever-in-alaska/",
-          "publishedOn": "2026-11-23T16:04:07.000Z",
-          "wordCount": 8653,
-          "title": "One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Florian-Schulz-permission-given-to-GNN-from-Conservation-Fund.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243684",
-          "author": "Gabriel Kinder",
-          "description": "JoyDrops champions awards-eligible documentary shorts about joy, a counterweight to a category often dominated by tragedy. Good News Network has partnered with JoyDrops to spotlight these films and talk with the filmmakers behind them. “Believe me, it never gets old,” Freddie Nole told GNN. “I’m serious.” Nole is talking about the moment he meets a […]\nThe post Freddie Nole Waits at the Prison Gates So No One Walks Out Alone appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/freddie-nole-waits-at-the-prison-gates-so-no-one-walks-out-alone/",
-          "publishedOn": "2026-11-23T13:35:29.000Z",
-          "wordCount": 9050,
-          "title": "Freddie Nole Waits at the Prison Gates So No One Walks Out Alone",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-Second-life-of-Freddie-Nole_Press-Image-1.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243680",
-          "author": "Gabriel Kinder",
-          "description": "Just in time for the holidays, Good News Network has teamed up with Holstee on a curated collection of gifts that celebrate living well. Shop the collection. “If you’re looking for the love of your life, stop. They’ll be waiting for you when you start doing the things you love.” That’s one line from the […]\nThe post How a T-Shirt Startup’s Manifesto Got People Everywhere Rethinking Their Lives appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/how-a-t-shirt-startups-manifesto-got-people-everywhere-rethinking-their-lives/",
-          "publishedOn": "2026-11-23T12:40:07.000Z",
-          "wordCount": 9153,
-          "title": "How a T-Shirt Startup’s Manifesto Got People Everywhere Rethinking Their Lives",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Holstee-founders-Summit-Series-2014-e1795210461563.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243834",
-          "author": "Andy Corbley",
-          "description": "The next 3 consecutive full moons will weigh in as supermoons—and the first one is set to dazzle tonight and tomorrow. The Moon’s brightest period will come at 9:40 a.m. US Eastern Time on Tuesday, but dark periods either side of this moment will still make for great viewing, with the difference in illumination being […]\nThe post First of 3 Consecutive Supermoons to Begin Tonight – Look to the East for the Beaver Moon appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/first-of-3-consecutive-supermoons-to-begin-tonight-look-to-the-east-for-the-beaver-moon/",
-          "publishedOn": "2026-11-23T12:30:42.000Z",
-          "wordCount": 8622,
-          "title": "First of 3 Consecutive Supermoons to Begin Tonight – Look to the East for the Beaver Moon",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2025/11/moon-and-supermoon-comparison.jpg"
         }
       ]
     },
@@ -10630,6 +10785,16 @@
       "feedUrl": "https://reactormag.com/feed/",
       "siteUrl": "https://reactormag.com/",
       "articles": [
+        {
+          "id": "https://reactormag.com/?p=865825",
+          "author": "Matthew Byrd",
+          "description": "More like Edward the Worst, amiright?\nThe post Robert Eggers Reveals the Obscure Piece of Medieval History that Inspired <i>Werewulf</i> appeared first on Reactor.",
+          "link": "https://reactormag.com/robert-eggers-medieval-history-werwulf-plot/",
+          "publishedOn": "2026-12-22T21:28:15.000Z",
+          "wordCount": null,
+          "title": "Robert Eggers Reveals the Obscure Piece of Medieval History that Inspired Werewulf",
+          "imageUrl": null
+        },
         {
           "id": "https://reactormag.com/?p=865734",
           "author": "Matthew Byrd",
@@ -11347,6 +11512,17 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=428967",
+          "author": "Michael Kozlowski",
+          "description": "The Onyx BOOX Picco is a lightweight, credit-card-sized pocket e-reader featuring a crisp 3.97-inch front-lit display, physical page-turn buttons, and extensive font customization, making it an ideal phone alternative for reading DRM-free books on the go.\nThe post First Look at the BOOX Picco first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/onyx-boox/first-look-at-the-boox-picco/",
+          "publishedOn": "2026-12-23T05:34:44.000Z",
+          "wordCount": null,
+          "title": "First Look at the BOOX Picco",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=428962",
           "author": "Markus Reily",
