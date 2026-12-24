@@ -6,6 +6,46 @@
       "siteUrl": "https://www.sciencedaily.com/news/top/",
       "articles": [
         {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+          "author": null,
+          "description": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
+          "publishedOn": "2026-12-24T17:40:53.000Z",
+          "wordCount": 3343,
+          "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/mediterranean-tsunami.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "author": null,
+          "description": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "publishedOn": "2026-12-24T11:11:57.000Z",
+          "wordCount": 1597,
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/ai-cyborg-robot-whispering-secret-to-man.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+          "author": null,
+          "description": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. The surprising discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+          "publishedOn": "2026-12-24T10:24:55.000Z",
+          "wordCount": 1903,
+          "title": "Scientists discover a surprisingly human trait in baboons",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/guinea-baboons.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+          "author": null,
+          "description": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+          "publishedOn": "2026-12-24T05:33:48.000Z",
+          "wordCount": 2925,
+          "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/anatomy-vagus-nerve-digestive-system.webp"
+        },
+        {
           "id": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
           "author": null,
           "description": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum. The breakthrough could unlock a new generation of sustainable materials capable of replacing certain conventional plastics.",
@@ -1880,6 +1920,76 @@
       "siteUrl": "https://www.theverge.com",
       "articles": [
         {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "author": null,
+          "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "publishedOn": "2026-12-24T18:00:00.000Z",
+          "wordCount": 5546,
+          "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+          "author": null,
+          "description": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+          "publishedOn": "2026-12-24T15:30:00.000Z",
+          "wordCount": 4536,
+          "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Aqaras-Thermostat-Hub-W200-Deal-Image.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "author": null,
+          "description": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "publishedOn": "2026-12-24T13:08:03.000Z",
+          "wordCount": 3349,
+          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+          "author": null,
+          "description": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+          "publishedOn": "2026-12-24T13:00:00.000Z",
+          "wordCount": 6949,
+          "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "author": null,
+          "description": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses [&#8230;]",
+          "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "publishedOn": "2026-12-24T12:34:55.000Z",
+          "wordCount": 3499,
+          "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+          "author": null,
+          "description": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received [&#8230;]",
+          "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+          "publishedOn": "2026-12-24T12:00:00.000Z",
+          "wordCount": 11647,
+          "title": "The night sky is not your server farm",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+          "author": null,
+          "description": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra and the other companies on the list produce cameras and drones that are, shall [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+          "publishedOn": "2026-12-24T11:27:03.000Z",
+          "wordCount": 4075,
+          "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&strip=all&crop=6%2C10.988783655458%2C94%2C73.822367063059&w=1200"
+        },
+        {
           "id": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
           "author": null,
           "description": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
@@ -3086,6 +3196,26 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3203041",
+          "author": "Amanda Silberling",
+          "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "publishedOn": "2026-12-24T16:01:28.000Z",
+          "wordCount": 3844,
+          "title": "Why tech made us feel insane this year",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3203144",
+          "author": "Sarah Perez",
+          "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+          "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "publishedOn": "2026-12-24T15:00:00.000Z",
+          "wordCount": 3174,
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749"
+        },
         {
           "id": "https://techcrunch.com/?p=3203388",
           "author": "Amanda Silberling",
@@ -5461,6 +5591,26 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238930167&preview=true&preview_id=1238930167",
+          "author": "Jonny Lieberman",
+          "description": "After driving the 1,153 hp 2027 Mercedes-AMG GT 63 4-Door Coupe in Spain, we may have found one of our favorite E.V.s of the moment.",
+          "link": "https://robbreport.com/motors/cars/review-mercedes-amg-gt-63-4-door-coupe-ev-1238930167/",
+          "publishedOn": "2026-12-24T20:00:00.000Z",
+          "wordCount": 10781,
+          "title": "Road Test: This Mercedes-AMG GT Four-Door Is a Hypercar Hiding in Plain Sight",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/2027-Mercedes-AMG-GT-63-4-Door-Coupe-opener.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238924649&preview=true&preview_id=1238924649",
+          "author": "Hillary Richard",
+          "description": "Name a better place for a snowy mountain retreat where your wildest dream is one helicopter ride away—we dare you.",
+          "link": "https://robbreport.com/travel/destinations/canada-does-quiet-luxury-better-1238924649/",
+          "publishedOn": "2026-12-24T16:00:00.000Z",
+          "wordCount": 9829,
+          "title": "How Canada Has Become a Hot Spot for a More Adventurous Kind of Luxury",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/fairmont-lake-louise-spa.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238929510",
           "author": "Jonah Flicker",
           "description": "Dúchas is a 3-year-old single malt Irish whiskey.",
@@ -6287,6 +6437,86 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b2c30b8320465721b9b1259",
+          "author": "Shelby Wax",
+          "description": "Between antique store cocktails, opera performances, and a private ‘White Christmas’ screening, Tanner Richie and Fletcher Kasell—the designers behind the brand Tanner Fletcher—gave their December wedding the full holiday-movie treatment.",
+          "link": "https://www.vogue.com/slideshow/tanner-richie-and-fletcher-kasell-wedding",
+          "publishedOn": "2026-12-24T19:01:58.000Z",
+          "wordCount": 40998,
+          "title": "The Designers of Tanner Fletcher Married in a “Christmas Kitsch” Wedding in Vermont",
+          "imageUrl": "https://assets.vogue.com/photos/6b2c59c79295c784d7894da1/16:9/w_1280,c_limit/IMG_7547.JPEG"
+        },
+        {
+          "id": "6b2d5483f94ab8ce8a9cf3bd",
+          "author": "Radhika Seth",
+          "description": "Supremely romantic, avant-garde, but also surprisingly toned-down for this particular expat: Costume designer Marylin Fitoussi breaks down Emily Cooper’s fashionable farewell.",
+          "link": "https://www.vogue.com/article/the-story-final-look-on-emily-in-paris",
+          "publishedOn": "2026-12-24T18:15:45.000Z",
+          "wordCount": 27844,
+          "title": "The Story Behind Lily Collins’s Showstopping Final Look on ’Emily in Paris’",
+          "imageUrl": "https://assets.vogue.com/photos/6b2d5f2499754d7ae39df80d/16:9/w_1280,c_limit/EIP_S6_BTS_00114R.jpg"
+        },
+        {
+          "id": "694053ab5e3ebf7dc04297d5",
+          "author": "Anna Grace Lee",
+          "description": "From Princess Diana's red coat and veil look from 1993, to World War II-era snapshots, take a look at these throwback photos of the royals at Christmas.",
+          "link": "https://www.vogue.com/slideshow/nostalgic-photos-of-royals-at-christmas",
+          "publishedOn": "2026-12-24T18:13:54.000Z",
+          "wordCount": 29567,
+          "title": "40 Nostalgic Photos of the Royal Family at Christmas",
+          "imageUrl": "https://assets.vogue.com/photos/694af65092bb16f65d209b19/16:9/w_1280,c_limit/GettyImages-1190827263.jpg"
+        },
+        {
+          "id": "6b25b39ebe776b420850918f",
+          "author": "Stanzin Dolkar",
+          "description": "From rich espresso browns to creamy pistachio greens, discover dessert-inspired nail manicures to sweeten up your routine this winter.",
+          "link": "https://www.vogue.com/article/gourmand-manicures",
+          "publishedOn": "2026-12-24T14:00:00.000Z",
+          "wordCount": 25772,
+          "title": "Gourmand Nails Are Bringing a Delicious New Palette to Manicures",
+          "imageUrl": "https://assets.vogue.com/photos/6b25b39d2b959018c1c6141b/16:9/w_1280,c_limit/%20Hailey%20Bieber.jpg"
+        },
+        {
+          "id": "61e9d0ded0a9af440bfed5fe",
+          "author": "Hannah Coates, Calin Van Paris, Audrey Noble",
+          "description": "From bob to wolf cut, get inspiration from the celebrities who are working excellent short haircuts.",
+          "link": "https://www.vogue.com/slideshow/short-hairstyles-for-women-2026",
+          "publishedOn": "2026-12-24T13:00:00.000Z",
+          "wordCount": 33577,
+          "title": "64 Short Haircuts for Women, As Seen on Celebrities",
+          "imageUrl": "https://assets.vogue.com/photos/6b1c8223b640499d8e3e192e/16:9/w_1280,c_limit/2255393554"
+        },
+        {
+          "id": "6b0f39feb515117e6ec89b96",
+          "author": "Hannah Jackson",
+          "description": "Our audience definitely plays favorites: Vogue readers’ favorite celebrities include touring singers, booked-and-busy actors, and a couple of our own cover stars.",
+          "link": "https://www.vogue.com/article/vogue-readers-10-favorite-stylish-celebrities-2026",
+          "publishedOn": "2026-12-24T13:00:00.000Z",
+          "wordCount": 30972,
+          "title": "The 10 Stylish Celebrities Vogue Readers Couldn’t Get Enough of in 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b24451697821f6c36d6d4b5/16:9/w_1280,c_limit/Stylish_Celebs.jpg"
+        },
+        {
+          "id": "681a5a3217f82acd59d76c0c",
+          "author": "Conçetta Ciarlo",
+          "description": "From demure to bold, the best powder blush formulas are buildable and blendable—wear them on their own, or atop your favorite liquid and cream formulas.",
+          "link": "https://www.vogue.com/article/best-powder-blushes",
+          "publishedOn": "2026-12-24T12:00:00.000Z",
+          "wordCount": 36061,
+          "title": "The 11 Best Powder Blushes for a Flush That Actually Lasts",
+          "imageUrl": "https://assets.vogue.com/photos/6807ce6686ff0dc2389cb169/16:9/w_1280,c_limit/GS11176744.jpg"
+        },
+        {
+          "id": "6b29d317b2de5e84966d96e5",
+          "author": "Alex Jhamb Burns",
+          "description": "With just a few days left in the year, Chloe gathered two of Vogue’s most cultured writers and editors, Marley Marius and Emma Specter, to look back on the best films, shows, albums, and other happenings of 2026.",
+          "link": "https://www.vogue.com/article/on-the-podcast-the-best-in-2026-culture-club-kid-jane-austen-adaptations-dudamania-and-more",
+          "publishedOn": "2026-12-24T11:30:00.000Z",
+          "wordCount": 25439,
+          "title": "On the Podcast: Club Kid, Jane Austen Adaptations, Dudamania, and More Cultural Highlights of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b2cb2097fac8a09ec00b399/16:9/w_1280,c_limit/P&P_Episodic_Image_91.jpg"
+        },
         {
           "id": "6b1bbcec4aa234f2118b43e3",
           "author": null,
@@ -8885,6 +9115,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMijgFBVV95cUxQQmQ4Vk5hMTJjeEVLTHpXRnZtR25mRWt3eWtnbDNPTjBYaFU1SElOTXp6bG80M2NvbDhQTGhOMzJlejV4V1dJMGhwei1ZZFFUalJqUU1BWVhRTmhUWlhVYlFlc3pBSTFyeHRKLTJtdlpDSk1IQWxZei16YW5yLUlVMlZ1Y2FDTkJacFJJZHV3",
+          "author": null,
+          "description": "Happenings around the Perham area, Dec. 24-Jan. 3  Perham Focus",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQmQ4Vk5hMTJjeEVLTHpXRnZtR25mRWt3eWtnbDNPTjBYaFU1SElOTXp6bG80M2NvbDhQTGhOMzJlejV4V1dJMGhwei1ZZFFUalJqUU1BWVhRTmhUWlhVYlFlc3pBSTFyeHRKLTJtdlpDSk1IQWxZei16YW5yLUlVMlZ1Y2FDTkJacFJJZHV3?oc=5",
+          "publishedOn": "2026-12-24T12:01:04.000Z",
+          "wordCount": 12722,
+          "title": "Happenings around the Perham area, Dec. 24-Jan. 3 - Perham Focus",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMipwFBVV95cUxQZGpYaWFySnhTeHpMTHJYdU1CT2hFTlJ3RGM5ZzNJN0FJLUZvdUZaZi16RGU1T0JiaGdLWlBhWXdEZkJkd0JwaTM0bkw2V0hObGJhWkZ1THVFUlZPVHd4alZ6di00anVLSmViZ0pzeTVXOUZLdUNvNDNpVDdLSHJuUWNJRkxzR3hlOXRicnRIazNiS3N2NkR4bU5KQzd2MUtLdVFrU0lxb9IBygFBVV95cUxNalNWX2pOeGFJNDA4V0t6ak96LVhyWU1qOUdrOW43RmxtUTNhT1lmTUhnVi04UjlEaWN2UkNrQlBiT21vV3ZrRXNoVU1LRVM4ZllCV29HR0FsNkNMdmxDeWpiMExTNjM4Z0pxV0ZKZE84OFk3ZHNIMnZ4VnUyZFVTOU82bGRqcWxHZ1BwNUFrYVpXb21Uck1wR2VUQ2taMWhHUVlURFU0dEM2Y3FaVk9vUXpsSnFoREFjUm1vSVJvYlI4aG1tRGV0aW5n",
           "author": null,
           "description": "Ring In 2027 With A New Year's Eve Roller-Skating Party In Fountain Valley  Patch",
@@ -9452,16 +9692,6 @@
           "publishedOn": "2026-12-03T19:03:52.000Z",
           "wordCount": 12706,
           "title": "Roller skating club invites people to give skating a try - The Blue Banner",
-          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        {
-          "id": "CBMidEFVX3lxTE95c0ZjeEJOZVJyV09UeUl5UXByU1lRZDkxNDJMUjVETW83R19waFhkWVlEMUd5Mlc5VzlQN2M5VW9kcXRxb3FzRHRUcloxdEZXaUFScGNmaDFKWXBJbDVrNDlnV2hkN290UElXMTJXTFktWmJ6",
-          "author": null,
-          "description": "Wheels up: A D.C. historian is working to keep roller skating alive in the District  The 51st",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95c0ZjeEJOZVJyV09UeUl5UXByU1lRZDkxNDJMUjVETW83R19waFhkWVlEMUd5Mlc5VzlQN2M5VW9kcXRxb3FzRHRUcloxdEZXaUFScGNmaDFKWXBJbDVrNDlnV2hkN290UElXMTJXTFktWmJ6?oc=5",
-          "publishedOn": "2026-11-25T08:00:00.000Z",
-          "wordCount": 12706,
-          "title": "Wheels up: A D.C. historian is working to keep roller skating alive in the District - The 51st",
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         }
       ]
@@ -10250,6 +10480,16 @@
       "siteUrl": "https://tinybuddha.com/",
       "articles": [
         {
+          "id": "https://tinybuddha.com/?p=463050",
+          "author": "Robert S. Mooshagian",
+          "description": "“You must love in such a way that the person you love feels free.” ~Thich Nhat Hanh\nI spent a long time believing that if I cared enough about something, I needed to keep pushing until it was fixed.\nAn unanswered message called for another message. A disagreement called for a clearer explanation. If I thought someone misunderstood me, I kept talking until I believed I had made myself understood.\nThat habit came from a place I once considered admirable. I didn’t want to give up on people. I wanted to show commitment through effort.\nEventually I had to …",
+          "link": "https://tinybuddha.com/blog/why-giving-someone-space-can-be-a-powerful-act-of-love/",
+          "publishedOn": "2026-12-24T16:22:48.000Z",
+          "wordCount": 9341,
+          "title": "Why Giving Someone Space Can Be a Powerful Act of Love",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Distance.png"
+        },
+        {
           "id": "https://tinybuddha.com/?p=463029",
           "author": "Christina Wong",
           "description": "“What we do see depends mainly on what we look for.” ~John Lubbock\nI was a very quiet child.\nI observed before I spoke and didn’t always know how to advocate for myself. I was so uncomfortable speaking up that, at restaurants, I would often whisper my order to my brother and have him order for me.\nI was physically small for my age too, and people commented on it often. Somewhere along the way, “small” stopped feeling like a description and started becoming part of how I understood myself.\nI began to associate being louder, more outgoing, and more …",
@@ -10443,6 +10683,46 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245269",
+          "author": "Andy Corbley",
+          "description": "A new pastime is taking root across the world thanks to a software designer who loves old trees. Ancient Trees is an app that lets you see which old or quirky trees are nearby in your area, and which are “worth a detour,” as the designer, Hidde Burgmans, always says. He planted this digital seed […]\nThe post Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’ appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+          "publishedOn": "2026-12-24T20:00:59.000Z",
+          "wordCount": 8423,
+          "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Harlington-Yew-of-London-credit-Ethan-Doyle-White-CC-BY-SA-4.0.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245309",
+          "author": "Andy Corbley",
+          "description": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises. Over the past decade, Seoul scientists have recorded the gradual return of the Eurasian river otter to the Han River, with a solitary individual in 2016 growing to at least […]\nThe post Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+          "publishedOn": "2026-12-24T16:30:59.000Z",
+          "wordCount": 8798,
+          "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-pair-of-otters-in-the-Han-River-in-Seoul-Image-by-©-hangnamori-via-iNaturalist-CC-BY-NC-4.0.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245234",
+          "author": "Daniel Kuhn",
+          "description": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children’s grandmother, then gave the shivering kids their own sweatshirts. Kevin Dennis, George Ridener and Michael Talley are serving time for low-level felonies at  Logan County Detention Center in […]\nThe post Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother  appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+          "publishedOn": "2026-12-24T15:00:26.000Z",
+          "wordCount": 8612,
+          "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=244856",
+          "author": "Daniel Kuhn",
+          "description": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together under one roof with their family. The boys arrived on Dec. 27, 2024, at 23 weeks and 4 days by emergency C-section, […]\nThe post Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+          "publishedOn": "2026-12-24T13:00:09.000Z",
+          "wordCount": 8709,
+          "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Brown-family-at-home-courtesy-of-Jason-Brown.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/events061224/",
           "author": "Good News Network",
@@ -11492,16 +11772,6 @@
           "wordCount": 8884,
           "title": "Land Returned to Native American Ownership 400 Years After the First Thanksgiving",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/1280px-Waiting_for_Sunset_14287123165.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/events061125/",
-          "author": "Good News Network",
-          "description": "121 years ago today, American photographer Alfred Stieglitz opened the Little Galleries of the Photo-Secession at 291 Fifth Avenue in NYC. This small gallery helped bring art photography to the same stature in America as painting and sculpture, exhibiting famous early photographers like Edward Steichen, Alvin Langdon Coburn, Gertrude Käsebier, and Clarence H. White. But, […]\nThe post Good News in History, November 25 appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/events061125/",
-          "publishedOn": "2026-11-25T08:00:00.000Z",
-          "wordCount": 9583,
-          "title": "Good News in History, November 25",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/The-Little-Galleries-at-291-credit-Alfred-Stieglitz-public-domain-Copy.webp"
         }
       ]
     },
