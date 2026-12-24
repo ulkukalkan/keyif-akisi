@@ -1143,6 +1143,36 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "author": null,
+          "description": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+          "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+          "publishedOn": "2026-12-24T10:00:00.000Z",
+          "wordCount": 3942,
+          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=1024&h=576&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+          "publishedOn": "2026-12-24T05:05:00.000Z",
+          "wordCount": 2851,
+          "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=690&h=1024&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+          "author": null,
+          "description": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+          "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+          "publishedOn": "2026-12-23T22:42:08.000Z",
+          "wordCount": 3656,
+          "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG?w=1024&h=1024&fit=clip"
+        },
+        {
           "id": "https://www.nasa.gov/?p=1074293",
           "author": "Jet Propulsion Laboratory",
           "description": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
@@ -1849,6 +1879,36 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "author": null,
+          "description": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "publishedOn": "2026-12-24T10:50:37.000Z",
+          "wordCount": 3195,
+          "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "author": null,
+          "description": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]",
+          "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+          "publishedOn": "2026-12-23T21:40:44.000Z",
+          "wordCount": 4258,
+          "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STKB355_SPACEX_C.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "author": null,
+          "description": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously [&#8230;]",
+          "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "publishedOn": "2026-12-23T21:09:22.000Z",
+          "wordCount": 5238,
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/HaP6QUwbsAAtafc.jpeg?quality=90&strip=all&crop=0%2C10.737777045019%2C100%2C78.524445909961&w=1200"
+        },
         {
           "id": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
           "author": null,
@@ -3027,6 +3087,16 @@
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
         {
+          "id": "https://techcrunch.com/?p=3203388",
+          "author": "Amanda Silberling",
+          "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "publishedOn": "2026-12-23T22:19:38.000Z",
+          "wordCount": 3337,
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594"
+        },
+        {
           "id": "https://techcrunch.com/?p=3203045",
           "author": "Tim Fernholz",
           "description": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
@@ -3035,6 +3105,16 @@
           "wordCount": 3708,
           "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
           "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/09/53202070940_ea57312b1a_k.jpg?resize=1200,800"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3203112",
+          "author": "Zack Whittaker",
+          "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+          "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "publishedOn": "2026-12-23T18:12:10.000Z",
+          "wordCount": 3078,
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800"
         },
         {
           "id": "https://techcrunch.com/?p=3203042",
@@ -3963,6 +4043,21 @@
       "feedUrl": "https://fashionista.com/.rss/excerpt/",
       "siteUrl": "https://fashionista.com",
       "articles": [
+        {
+          "id": "https://fashionista.com/2026/12/accessories-council-ac-is-hiring-an-editorial-business-operations-coordinator-in-new-york-ny",
+          "author": "Winnie Liu",
+          "description": "This multifaceted position requires an exceptionally organized, detail-oriented and dependable individual who can effectively manage multiple responsibilities, prioritize deadlines and ensure consistent follow through across various initiatives.",
+          "link": "https://fashionista.com/2026/12/accessories-council-ac-is-hiring-an-editorial-business-operations-coordinator-in-new-york-ny",
+          "publishedOn": "2026-12-23T22:16:54.000Z",
+          "wordCount": null,
+          "title": "Accessories Council (Ac) Is Hiring An Editorial & Business Operations Coordinator In New York, NY",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/MjIxODMzMTUzNjA0NDk0Nzg1/accessories-council-logo.png?profile=rss",
+            "length": "2284",
+            "type": "image/png"
+          },
+          "imageUrl": "https://fashionista.com/.image/MjIxODMzMTUzNjA0NDk0Nzg1/accessories-council-logo.png?profile=rss"
+        },
         {
           "id": "https://fashionista.com/2026/12/coile-crown-hair-care-brand",
           "author": "Fashionista",
@@ -5366,6 +5461,26 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238929510",
+          "author": "Jonah Flicker",
+          "description": "Dúchas is a 3-year-old single malt Irish whiskey.",
+          "link": "https://robbreport.com/food-drink/spirits/titanic-distillers-first-irish-whiskey-belfast-in-a-century-1238929510/",
+          "publishedOn": "2026-12-23T22:00:00.000Z",
+          "wordCount": 8645,
+          "title": "This Irish Whiskey Distillery Just Dropped Belfast’s First Single Malt in Nearly a Century",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Duchas_Whiskey.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238929569&preview=true&preview_id=1238929569",
+          "author": "Nicole Hoey",
+          "description": "Eve's aircraft completed the full transition to wing-borne flight.",
+          "link": "https://robbreport.com/motors/aviation/eve-evtol-wing-flight-transition-1238929569/",
+          "publishedOn": "2026-12-23T21:00:00.000Z",
+          "wordCount": 8501,
+          "title": "This Brazilian Start-Up Is One Step Closer to Getting Its eVTOL in the Skies",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/eve-evtol-test-flight.png?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238924232&preview=true&preview_id=1238924232",
           "author": "Mike DeSimone and Jeff Jenssen",
           "description": "The cashmere connoisseur has been making small-production luxury wine in the Umbrian village called Solomeo.",
@@ -6172,6 +6287,106 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b1bbcec4aa234f2118b43e3",
+          "author": null,
+          "description": "Romeo Gigli Spring 1996 Ready-to-Wear collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/spring-1996-ready-to-wear/romeo-gigli",
+          "publishedOn": "2026-12-24T11:26:43.000Z",
+          "wordCount": 39406,
+          "title": "Romeo Gigli Spring 1996 Ready-to-Wear",
+          "imageUrl": "https://assets.vogue.com/photos/6b25120831fbcb3e440c1e47/16:9/pass/00008-romeo-gigli-spring-1996-ready-to-wear-CN10074053.jpg"
+        },
+        {
+          "id": "6667551bcc4632b1ee18e921",
+          "author": "Hannah Jackson",
+          "description": "We at Vogue consider ourselves dedicated and discerning shoppers—and we’ve decided not to gatekeep our favorite spots in New York City.",
+          "link": "https://www.vogue.com/article/the-best-shopping-in-nyc-according-to-vogue-staffers",
+          "publishedOn": "2026-12-24T11:00:00.000Z",
+          "wordCount": 35185,
+          "title": "The Best Shopping in NYC, According to Vogue Staffers",
+          "imageUrl": "https://assets.vogue.com/photos/6aa696c4fcd6536429f7301a/16:9/w_1280,c_limit/_MG_0423.JPEG"
+        },
+        {
+          "id": "5e7a0f383d2fb10008ff35b5",
+          "author": "Nicole Kliest, Christina Holevas",
+          "description": "Consider the best sweatsuits for women as a comfy-chic option to wear at home or out. Shop Vogue-approved matching sweatsuits, from Nike to Skims and Varley.",
+          "link": "https://www.vogue.com/article/matching-sweatsuits-athleisure",
+          "publishedOn": "2026-12-24T11:00:00.000Z",
+          "wordCount": 29479,
+          "title": "15+ Best Matching Sweatsuits for Women to Shop Now",
+          "imageUrl": "https://assets.vogue.com/photos/6b22a97607c14f87082420fc/16:9/w_1280,c_limit/EVERYDAY_LUXURIES_116209_38337_on_0016.jpeg"
+        },
+        {
+          "id": "6b119e06bf03f952958b4237",
+          "author": "Alice Newbold",
+          "description": "Naked dressing is still the norm and Carolyn Bessette-Kennedy was the muse of the year. These are the biggest red-carpet fashion trends of 2026.",
+          "link": "https://www.vogue.com/article/the-5-biggest-red-carpet-trends-of-2026",
+          "publishedOn": "2026-12-24T11:00:00.000Z",
+          "wordCount": 28553,
+          "title": "The 5 Biggest Red Carpet Trends Of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b119e06f9979db0517cdccb/16:9/w_1280,c_limit/AN-vogue-171126.gif"
+        },
+        {
+          "id": "6b2cecdc659bac8876ddc144",
+          "author": "Lisa Stardust",
+          "description": "Five eclipses, three Mercury retrogrades, and Jupiter’s move into Virgo promise a gentler, more grounded 2027. Read your horoscope here.",
+          "link": "https://www.vogue.com/article/major-astrological-events-of-2027-every-star-sign",
+          "publishedOn": "2026-12-24T10:17:38.000Z",
+          "wordCount": 29568,
+          "title": "The Major Astrological Events Coming in 2027—and What They Mean for Your Star Sign",
+          "imageUrl": "https://assets.vogue.com/photos/5beefa3bd7bb602d5f30e462/16:9/w_1280,c_limit/00-story-astrology.jpg"
+        },
+        {
+          "id": "6765c0da7ede9981eb2d541e",
+          "author": "Emily Chan",
+          "description": "Princess Diana famously didn’t enjoy spending Christmas with the royals, yet always turned up impeccably dressed. Revisit Princess Diana’s best Christmas Day outfits to date.",
+          "link": "https://www.vogue.com/slideshow/princess-diana-christmas-day-looks",
+          "publishedOn": "2026-12-24T10:01:37.000Z",
+          "wordCount": 25359,
+          "title": "All of Princess Diana’s Best Christmas Day Looks",
+          "imageUrl": "https://assets.vogue.com/photos/6765c0cfe43a4cf55d9b0d91/16:9/w_1280,c_limit/EC-VOGUK-121124-DIANA.jpg"
+        },
+        {
+          "id": "6b294d4efd3bd65f20ea9ac1",
+          "author": "Radhika Seth",
+          "description": "“Emily in Paris” costume designer Marylin Fitoussi talks us through the fashion of the final season, from Emily’s unexpected final look to her all-time favorite “Emily in Paris” outfit.",
+          "link": "https://www.vogue.com/article/emily-in-paris-season-six-costumes",
+          "publishedOn": "2026-12-24T06:46:21.000Z",
+          "wordCount": 31125,
+          "title": "‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale",
+          "imageUrl": "https://assets.vogue.com/photos/6b294d4d3cc272fbd77dd5f5/16:9/w_1280,c_limit/EIP_Unit_02158R.jpg"
+        },
+        {
+          "id": "693a0bef2e1c6d4ac7f42e86",
+          "author": "Dalya Benor, Andrea Zendejas",
+          "description": "From emerging contemporary label to luxury classics, these are the top-shopped, top-clicked, and most-wanted handbags of 2026.",
+          "link": "https://www.vogue.com/top-shopped-handbags-2026",
+          "publishedOn": "2026-12-23T22:14:04.000Z",
+          "wordCount": 35473,
+          "title": "The Results Are In: These Were 2026’s Top-Shopped Handbags",
+          "imageUrl": "https://assets.vogue.com/photos/6b2c4731cb8879c636687863/16:9/w_1280,c_limit/v3.jpg"
+        },
+        {
+          "id": "6b2296f4ad22e6ecd852050e",
+          "author": "Anna Cafolla",
+          "description": "As our obsession with fashion’s past reached fever pitch in 2026, Vogue speaks to celebrity stylists, vintage dealers, and industry experts about the pleasures and pitfalls of the archive—and what we’ll be hunting for in 2027.",
+          "link": "https://www.vogue.com/article/a-year-in-vintage-2026",
+          "publishedOn": "2026-12-23T22:13:59.000Z",
+          "wordCount": 30106,
+          "title": "Tom Ford Gucci, CBK Mania, and Archive Fatigue: The Year in Vintage",
+          "imageUrl": "https://assets.vogue.com/photos/6b23f55feccccfc051b0e4b3/16:9/w_1280,c_limit/GettyImages-2305734807.jpg"
+        },
+        {
+          "id": "6b25b106b482093474d9c26c",
+          "author": "Violet Hayward",
+          "description": "Yes, your daily coffee probably contains mold in the form of mycotoxins. Vogue tapped three experts to break down whether drinking your daily coffee is bad for you, what mold-free coffee is, and the potential benefits of drinking it.",
+          "link": "https://www.vogue.com/article/mold-free-coffee",
+          "publishedOn": "2026-12-23T21:00:00.000Z",
+          "wordCount": 26616,
+          "title": "What Exactly Is Mold-Free Coffee? 3 Experts Break It Down",
+          "imageUrl": "https://assets.vogue.com/photos/6b25b28526dfda528362fe25/16:9/w_1280,c_limit/2236039038"
+        },
         {
           "id": "6b2a9b8cda6b04ec1184c30c",
           "author": null,
@@ -8670,6 +8885,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMipwFBVV95cUxQZGpYaWFySnhTeHpMTHJYdU1CT2hFTlJ3RGM5ZzNJN0FJLUZvdUZaZi16RGU1T0JiaGdLWlBhWXdEZkJkd0JwaTM0bkw2V0hObGJhWkZ1THVFUlZPVHd4alZ6di00anVLSmViZ0pzeTVXOUZLdUNvNDNpVDdLSHJuUWNJRkxzR3hlOXRicnRIazNiS3N2NkR4bU5KQzd2MUtLdVFrU0lxb9IBygFBVV95cUxNalNWX2pOeGFJNDA4V0t6ak96LVhyWU1qOUdrOW43RmxtUTNhT1lmTUhnVi04UjlEaWN2UkNrQlBiT21vV3ZrRXNoVU1LRVM4ZllCV29HR0FsNkNMdmxDeWpiMExTNjM4Z0pxV0ZKZE84OFk3ZHNIMnZ4VnUyZFVTOU82bGRqcWxHZ1BwNUFrYVpXb21Uck1wR2VUQ2taMWhHUVlURFU0dEM2Y3FaVk9vUXpsSnFoREFjUm1vSVJvYlI4aG1tRGV0aW5n",
+          "author": null,
+          "description": "Ring In 2027 With A New Year's Eve Roller-Skating Party In Fountain Valley  Patch",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZGpYaWFySnhTeHpMTHJYdU1CT2hFTlJ3RGM5ZzNJN0FJLUZvdUZaZi16RGU1T0JiaGdLWlBhWXdEZkJkd0JwaTM0bkw2V0hObGJhWkZ1THVFUlZPVHd4alZ6di00anVLSmViZ0pzeTVXOUZLdUNvNDNpVDdLSHJuUWNJRkxzR3hlOXRicnRIazNiS3N2NkR4bU5KQzd2MUtLdVFrU0lxb9IBygFBVV95cUxNalNWX2pOeGFJNDA4V0t6ak96LVhyWU1qOUdrOW43RmxtUTNhT1lmTUhnVi04UjlEaWN2UkNrQlBiT21vV3ZrRXNoVU1LRVM4ZllCV29HR0FsNkNMdmxDeWpiMExTNjM4Z0pxV0ZKZE84OFk3ZHNIMnZ4VnUyZFVTOU82bGRqcWxHZ1BwNUFrYVpXb21Uck1wR2VUQ2taMWhHUVlURFU0dEM2Y3FaVk9vUXpsSnFoREFjUm1vSVJvYlI4aG1tRGV0aW5n?oc=5",
+          "publishedOn": "2026-12-23T21:32:25.000Z",
+          "wordCount": 12722,
+          "title": "Ring In 2027 With A New Year's Eve Roller-Skating Party In Fountain Valley - Patch",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMiwgFBVV95cUxON0JkT1FCMER6bC03V3M2eVZ1bXdsNkUzRU9iQTN2NGJ1anQ2X3EzMS1hZ2otaWdfVTdrM2pOZGhqcDFXTldObFJuaVl5bVBwVWpsblNJT0xKX1dUNWxXWVRxVC1WYnUtZEU3c3laRXVGaXRIYUVvMDJfajVyZVMwZk80OGJRQlYwRUNMeXBuNThGZUZsSjBmbFhFUFpyZVdudnlQcXJCRzZPc3BETV9sckdUcDRCYTQ2aGI2aTd5a0RSQQ",
           "author": null,
           "description": "BPD in the Community: District B-3 Hosts Holiday Party at Chez Vous Roller Skating Rink  Boston Police Department (.gov)",
@@ -9598,6 +9823,16 @@
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
         {
+          "id": "https://www.themarginalian.org/?p=87970",
+          "author": "Maria Popova",
+          "description": "Enchantment, J.R.R. Tolkien believed, is “as necessary for the health and complete functioning of the Human as is sunlight for physical life.” But enchantment is a story we tell ourselves that tells us back to ourselves, and like every story, it can be true or false. Love is the most powerful enchantment we know, the most transformative if true and the most dangerous if false. “When we are falsely enchanted, we desire either to possess the enchanting being or be possessed by it,” W.H. Auden observed in one of the most insightful things I have ever read, adding the haunting… read article",
+          "link": "https://www.themarginalian.org/2026/12/23/love-enchantment/",
+          "publishedOn": "2026-12-24T02:11:18.000Z",
+          "wordCount": 2994,
+          "title": "How to Fall in Love Better: A Field Guide to Enlightened Enchantment",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2020/01/elizabethblackwell_curiousherbal_poppy0.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
           "id": "https://www.themarginalian.org/?p=88640",
           "author": "Maria Popova",
           "description": "It is an admirable thing, exerting a disciplined effort along the vector of your dreams and desires. A rewarded thing, in a culture that has replaced religion with achievement as its chief distraction from mortality. But some of the things most worth having — creativity, presence, love — slip further and further away the more purposefully you reach for them. They are not things achieved by striving, not things achieved at all, but things that fall into the open palm once the fist of effort is finally released. A century ago, the German philosopher Eugen Herrigel (March 20, 1884–April 18,… read article",
@@ -10006,16 +10241,6 @@
           "wordCount": 2119,
           "title": "Nobel-Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life",
           "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/11/woodpecker.jpg?fit=1200%2C630&ssl=1"
-        },
-        {
-          "id": "https://www.themarginalian.org/?p=88482",
-          "author": "Maria Popova",
-          "description": "Music is the hand of silence cupped to hold the feeling of being alive, lifted to the lips and tasted. What differentiates music from noise is the touch of silence — the deliberate interstices between the tones, the still points in the rush of sound. As in music, so in life: “Listen to the silence inside the illusion of the world,” Jack Kerouac wrote to his first wife turned lifelong friend in reckoning with the meaning of life, “and you will remember the lesson you forgot.” Silence is the listening presence through which you hear the music of your own… read article",
-          "link": "https://www.themarginalian.org/2026/11/24/silence-and-love/",
-          "publishedOn": "2026-11-24T22:02:53.000Z",
-          "wordCount": 2094,
-          "title": "Silence and Love",
-          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/11/Silence_by_MariaPopova_cropped.jpg?fit=1200%2C630&ssl=1"
         }
       ]
     },
@@ -10218,6 +10443,16 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/events061224/",
+          "author": "Good News Network",
+          "description": "58 years ago today, the crew of Apollo 8 entered orbit around the Moon, the first humans to do so. While onboard, three astronauts—Frank Borman, Jim Lovell, and William Anders, saw the vaunted “far side” of the Moon, and took the Earthrise picture. The crew orbited the Moon 10 times over the course of 20 […]\nThe post Good News in History, December 24 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061224/",
+          "publishedOn": "2026-12-24T08:00:00.000Z",
+          "wordCount": 9313,
+          "title": "Good News in History, December 24",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/Earthrise-taken-by-Apollo-8-credit-public-domain.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245266",
           "author": "Andy Corbley",
@@ -11267,46 +11502,6 @@
           "wordCount": 9583,
           "title": "Good News in History, November 25",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/The-Little-Galleries-at-291-credit-Alfred-Stieglitz-public-domain-Copy.webp"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243877",
-          "author": "Andy Corbley",
-          "description": "A major success in population-scale control of mosquito-borne viruses comes now from Brazil, where schoolchildren are enjoying a 68% lower risk of such diseases. The trial tested the largely-proven method of releasing mosquitoes infected with Wolbachia bacteria, which inhibits the insect’s ability to spread viruses like dengue, Zika, and chikungunya. Trialed over 4 years in […]\nThe post Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/major-success-sees-viral-infections-fall-68-in-brazil-after-releasing-wolbachia-infected-mosquitoes/",
-          "publishedOn": "2026-11-24T20:29:57.000Z",
-          "wordCount": 8704,
-          "title": "Major Success Sees Viral Infections Fall 68% in Brazil After Releasing Wolbachia-Infected Mosquitoes",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2015/07/mosquito-Aedes_Albopictus-publicdomain.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243879",
-          "author": "Andy Corbley",
-          "description": "A Canadian man is writing a coda into the lives of scrapped musical instruments by using them to offer a free lunch to his feathered neighbors. A nibble of corn or seed comes with no strings attached at the Frets and Feathers Cafe, run by retired teacher Rob Burke from Prince Edward Island. The former […]\nThe post Retired Teacher Turns Retired Musical Instruments into Bird Feeders (LOOK) appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/retired-teacher-turns-retired-musical-instruments-into-bird-feeders-look/",
-          "publishedOn": "2026-11-24T16:30:36.000Z",
-          "wordCount": 8443,
-          "title": "Retired Teacher Turns Retired Musical Instruments into Bird Feeders (LOOK)",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Credit-Rob-Burke-retrieved-from-Facebook.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243682",
-          "author": "Daniel Kuhn",
-          "description": "What began as an 11-year-old boy’s promise to his mother has launched ‘Thanksgiving Heroes,’ a nationwide effort to bring holiday meals to those in need. This year, they will feed 3,600 families in Utah alone. Rob Adams, founder of Thanksgiving Heroes, grew up as the oldest of six children in South Texas. For a stretch […]\nThe post A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/thanksgiving-heroes-rob-adams-childhood-promise/",
-          "publishedOn": "2026-11-24T12:52:48.000Z",
-          "wordCount": 8728,
-          "title": "A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/1280px-Gfp-thanksgiving-turkey.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243871",
-          "author": "Andy Corbley",
-          "description": "The coconut palm is often called the Tree of 1,000 Uses, though ‘school tuition voucher’ is not typically one of those 1,000. Yet the Faith Christian Academy in Micronesia is, in fact, accepting coconuts in lieu of tuition costs—to help ease the financial burden on families while making use of the ubiquitous fruits that pile […]\nThe post Charity Swaps Tuition Fees for Coconuts So Every Islander Can Afford School appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
-          "publishedOn": "2026-11-24T12:30:30.000Z",
-          "wordCount": 9096,
-          "title": "Charity Swaps Tuition Fees for Coconuts So Every Islander Can Afford School",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/FCA-students-Shaya-Lani-and-Joyleen-with-coconuts.jpg"
         }
       ]
     },
