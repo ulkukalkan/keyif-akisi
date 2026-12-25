@@ -1183,6 +1183,16 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+          "publishedOn": "2026-12-25T05:05:00.000Z",
+          "wordCount": 3084,
+          "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip"
+        },
+        {
           "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
           "author": null,
           "description": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
@@ -3196,6 +3206,16 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3203542",
+          "author": "Amanda Silberling",
+          "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+          "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "publishedOn": "2026-12-24T22:32:42.000Z",
+          "wordCount": 3871,
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860"
+        },
         {
           "id": "https://techcrunch.com/?p=3203041",
           "author": "Amanda Silberling",
@@ -6438,6 +6458,116 @@
       "siteUrl": "https://www.vogue.com",
       "articles": [
         {
+          "id": "6b1bbd11b74209227aa8e0f8",
+          "author": null,
+          "description": "Romeo Gigli Spring 1999 Ready-to-Wear collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/romeo-gigli",
+          "publishedOn": "2026-12-25T11:26:56.000Z",
+          "wordCount": 38110,
+          "title": "Romeo Gigli Spring 1999 Ready-to-Wear",
+          "imageUrl": "https://assets.vogue.com/photos/6b23afc9a9a6ddfe68b26883/16:9/pass/00001-romeo-gigli-spring-1999-ready-to-wear-CN10074071.jpg"
+        },
+        {
+          "id": "65846718b921582006cc8be5",
+          "author": "Emily Chan",
+          "description": "From her burgundy Catherine Walker coat dress to her plaid Miu Miu coat, Kate Middleton, the Princess of Wales, never fails to nail the Christmas Day dress code. See all of Kate Middleton’s Christmas Day outfits to date.",
+          "link": "https://www.vogue.com/slideshow/kate-middleton-christmas-day-looks",
+          "publishedOn": "2026-12-25T11:13:43.000Z",
+          "wordCount": 25354,
+          "title": "Every Outfit Kate Middleton Has Worn on Christmas Day",
+          "imageUrl": "https://assets.vogue.com/photos/658467081b84bf1439e16a32/16:9/w_1280,c_limit/CCHRISTMAS-ECHAN-HOLDER.jpg"
+        },
+        {
+          "id": "6b22dfda4a1636ebd03c40eb",
+          "author": "Irene Kim",
+          "description": "These were the most-saved images of 2026 on the Vogue app.",
+          "link": "https://www.vogue.com/slideshow/the-most-saved-images-of-2026",
+          "publishedOn": "2026-12-25T11:00:00.000Z",
+          "wordCount": 23031,
+          "title": "The Most-Saved Vogue Runway Images of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/69ab25b5e452a143d3a973d5/16:9/w_1280,c_limit/00046-givenchy-fall-2026-ready-to-wear-credit-brand.jpg"
+        },
+        {
+          "id": "60a6cc3d6c8abc501c461fbd",
+          "author": "Kristina Rutkowski",
+          "description": "Whether’s it’s yoga, running, or pilates, the brands on our best activewear list—Lululemon, Vuori, Adidas, and Nike—push the limits of performance wear.",
+          "link": "https://www.vogue.com/article/best-activewear",
+          "publishedOn": "2026-12-25T11:00:00.000Z",
+          "wordCount": 33191,
+          "title": "The Best Activewear Brands to Know and Shop in 2027",
+          "imageUrl": "https://assets.vogue.com/photos/6b22db0a4a1636ebd03c3fbb/16:9/w_1280,c_limit/01c365e863a174c631824cd207e98f06735a485e-2000x3000.jpg"
+        },
+        {
+          "id": "6b1e116748f7ae9a93a7ab9a",
+          "author": "Lisa Wong Macabasco",
+          "description": "Costume designer Isabel Van Renterghem reveals how a vintage parachute, sandbags, and military supplies became theatrical costumes in Lukas Dhont’s new World War I film “Coward.”",
+          "link": "https://www.vogue.com/article/how-coward-turned-the-materials-of-war-into-ingenious-costumes",
+          "publishedOn": "2026-12-25T11:00:00.000Z",
+          "wordCount": 28218,
+          "title": "How the Costumes of ‘Coward’ Transformed Military Supplies Into Dresses",
+          "imageUrl": "https://assets.vogue.com/photos/6b1e165425f2f370dd95c465/16:9/w_1280,c_limit/COWARD%20VW%204.jpeg"
+        },
+        {
+          "id": "6b243ea403e6e4e160f560d2",
+          "author": "Christian Allaire",
+          "description": "From A$AP Rocky at Chanel to Madonna at YSL, this year was a great year for stargazing.",
+          "link": "https://www.vogue.com/slideshow/best-front-row-fashion-moments-of-2026",
+          "publishedOn": "2026-12-25T11:00:00.000Z",
+          "wordCount": 26139,
+          "title": "The 43 Best Celebrity Front Row Moments of the Year",
+          "imageUrl": "https://assets.vogue.com/photos/6b24452ba22d6b50aec42360/16:9/w_1280,c_limit/9L1021189%20(1)-1-2.jpg"
+        },
+        {
+          "id": "6181959a9e43a225d28b72a8",
+          "author": "Lilah Ramzi",
+          "description": "Be an informed buyer and learn everything you need to know about the best Gucci handbags.",
+          "link": "https://www.vogue.com/article/gucci-handbags",
+          "publishedOn": "2026-12-25T11:00:00.000Z",
+          "wordCount": 37980,
+          "title": "The Best Gucci Handbags (and Their Histories) to Shop Right Now, From the Jackie to the Borsetto",
+          "imageUrl": "https://assets.vogue.com/photos/6a2acb46e218c6373fb95080/16:9/w_1280,c_limit/gucci101_blendedcollage.jpg"
+        },
+        {
+          "id": "6b13319582cfd4024114c1ab",
+          "author": "Joan Kennedy",
+          "description": "A tour of Vogue’s especially festive, holiday-themed winter covers, pulled from the archive.",
+          "link": "https://www.vogue.com/slideshow/from-the-archives-vogues-most-festive-holiday-covers",
+          "publishedOn": "2026-12-25T11:00:00.000Z",
+          "wordCount": 22967,
+          "title": "From the Archives: Vogue’s Most Festive and Fashionable Holiday Covers",
+          "imageUrl": "https://assets.vogue.com/photos/6b11c406187be9fc2e2e64ba/16:9/w_1280,c_limit/CN00029754%20(1).jpg"
+        },
+        {
+          "id": "6b2e4406630752fc563a2f49",
+          "author": "Lindsay Cohn",
+          "description": "From mahjong nights in Texas to hawk walks in Suffolk, these hotels are turning vacation time into passion-project time.",
+          "link": "https://www.vogue.com/article/hobby-holidays-trend",
+          "publishedOn": "2026-12-25T10:56:57.000Z",
+          "wordCount": 28100,
+          "title": "The ‘Hobby Holiday’ Is Here—Why Travelers Are Planning Trips Around Their Passions",
+          "imageUrl": "https://assets.vogue.com/photos/6b2e44da64e9f30950e1513e/16:9/w_1280,c_limit/VO1126_Birdwatching_04.jpeg"
+        },
+        {
+          "id": "6b2c0c5d261f349aa2800140",
+          "author": "Kerry McDermott",
+          "description": "The subtle but significant shift in the Duchess of Sussex, Meghan Markle’s wardrobe in the wake of the big move has been pretty fascinating to watch. In California, the mum-of-two relied on breezy linen dresses, crisp shirts and easy denim (perfect for tending to the chickens or foraging in the garden with the kids), elevated with Hermès flats and heirloom jewellery. But rural life in Britain looks rather different.",
+          "link": "https://www.vogue.com/article/the-meaning-behind-meghan-markles-great-british-wardrobe-reset",
+          "publishedOn": "2026-12-25T10:33:58.000Z",
+          "wordCount": 26740,
+          "title": "The Meaning Behind Meghan Markle’s Great British Style Reset",
+          "imageUrl": "https://assets.vogue.com/photos/6b2c0c5c27f781f8f667813e/16:9/w_1280,c_limit/BGUK_3755499_002.jpg"
+        },
+        {
+          "id": "6b2850ff66847cd7bba158eb",
+          "author": "Daisy Jones",
+          "description": "This 2005 film hasn’t aged badly. In fact, it may have made even more sense if it were released today.",
+          "link": "https://www.vogue.com/article/i-just-watched-the-family-stone-for-the-first-time-here-are-my-thoughts",
+          "publishedOn": "2026-12-25T10:00:00.000Z",
+          "wordCount": 26395,
+          "title": "I Just Watched ‘The Family Stone’ for the First Time. These Are My Thoughts",
+          "imageUrl": "https://assets.vogue.com/photos/6585d0f16cafd3597fd19a59/16:9/w_1280,c_limit/MCDFAST_FE023.jpg"
+        },
+        {
           "id": "6b2c30b8320465721b9b1259",
           "author": "Shelby Wax",
           "description": "Between antique store cocktails, opera performances, and a private ‘White Christmas’ screening, Tanner Richie and Fletcher Kasell—the designers behind the brand Tanner Fletcher—gave their December wedding the full holiday-movie treatment.",
@@ -9215,6 +9345,16 @@
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         {
+          "id": "CBMiigJBVV95cUxNOFZoX1JPSUNGYlRUcjZkRUg5TmticEt3RjBNbW9xQTU0M3pXTms2U19saHFGMDRBS0E3SFFQN28yZmdkMEZvNktGdzJoV3ZueGJTbjlpVUdxUU5FWWlBUXlLS3BwdVBhR3ZiRzBIaktZdzRzeXFTZ0ZvcE5BVEM2NFdHSjZjandBYVlubWdudHVTSjVJWHJhMmNxTzNYWmI5QWVoTVBwMnotSVViUmVmdEt5LU1WUkVlbVFZcWFoSG5SVjJ5andYNHR3MzNldmdZZzVXajBGeER6YjFXUVRLUVY4S1Z1ZVVPSmtLc2p3Z0kyZGl0VXo2dGFnUjdxVS1aQjVPVDFfTHFBdw",
+          "author": null,
+          "description": "New Citrus Heights arcade brings games and roller skating to longtime rink location  ABC10",
+          "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOFZoX1JPSUNGYlRUcjZkRUg5TmticEt3RjBNbW9xQTU0M3pXTms2U19saHFGMDRBS0E3SFFQN28yZmdkMEZvNktGdzJoV3ZueGJTbjlpVUdxUU5FWWlBUXlLS3BwdVBhR3ZiRzBIaktZdzRzeXFTZ0ZvcE5BVEM2NFdHSjZjandBYVlubWdudHVTSjVJWHJhMmNxTzNYWmI5QWVoTVBwMnotSVViUmVmdEt5LU1WUkVlbVFZcWFoSG5SVjJ5andYNHR3MzNldmdZZzVXajBGeER6YjFXUVRLUVY4S1Z1ZVVPSmtLc2p3Z0kyZGl0VXo2dGFnUjdxVS1aQjVPVDFfTHFBdw?oc=5",
+          "publishedOn": "2026-12-20T08:41:00.000Z",
+          "wordCount": 12722,
+          "title": "New Citrus Heights arcade brings games and roller skating to longtime rink location - ABC10",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMiwwFBVV95cUxNUmQ2TmlRYUUtNTQxLWs1cXFuLU1RZzZ2T3lYUWNaX2NMS3ZyQ1RxVXBnMkdCZVVKQ2Zhc21tOHpkdFZDUDhFbzZnZzg1cTBDcGlLM2ZPaWNPRGhyTzNvTnM3UDBna2Rkckl3V3hpUEN3NEdfR2ZFbGdkMEFRUU9RM182bGxFVXlTWXkwLVBScVpXYU11UG1nRDVFVVlSazNpWk1mbGJpN3NHWUl4allSRFlLOF8xWmtJcElmRjJIOElncmM",
           "author": null,
           "description": "See photos as skaters preview Vortex Roller Rink at old Macy's in Salem  Statesman Journal",
@@ -10618,16 +10758,6 @@
           "wordCount": 9476,
           "title": "How to Let Go of Shame by Embracing Your Dark Side",
           "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2024/04/Man-in-the-dark.png"
-        },
-        {
-          "id": "https://tinybuddha.com/?p=462476",
-          "author": "Kelly Blakey",
-          "description": "“Being myself doesn’t give me unlimited access to somebody else’s attention.”\nI am a talkative person.\nNot “occasionally enjoys conversation” talkative. I can answer a question, take three side roads, remember something from 1987, and still believe I gave you the short version.\nI’m also a helper. When I care about someone, I want to find exactly the right example to make something click. Unfortunately, I have a habit of continuing long after the click.\nFor years, I thought being myself meant showing up with all of that enthusiasm. Now I’m learning something so obvious I’m almost embarrassed it took …",
-          "link": "https://tinybuddha.com/blog/youre-not-too-much-just-because-someone-else-needs-less/",
-          "publishedOn": "2026-11-25T16:19:03.000Z",
-          "wordCount": 9361,
-          "title": "You’re Not Too Much Just Because Someone Else Needs Less",
-          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2024/08/Talking.png"
         }
       ]
     },
@@ -10683,6 +10813,16 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/events061225/",
+          "author": "Good News Network",
+          "description": "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25.\nThe post Good News in History, December 25 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061225/",
+          "publishedOn": "2026-12-25T08:00:00.000Z",
+          "wordCount": 9198,
+          "title": "Good News in History, December 25",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/02/Washington_Crossing_the_Delaware_by_Emanuel_Leutze_MMA-NYC_1851-Copy.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245269",
           "author": "Andy Corbley",
@@ -11732,46 +11872,6 @@
           "wordCount": 9661,
           "title": "Good News in History, November 26",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/Rued-Langgaard.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243922",
-          "author": "Andy Corbley",
-          "description": "Another of the infamous gentleman art thief “Erik the Belgian’s” heists have been solved. For nearly half a century, a 13th-century carving of the Virgin Mary sat in a Spanish police database as an unsolved case. The Romanesque sculpture vanished in 1979 from the Church of San Pedro de Meoz, a small parish in Navarre, […]\nThe post Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/",
-          "publishedOn": "2026-11-25T19:30:55.000Z",
-          "wordCount": 8922,
-          "title": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-13th-century-Virgin-pictured-during-its-handover-in-London-at-the-Embassy-of-Spain-Courtesy-Ministry-of-Foreign-Affairs-European-Union.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243918",
-          "author": "Andy Corbley",
-          "description": "The legendary character of the Silk Road was in full focus recently in Mongolia, where excavations of a nomad’s tomb unearthed objects all the way from Classical Rome. The tomb undoubtedly belonged to an elite individual from the Xiongnu people, a nomadic group that controlled large stretches of Central Asia, Mongolia, and Manchuria for some […]\nThe post Roman Glass Among the Silk Road Treasures Unearthed in Nomadic Noble’s Tomb appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
-          "publishedOn": "2026-11-25T16:30:05.000Z",
-          "wordCount": 8785,
-          "title": "Roman Glass Among the Silk Road Treasures Unearthed in Nomadic Noble’s Tomb",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/An-aerial-view-of-the-tomb-credit-National-Museum-of-Korea.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243894",
-          "author": "Andy Corbley",
-          "description": "Once a year, the owners of a Texas auto-repair shop would refurbish a donated car and then hand the keys to a member of their community in need. But thanks to their generosity and the generosity of others, they’ve been able to turbocharge their giving, with multiple vehicles going out ever year. “One was not […]\nThe post ‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
-          "publishedOn": "2026-11-25T14:00:36.000Z",
-          "wordCount": 8664,
-          "title": "‘Autos for Love’ Owners Delight in Giving Away Cars to Needy Neighbors",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Cathy-and-Dane-Bailey-from-Auto-Experts-of-Colleyville-credit-Autos-for-Love.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243635",
-          "author": "Daniel Kuhn",
-          "description": "More than 400 years after the Pilgrims first explored the Cape Cod area, land belonging to Native Americans was returned to Indigenous ownership.  On October 30, The Nature Conservancy gave roughly 126 acres of salt marsh and natural habitat in Eastham, Massachusetts to the Native Land Conservancy, an Indigenous-led nonprofit based in Mashpee. The land […]\nThe post Land Returned to Native American Ownership 400 Years After the First Thanksgiving appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
-          "publishedOn": "2026-11-25T12:59:08.000Z",
-          "wordCount": 8884,
-          "title": "Land Returned to Native American Ownership 400 Years After the First Thanksgiving",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/1280px-Waiting_for_Sunset_14287123165.jpg"
         }
       ]
     },
@@ -12507,6 +12607,28 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=428985",
+          "author": "Michael Kozlowski",
+          "description": "Winter 2027 brings a packed slate of releases across literary fiction, romantasy, thrillers, and memoirs—from major sequels to debuts hitting shelves between January and March.\nThe post The best Kindle Books coming out in Winter of 2027 first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/book-recommendations/the-best-kindle-books-coming-out-in-winter-of-2027/",
+          "publishedOn": "2026-12-24T21:42:35.000Z",
+          "wordCount": null,
+          "title": "The best Kindle Books coming out in Winter of 2027",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=428982",
+          "author": "Michael Kozlowski",
+          "description": "A new open-source initiative named BookedOS aims to substitute the existing software on E Ink readers, with the BOOX Go 7 being the first supported device. This project offers a free custom ROM that is based on Android 17 and LineageOS 24.\nThe post BookedOS is an Android 17 replacement for BOOX tablets first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/onyx-boox/bookedos-is-an-android-17-replacement-for-boox-tablets/",
+          "publishedOn": "2026-12-24T21:30:57.000Z",
+          "wordCount": null,
+          "title": "BookedOS is an Android 17 replacement for BOOX tablets",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=428975",
           "author": "Michael Kozlowski",
