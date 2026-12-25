@@ -6,6 +6,26 @@
       "siteUrl": "https://www.sciencedaily.com/news/top/",
       "articles": [
         {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+          "author": null,
+          "description": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+          "publishedOn": "2026-12-25T15:33:18.000Z",
+          "wordCount": 2079,
+          "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/humpback-whale-in-greenland-sea.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+          "author": null,
+          "description": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+          "publishedOn": "2026-12-25T13:46:57.000Z",
+          "wordCount": 1686,
+          "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/spiral-galaxy-ngc-4698.webp"
+        },
+        {
           "id": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
           "author": null,
           "description": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking major steps to prepare for a potentially devastating disaster.",
@@ -1929,6 +1949,36 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+          "author": null,
+          "description": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
+          "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+          "publishedOn": "2026-12-25T13:00:00.000Z",
+          "wordCount": 6376,
+          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "author": null,
+          "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "publishedOn": "2026-12-25T12:00:00.000Z",
+          "wordCount": 11514,
+          "title": "Jensen Huang and the dark side of the founder myth",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+          "author": null,
+          "description": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [&#8230;]",
+          "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+          "publishedOn": "2026-12-25T12:00:00.000Z",
+          "wordCount": 9229,
+          "title": "Volkswagen is the canary in China’s automotive coal mine",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200"
+        },
         {
           "id": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
           "author": null,
@@ -6458,6 +6508,36 @@
       "siteUrl": "https://www.vogue.com",
       "articles": [
         {
+          "id": "69c28fb1a5751c6f15ad89df",
+          "author": "Radhika Seth",
+          "description": "The next season’s eight glorious, new episodes can’t come soon enough.",
+          "link": "https://www.vogue.com/article/first-look-bridgerton-season-5",
+          "publishedOn": "2026-12-25T19:56:32.000Z",
+          "wordCount": 25604,
+          "title": "Here’s Your First Look at ‘Bridgerton’ Season 5",
+          "imageUrl": "https://assets.vogue.com/photos/6b2ec8b0f051692ddad5fadf/16:9/w_1280,c_limit/BRIDGERTON_Unit_02001R.jpg"
+        },
+        {
+          "id": "6b25ab2ed62d0041445e7f86",
+          "author": "Jacqueline Kilikita",
+          "description": "From how to use minoxidil for hair growth to the best way to minimise frizz, top trichologists answer six of your biggest hair care questions of 2026, so you can head into 2027 with your healthiest hair ever.",
+          "link": "https://www.vogue.com/article/most-searched-haircare-questions",
+          "publishedOn": "2026-12-25T13:00:00.000Z",
+          "wordCount": 29978,
+          "title": "Trichologists Answer The 6 Most-Searched Haircare Queries Of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b25ad07e7e88536f87530d2/16:9/w_1280,c_limit/2187568014"
+        },
+        {
+          "id": "6b2e5d264e90ac98aae610e1",
+          "author": "Vogue",
+          "description": "The Princess of Wales, Kate Middleton, joined Prince William and their children, Prince George, Princess Charlotte and Prince Louis, at the Christmas morning service at Sandringham, Norfolk, in line with longstanding royal tradition.",
+          "link": "https://www.vogue.com/article/kate-middleton-princess-charlotte-festive-polish-christmas-at-sandringham",
+          "publishedOn": "2026-12-25T12:15:18.000Z",
+          "wordCount": 25616,
+          "title": "Like Mother, Like Daughter: Kate Middleton and Princess Charlotte Bring Festive Polish to Christmas at Sandringham",
+          "imageUrl": "https://assets.vogue.com/photos/6b2e5d24659bac8876ddcec8/16:9/w_1280,c_limit/GettyImages-2311639877.jpg"
+        },
+        {
           "id": "6b1bbd11b74209227aa8e0f8",
           "author": null,
           "description": "Romeo Gigli Spring 1999 Ready-to-Wear collection, runway looks, beauty, models, and reviews.",
@@ -9695,6 +9775,16 @@
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         {
+          "id": "CBMiuAFBVV95cUxQNVBFMFRmNlFwOWlHUi1tRnBZSjc1Mm1FejZ2SVRNVDFvLUx0c3ZqZEZxRTBIVzdQU2tXVW9aMGowRTd2VkZiakc5Q3RTOGdJRjlsUFZidDFrbUpEZERDZFN5QzhJc3dlRE5FVEM2bkphUktLaXM1Q3cwbzFDR291WjQyOXFrOXBRbTRJNEl3SS1kanNQM2ozenBXZndLVmdldVJpZ2libEZfQU5TcWl2a2FwT3hCc1lm",
+          "author": null,
+          "description": "Huntingdon County Community Center ends roller skating, citing safety & less participation  WWCP",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVBFMFRmNlFwOWlHUi1tRnBZSjc1Mm1FejZ2SVRNVDFvLUx0c3ZqZEZxRTBIVzdQU2tXVW9aMGowRTd2VkZiakc5Q3RTOGdJRjlsUFZidDFrbUpEZERDZFN5QzhJc3dlRE5FVEM2bkphUktLaXM1Q3cwbzFDR291WjQyOXFrOXBRbTRJNEl3SS1kanNQM2ozenBXZndLVmdldVJpZ2libEZfQU5TcWl2a2FwT3hCc1lm?oc=5",
+          "publishedOn": "2026-12-15T08:00:00.000Z",
+          "wordCount": 12722,
+          "title": "Huntingdon County Community Center ends roller skating, citing safety & less participation - WWCP",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMilgFBVV95cUxNUjg0SWNqYm5QODJ2SldsOUR6XzNMTDNiSmU1VHJ6Mkw3aE9tQXgtQmNfTk4zQWdTNXlzN2tVLUthbnk3blBZNkM3UGhFcTFVb1Y5a0pRMTNJU3huYUozZTVjb3RxSTZFZXBVazFWM09JNTE0RnljNW81TWEyeTgyeUFvY3lQeGhwTXFia1lqMFZMVTdWZkE",
           "author": null,
           "description": "Roller skating rink rolling into large space at CT mall  Hartford Courant",
@@ -10814,6 +10904,46 @@
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
         {
+          "id": "https://www.goodnewsnetwork.org/?p=245306",
+          "author": "Andy Corbley",
+          "description": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for families in need. Lease End helps drivers make the big decisions at the end of their car lease, but as Christmas rolled around they […]\nThe post Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH) appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+          "publishedOn": "2026-12-25T19:00:31.000Z",
+          "wordCount": 8436,
+          "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/screengrab-Lease-End-via-YouTube.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245314",
+          "author": "Andy Corbley",
+          "description": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was once a major public health problem in Bhutan, […]\nThe post Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+          "publishedOn": "2026-12-25T16:30:16.000Z",
+          "wordCount": 8387,
+          "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Unsplash-collage-.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245215",
+          "author": "Daniel Kuhn",
+          "description": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock. Ten winters later, the Fort Thomas, Kentucky, teen known as “The Sock Kid” is wrapping up his final clothing drive after collecting more than 20,000 winter items over the past decade for those in need. It all started when Silverton noticed an […]\nThe post 17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+          "publishedOn": "2026-12-25T14:00:48.000Z",
+          "wordCount": 8539,
+          "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-26.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=244926",
+          "author": "Daniel Kuhn",
+          "description": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. McCarthy had been mowing lawns for money, seven days a week. That’s how he was supporting himself and his wife, who has not been able to work since suffering a heart attack in 2002. Melbourne content creator Samuel Weidenhofer, known online as […]\nThe post ‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+          "publishedOn": "2026-12-25T13:00:43.000Z",
+          "wordCount": 8568,
+          "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Paul-McCarthy-courtesy-of-Samuel-Weidenhofer-Nathan-Stafford-GoFundMe.webp"
+        },
+        {
           "id": "https://www.goodnewsnetwork.org/events061225/",
           "author": "Good News Network",
           "description": "This daily column at GNN.org features all the good news, anniversaries and notable birthdays from this day in history—December 25.\nThe post Good News in History, December 25 appeared first on Good News Network.",
@@ -11862,16 +11992,6 @@
           "wordCount": 9235,
           "title": "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/mission-joy-1-1.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/events061125-2/",
-          "author": "Good News Network",
-          "description": "105 years ago today, Rued Langgaard’s “Music of the Spheres” (Sfærernes Musik) premiered at Konzerthaus in Karlsruhe, Germany. Replicating a variety of outer spatial senses through the careful and considered multi-movement work, it includes several methods of orchestral composition well ahead of its time. Several of the movements project the sense of vast space and […]\nThe post Good News in History, November 26 appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/events061125-2/",
-          "publishedOn": "2026-11-26T08:00:00.000Z",
-          "wordCount": 9661,
-          "title": "Good News in History, November 26",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/11/Rued-Langgaard.jpg"
         }
       ]
     },
