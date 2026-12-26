@@ -6,6 +6,66 @@
       "siteUrl": "https://www.sciencedaily.com/news/top/",
       "articles": [
         {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+          "author": null,
+          "description": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+          "publishedOn": "2026-12-26T17:47:54.000Z",
+          "wordCount": 2239,
+          "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/humanoid-ai-robot-hologram-screen-solving-physics-math-problems.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+          "author": null,
+          "description": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+          "publishedOn": "2026-12-26T13:54:53.000Z",
+          "wordCount": 2104,
+          "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/colon-cancer.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+          "author": null,
+          "description": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+          "publishedOn": "2026-12-26T12:50:01.000Z",
+          "wordCount": 2098,
+          "title": "Scientists discover a surprising reason why your heart can’t heal itself",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/human-heart-anatomy-health-bandage.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+          "author": null,
+          "description": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes may have grown at astonishing speeds or started life much larger than expected.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+          "publishedOn": "2026-12-26T10:08:27.000Z",
+          "wordCount": 3068,
+          "title": "James Webb spots a monster black hole from the dawn of time",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/ancient-quasar-artists-concept.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+          "author": null,
+          "description": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean life.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+          "publishedOn": "2026-12-26T06:29:17.000Z",
+          "wordCount": 2398,
+          "title": "Arctic sea ice is hiding far more life than scientists expected",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/arctic-ocean-polar-cod-zooplankton.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+          "author": null,
+          "description": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+          "publishedOn": "2026-12-26T04:28:36.000Z",
+          "wordCount": 2432,
+          "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/tomlinsoniella-pedicellata.webp"
+        },
+        {
           "id": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
           "author": null,
           "description": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
@@ -1960,6 +2020,26 @@
       "siteUrl": "https://www.theverge.com",
       "articles": [
         {
+          "id": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "author": null,
+          "description": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still [&#8230;]",
+          "link": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "publishedOn": "2026-12-26T13:00:00.000Z",
+          "wordCount": 7424,
+          "title": "One company says Congress just gave it a green light for deep-sea mining",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+          "author": null,
+          "description": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC [&#8230;]",
+          "link": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+          "publishedOn": "2026-12-26T12:00:00.000Z",
+          "wordCount": 10350,
+          "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0%2C8.5074761983795%2C100%2C82.985047603241&w=1200"
+        },
+        {
           "id": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
           "author": null,
           "description": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
@@ -3266,6 +3346,16 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3203703",
+          "author": "Anthony Ha",
+          "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "publishedOn": "2026-12-26T18:25:12.000Z",
+          "wordCount": 3444,
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859"
+        },
         {
           "id": "https://techcrunch.com/?p=3203654",
           "author": "Rebecca Bellan",
@@ -5681,6 +5771,26 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238924227&preview=true&preview_id=1238924227",
+          "author": "Jason O'Bryan",
+          "description": "A new holiday party drink, perhaps?",
+          "link": "https://robbreport.com/food-drink/spirits/best-black-velvet-recipe-1238924227/",
+          "publishedOn": "2026-12-26T18:00:00.000Z",
+          "wordCount": 9510,
+          "title": "How to Make a Black Velvet, a Champagne-and-Beer Cocktail That’s the Best of Both Worlds",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/black-velvet-cocktail.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238871777&preview=true&preview_id=1238871777",
+          "author": "Mark Ellwood",
+          "description": "This tiny mountainous tax haven features an extraordinary concentration of rare automobiles hidden in its garages.",
+          "link": "https://robbreport.com/motors/cars/andorra-car-collecting-europe-1238871777/",
+          "publishedOn": "2026-12-26T14:00:00.000Z",
+          "wordCount": 11134,
+          "title": "Inside One of Europe’s Most Unlikely Car-Collecting Capitals",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/1226_RR_F_Andora_4W1A4164.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238930167&preview=true&preview_id=1238930167",
           "author": "Jonny Lieberman",
           "description": "After driving the 1,153 hp 2027 Mercedes-AMG GT 63 4-Door Coupe in Spain, we may have found one of our favorite E.V.s of the moment.",
@@ -6527,6 +6637,66 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b1bb5c4077d93e666e0648e",
+          "author": null,
+          "description": "Atelier Versace Fall 1995 Couture collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/fall-1995-couture/atelier-versace",
+          "publishedOn": "2026-12-26T19:21:11.000Z",
+          "wordCount": 39162,
+          "title": "Atelier Versace Fall 1995 Couture",
+          "imageUrl": "https://assets.vogue.com/photos/6b2264e6a285ef28aa304580/16:9/pass/00052-atelier-versace-fall-1995-couture-CN10078256-kate-moss.jpg"
+        },
+        {
+          "id": "6b2ae82a3b91f815e1eb4f3e",
+          "author": "Margaux Anbouba",
+          "description": "For your final manicure of 2026, take inspiration from the drink that symbolizes celebration.",
+          "link": "https://www.vogue.com/article/champagne-manicure",
+          "publishedOn": "2026-12-26T13:30:00.000Z",
+          "wordCount": 24838,
+          "title": "Ring In 2027 With A Champagne Manicure",
+          "imageUrl": "https://assets.vogue.com/photos/6b2ae8d45e879d9afeea5b82/16:9/w_1280,c_limit/SnapInsta.to_958298198_18002609055046785_3674043438644632697_n.jpg"
+        },
+        {
+          "id": "6afe4ea95d4f0dd84904bf37",
+          "author": "Yvonne Wang",
+          "description": "What's the difference between hair loss and thinning hair? Experts explain the root causes, from aging and stress to hormones.",
+          "link": "https://www.vogue.com/article/hair-thinning-or-hair-loss",
+          "publishedOn": "2026-12-26T13:00:00.000Z",
+          "wordCount": 29921,
+          "title": "Is Your Hair Thinning—or Are You Just Losing More of It?",
+          "imageUrl": "https://assets.vogue.com/photos/6b19845158670356a12cfdf7/16:9/w_1280,c_limit/DTS_CUT_AND_PASTE_Fanette_Guilloud_Photos_ID7169.jpg"
+        },
+        {
+          "id": "5891797c7edfa70512d64aa1",
+          "author": "Shelby Wax",
+          "description": "Wondering how much to spend on a wedding gift? Before you start shopping find out the proper wedding gift amount based on various scenarios and budgets.",
+          "link": "https://www.vogue.com/article/weddings-wedding-gift-buying-spending-giving-rules",
+          "publishedOn": "2026-12-26T12:00:00.000Z",
+          "wordCount": 30339,
+          "title": "How Much to Spend on a Wedding Gift, According to Experts",
+          "imageUrl": "https://assets.vogue.com/photos/5abd09b0b4d97e517f48f95d/16:9/w_1280,c_limit/00-social-image-how-much-to-spend-on-a-wedding-gift.jpg"
+        },
+        {
+          "id": "67632a1cd26271e48488823c",
+          "author": "Irene Kim",
+          "description": "How to be the brightest star in the room this NYE? Wear something that glitters.",
+          "link": "https://www.vogue.com/article/street-styles-most-sparkling-looks-to-inspire-your-holiday-dressing",
+          "publishedOn": "2026-12-26T11:00:00.000Z",
+          "wordCount": 25509,
+          "title": "Sparkle Sparkle: Some Glittery, Shimmery Street Style Outfits to Inspire Your New Year’s Eve Outfit",
+          "imageUrl": "https://assets.vogue.com/photos/679ba92f35ce7c93e5511142/16:9/w_1280,c_limit/PARIS%20COUTURE_FW25_Streetstyle_DAY3phil%20oh30.jpg"
+        },
+        {
+          "id": "61ba03ae6dd462e5f4886760",
+          "author": "Kristina Rutkowski",
+          "description": "Looking for the best after Christmas sales? With discounts up to 70% off, we curated the best fashion sales—from Net-a-Porter to Nordstrom, Shopbop, and more.",
+          "link": "https://www.vogue.com/article/after-christmas-sales-2026",
+          "publishedOn": "2026-12-26T11:00:00.000Z",
+          "wordCount": 33425,
+          "title": "30+ Best After Christmas Sales of 2026 to Shop Right Now",
+          "imageUrl": "https://assets.vogue.com/photos/6b294a8b43efbf26d79f7330/16:9/w_1280,c_limit/TOTEME_ECOM_SEASONAL_BAGS_SS26_262-WAL0107-LE0206-136_ROAM_LEATHER_TOTE_GREEN__1925.jpg"
+        },
         {
           "id": "61af83ff4fd617cf756925bd",
           "author": "Alice Cary",
@@ -10106,6 +10276,66 @@
       "siteUrl": "https://so-sew-easy.com/",
       "articles": [
         {
+          "id": "https://so-sew-easy.com/?p=19601",
+          "author": "So Sew Easy",
+          "description": "This free fit and flare dress pattern makes an easy pull on knit dress with a scooped neck, short sleeves and design lines front and back that give a close fit through the body and a softly flared skirt from the hips down. It is designed for a heavier knit …  Continue reading →",
+          "link": "https://so-sew-easy.com/fit-flare-dress-free-pattern/",
+          "publishedOn": "2026-12-26T12:18:38.000Z",
+          "wordCount": 6594,
+          "title": "Free Fit And Flare Dress Pattern PDF: Easy Knit Dress With Short Sleeves",
+          "enclosure": {
+            "url": "https://so-sew-easy.com/wp-content/uploads/2015/09/Featured-small1-500x500.jpg",
+            "length": "62480",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2015/09/Featured-small1-500x500.jpg"
+        },
+        {
+          "id": "https://so-sew-easy.com/?p=86377",
+          "author": "Mayra Cecilia",
+          "description": "Is a tailor's clapper worth buying, and does an expensive one press better? What a clapper actually does, the varnish trap, and the one I would buy.  Continue reading →",
+          "link": "https://so-sew-easy.com/tool-tips-budget-or-quality-tailors-clappers/",
+          "publishedOn": "2026-12-26T12:17:46.000Z",
+          "wordCount": 4871,
+          "title": "Tool Tips: Budget Or Quality? Tailor’s Clappers",
+          "enclosure": {
+            "url": "https://so-sew-easy.com/wp-content/uploads/2026/12/tool-tips-budget-or-quality-tailors-clappers-hero-500x419.jpg",
+            "length": "72749",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2026/12/tool-tips-budget-or-quality-tailors-clappers-hero-500x419.jpg"
+        },
+        {
+          "id": "https://so-sew-easy.com/?p=86389",
+          "author": "Mayra Cecilia",
+          "description": "Layered pleated skirts, Matyó rose embroidery, the shepherd's szűr cloak and the hussar's braided dolman. A sewist's guide to traditional Hungarian clothing.  Continue reading →",
+          "link": "https://so-sew-easy.com/traditional-hungarian-clothing/",
+          "publishedOn": "2026-12-26T12:16:54.000Z",
+          "wordCount": 5106,
+          "title": "Traditional Hungarian Clothing: Matyó Roses, Pleated Skirts And The Szűr",
+          "enclosure": {
+            "url": "https://so-sew-easy.com/wp-content/uploads/2026/12/traditional-hungarian-clothing-v2-hero-500x419.jpg",
+            "length": "176102",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2026/12/traditional-hungarian-clothing-v2-hero-500x419.jpg"
+        },
+        {
+          "id": "https://so-sew-easy.com/?p=86516",
+          "author": "Mayra Cecilia",
+          "description": "Why your skirt twists and your T shirt leans: fabric grain explained, how to find the straight grain, how to use the bias, and how to fix off grain fabric.  Continue reading →",
+          "link": "https://so-sew-easy.com/fabric-grain-explained/",
+          "publishedOn": "2026-12-26T12:15:48.000Z",
+          "wordCount": 4827,
+          "title": "Fabric Grain Explained: Lengthwise Grain, Crossgrain And The Bias",
+          "enclosure": {
+            "url": "https://so-sew-easy.com/wp-content/uploads/2026/12/fabric-grain-explained-hero-500x419.jpg",
+            "length": "133008",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2026/12/fabric-grain-explained-hero-500x419.jpg"
+        },
+        {
           "id": "https://so-sew-easy.com/?p=86380",
           "author": "Mayra Cecilia",
           "description": "Do you need a point turner, or will a chopstick do? What a point turner is for, bamboo versus plastic versus metal, and the one I would buy.  Continue reading →",
@@ -10322,6 +10552,36 @@
       "feedUrl": "https://www.themarginalian.org/feed/",
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
+        {
+          "id": "https://www.themarginalian.org/?p=88653",
+          "author": "Maria Popova",
+          "description": "We are singing stardust. Before we spoke, before we summed, we sang — older than language, more primal than mathematics, it is music we sent into interstellar space when we reached for contact, trying to articulate to an alien civilization who and what we are. Music sings our own secret knowledge back to ourselves, those things we know not with the mind but with the being, things beyond explanation, beyond understanding, beyond the reach of reason. This is so because, in strumming our neurophysiology, music channels the wisdom of the body electric, which contains but transcends the mind, for the… read article",
+          "link": "https://www.themarginalian.org/2026/12/26/alice-parker-music/",
+          "publishedOn": "2026-12-26T18:06:51.000Z",
+          "wordCount": 2436,
+          "title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2024/07/walker_bubbles0.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=78126",
+          "author": "Maria Popova",
+          "description": "\"The reality is always there, and it is preceded by vision. And if one keeps looking steadily the vision crystallizes into fact or deed. There is no escaping it. It doesn’t matter what route one travels.\"",
+          "link": "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/",
+          "publishedOn": "2026-12-26T17:29:49.000Z",
+          "wordCount": 2933,
+          "title": "Henry Miller on the Secret to Growth, in Art and in Life",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2015/01/henrymiller_topaintistoloveagain001.jpg?fit=600%2C315&ssl=1"
+        },
+        {
+          "id": "https://www.brainpickings.org/?p=57641",
+          "author": "Maria Popova",
+          "description": "\"The most regretful people on earth are those who felt the call to creative work, who felt their own creative power restive and uprising, and gave to it neither power nor time.\"",
+          "link": "https://www.themarginalian.org/2026/12/26/mary-oliver-upstream-creativity-power-time/",
+          "publishedOn": "2026-12-26T17:15:07.000Z",
+          "wordCount": 3459,
+          "title": "The Third Self: Mary Oliver on Creativity and Time",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2016/10/sendak.jpg?fit=600%2C315&ssl=1"
+        },
         {
           "id": "https://www.themarginalian.org/?p=87970",
           "author": "Maria Popova",
@@ -10943,6 +11203,46 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245368",
+          "author": "Good News Network",
+          "description": "A lucky lotto winner who bought a billiard table with his winnings is celebrating again—after becoming a world champion in the sport. Neil Jones won the WPA Blackball World Finals in South Africa on October 28. The 62-year-old former tradesman had less than $20 in his pocket when he and partner won 2.4 million in […]\nThe post He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+          "publishedOn": "2026-12-26T16:18:55.000Z",
+          "wordCount": 8510,
+          "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/billiard-pool-champion-Neil-Jones-by-Tom-Maddick-via-SWNS.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245359",
+          "author": "Good News Network",
+          "description": "Eating moderate amounts of hard cheese is not bad for the heart after all, according to new research. To the contrary, the analysis shows it can be part of a healthy diet. Some people avoid cheeses as they are high in calories and contain saturated fats and sodium. But a review of dozens of previous […]\nThe post Eating Hard Cheeses Can be Good for Your heart, New Study Says appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+          "publishedOn": "2026-12-26T14:51:38.000Z",
+          "wordCount": 8621,
+          "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/cheddar-cheese-on-plate-released-by-Penn-State-via-SWNS.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245341",
+          "author": "Good News Network",
+          "description": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrology, is a syndicated weekly column appearing in over a hundred publications. He is also the author of Pronoia Is the Antidote for Paranoia: […]\nThe post Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026/",
+          "publishedOn": "2026-12-26T11:00:00.000Z",
+          "wordCount": 9432,
+          "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061226/",
+          "author": "Good News Network",
+          "description": "48 years ago today, the inaugural Dakar Rally Raid was staged, with the course stretching from Paris, France, to Dakar, Senegal. 182 vehicles took the start of the inaugural rally in Paris, with 74 surviving the 10,000-kilometer (6,200 mi) trip to Dakar while crossing terrains such as sand dunes, mud, camel grass, hamada rock desert, […]\nThe post Good News in History, December 26 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061226/",
+          "publishedOn": "2026-12-26T08:00:00.000Z",
+          "wordCount": 8849,
+          "title": "Good News in History, December 26",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/12/Dakar_Rally-Copy.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245306",
           "author": "Andy Corbley",
