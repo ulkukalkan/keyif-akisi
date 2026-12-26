@@ -1203,6 +1203,16 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+          "publishedOn": "2026-12-26T05:05:00.000Z",
+          "wordCount": 3041,
+          "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1024&h=822&fit=clip"
+        },
+        {
           "id": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
           "author": null,
           "description": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
@@ -3256,6 +3266,16 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3203654",
+          "author": "Rebecca Bellan",
+          "description": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+          "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+          "publishedOn": "2026-12-25T23:25:29.000Z",
+          "wordCount": 4428,
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800"
+        },
         {
           "id": "https://techcrunch.com/?p=3203542",
           "author": "Amanda Silberling",
@@ -6507,6 +6527,26 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "61af83ff4fd617cf756925bd",
+          "author": "Alice Cary",
+          "description": "Her pixie crop has been almost as permanent a fixture as her trademark twinkle.",
+          "link": "https://www.vogue.com/slideshow/judi-dench-heavenly-old-images",
+          "publishedOn": "2026-12-26T10:00:00.000Z",
+          "wordCount": 25872,
+          "title": "27 Heavenly Old Images of Stage and Screen Icon Judi Dench",
+          "imageUrl": "https://assets.vogue.com/photos/6b2def43a3a81e38bb5ac7d8/16:9/w_1280,c_limit/2195308625"
+        },
+        {
+          "id": "6b2998533cc272fbd77ddd7f",
+          "author": "Vogue",
+          "description": "From the minting of new favorites to the return—or the swan song—of old faithfuls, we got a little of everything on TV in 2026.",
+          "link": "https://www.vogue.com/article/best-tv-shows-of-2026-according-to-vogue",
+          "publishedOn": "2026-12-26T06:46:49.000Z",
+          "wordCount": 29755,
+          "title": "The Best TV Shows of 2026, According to Vogue Editors",
+          "imageUrl": "https://assets.vogue.com/photos/6b29b49dfd3bd65f20eab7a5/16:9/w_1280,c_limit/hannah-einbinder_2.jpg"
+        },
         {
           "id": "69c28fb1a5751c6f15ad89df",
           "author": "Radhika Seth",
@@ -11962,36 +12002,6 @@
           "wordCount": 9569,
           "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
           "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243911",
-          "author": "Andy Corbley",
-          "description": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form of cancer. The trial had run at St. Jude Children’s Hospital—one of 15 institutions that the family sent the […]\nThe post Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
-          "publishedOn": "2026-11-26T14:00:54.000Z",
-          "wordCount": 8945,
-          "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-Mehtabd-family-with-Imani-on-the-right-credit-family-photo.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243847",
-          "author": "Andy Corbley",
-          "description": "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college. As true to the spirit of Thanksgiving as anything you’ll read this week, the 15-year tradition has paid out $3 million in scholarships to hundreds of high schoolers. “We just treat […]\nThe post Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
-          "publishedOn": "2026-11-26T12:30:16.000Z",
-          "wordCount": 8629,
-          "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Gruver-High-School.jpg"
-        },
-        {
-          "id": "https://www.goodnewsnetwork.org/?p=243950",
-          "author": "Daniel Kuhn",
-          "description": "Thanksgiving is a time for gathering, giving thanks, and remembering that joy is possible even when life has been hard. Few films capture that spirit better than Mission: JOY. The documentary  captures the unlikely, laughter-filled friendship between His Holiness the Dalai Lama and the late Archbishop Desmond Tutu, two Nobel Peace Prize laureates whose lives […]\nThe post This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy appeared first on Good News Network.",
-          "link": "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/",
-          "publishedOn": "2026-11-26T11:00:41.000Z",
-          "wordCount": 9235,
-          "title": "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
-          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/mission-joy-1-1.jpg"
         }
       ]
     },
@@ -12727,6 +12737,17 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=428999",
+          "author": "Michael Kozlowski",
+          "description": "Amazon Kindle+ is running a holiday promotion, 3 months for 99 cents per month. Millions of audiobooks, e-books, manga and magazines.\nThe post Amazon Kindle+ is available for .99 for 3 months first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/kindle/amazon-kindle-is-available-for-99-for-3-months/",
+          "publishedOn": "2026-12-25T21:12:10.000Z",
+          "wordCount": null,
+          "title": "Amazon Kindle+ is available for .99 for 3 months",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=428985",
           "author": "Michael Kozlowski",
