@@ -1263,6 +1263,16 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+          "publishedOn": "2026-12-27T05:05:00.000Z",
+          "wordCount": 2795,
+          "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=768&h=1024&fit=clip"
+        },
+        {
           "id": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
           "author": null,
           "description": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
@@ -3346,6 +3356,16 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3203707",
+          "author": "Anthony Ha",
+          "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+          "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "publishedOn": "2026-12-26T21:30:32.000Z",
+          "wordCount": 3057,
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800"
+        },
         {
           "id": "https://techcrunch.com/?p=3203703",
           "author": "Anthony Ha",
@@ -5771,6 +5791,16 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238924558&preview=true&preview_id=1238924558",
+          "author": "Demetrius Simms",
+          "description": "The hilltop residence with an 80-foot infinity pool overlooks L.A.'s Hollywood Sign and Griffith Observatory.",
+          "link": "https://robbreport.com/shelter/homes-for-sale/noah-walker-carla-house-beverly-hills-lists-1238924558/",
+          "publishedOn": "2026-12-26T20:00:00.000Z",
+          "wordCount": 8891,
+          "title": "A Glass-Walled Beverly Hills Home by Architect Noah Walker Asks Nearly $60 Million",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/1966_CarlaRidge_BeverlyHills_CA_1.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238924227&preview=true&preview_id=1238924227",
           "author": "Jason O'Bryan",
           "description": "A new holiday party drink, perhaps?",
@@ -6637,6 +6667,56 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b1bbadf4aa234f2118b43df",
+          "author": null,
+          "description": "Gucci Spring 1997 Ready-to-Wear collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/spring-1997-ready-to-wear/gucci",
+          "publishedOn": "2026-12-27T11:03:18.000Z",
+          "wordCount": 42302,
+          "title": "Gucci Spring 1997 Ready-to-Wear",
+          "imageUrl": "https://assets.vogue.com/photos/6b252fd7a3d3ed12ba1c1579/16:9/pass/00039-gucci-spring-1997-ready-to-wear-CN10078131-georgina-grenville.jpg"
+        },
+        {
+          "id": "6b296f79cba9bc69cdb71354",
+          "author": "Laura Jackson",
+          "description": "From casual weekend looks inspired by Jennifer Lawrence to glamorous evening ensembles, discover eight ways to wear the velvet opera coat trend this winter.",
+          "link": "https://www.vogue.com/article/velvet-opera-coat-trend",
+          "publishedOn": "2026-12-27T11:00:00.000Z",
+          "wordCount": 31254,
+          "title": "The Velvet Opera Coat Trend Is Taking Over This Winter—8 Ways to Style It",
+          "imageUrl": "https://assets.vogue.com/photos/6b299c6319ee83fbf03d40e0/16:9/w_1280,c_limit/122126_holding_velvetoperacoats.jpg"
+        },
+        {
+          "id": "6b25b8b18ad25c548ba68011",
+          "author": "Alex Eagle",
+          "description": "Designer and creative director Alex Eagle on why Bauhaus feels so current—and how to bring the style home.",
+          "link": "https://www.vogue.com/article/eagle-eye-bauhaus",
+          "publishedOn": "2026-12-27T11:00:00.000Z",
+          "wordCount": 30285,
+          "title": "What Is Bauhaus? Alex Eagle Explains How to Bring the Aesthetic Home",
+          "imageUrl": "https://assets.vogue.com/photos/6b25b8ed2b959018c1c61434/16:9/w_1280,c_limit/16x9_Eagle-Eye-montage-flat_DEC.jpg"
+        },
+        {
+          "id": "6b20cfa8532ec21651f3b83d",
+          "author": "Hayley Maitland",
+          "description": "From a Joan Didion essay to a Zadie Smith classic, here’s a reading list with enough baubles and bitterness to see you through the festive season.",
+          "link": "https://www.vogue.com/article/books-about-dysfunctional-families-to-make-you-feel-better-about-your-own",
+          "publishedOn": "2026-12-27T10:00:00.000Z",
+          "wordCount": 29861,
+          "title": "9 Great Books About Dysfunctional Families (to Make You Feel Better About Your Own)",
+          "imageUrl": "https://assets.vogue.com/photos/6b2e0141030d5bac6100454a/16:9/w_1280,c_limit/MCDHOFO_EC003.jpg"
+        },
+        {
+          "id": "6b302686a857258b3f4badd1",
+          "author": "Anna Cafolla",
+          "description": "Frosted eyelids, Hitchcock heroine hair, and a sprinkling of Christmas sparkle: The festive season has yielded plenty of beauty inspiration for New Year’s Eve.",
+          "link": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26",
+          "publishedOn": "2026-12-26T21:07:34.000Z",
+          "wordCount": 25666,
+          "title": "Beauty Marks: The Best Beauty Looks of the Week",
+          "imageUrl": "https://assets.vogue.com/photos/6b302833ddeb4e35a60b5f61/16:9/w_1280,c_limit/brycescarlett_1796944151_4049382083214130758_5216917.png"
+        },
         {
           "id": "6b1bb5c4077d93e666e0648e",
           "author": null,
@@ -9985,6 +10065,16 @@
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         {
+          "id": "CBMi1AFBVV95cUxNcjJ2cVlXbko2cERjRnpZWHIzeE0tM1RhNXBJWkk5Uk5mcnRIbU5PN3RBdFZxZlp0ZHpvNVVnaXZUbjhhQTJhSnF2RWQwYWVQalNHLVpHa04yU2FVNjBGSXpRcG9hdFRkOFRsQVJIaTlVMzlFSVg4LTRsYV9oMTgyRW5BMkNqUHplZHcwQkhHUEprWkNzaXlBVWhTaTlPWVB1cGUzOFVZU1RSQWJmd3BWTmtCRkRXTmFYZEpPYTNGMlhvZGZZNUhiLU9ZdkVTSWtQOUxZaw",
+          "author": null,
+          "description": "Huntingdon County Community Center ends roller skating, citing safety & less participation  WATM",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcjJ2cVlXbko2cERjRnpZWHIzeE0tM1RhNXBJWkk5Uk5mcnRIbU5PN3RBdFZxZlp0ZHpvNVVnaXZUbjhhQTJhSnF2RWQwYWVQalNHLVpHa04yU2FVNjBGSXpRcG9hdFRkOFRsQVJIaTlVMzlFSVg4LTRsYV9oMTgyRW5BMkNqUHplZHcwQkhHUEprWkNzaXlBVWhTaTlPWVB1cGUzOFVZU1RSQWJmd3BWTmtCRkRXTmFYZEpPYTNGMlhvZGZZNUhiLU9ZdkVTSWtQOUxZaw?oc=5",
+          "publishedOn": "2026-12-15T08:00:00.000Z",
+          "wordCount": 12722,
+          "title": "Huntingdon County Community Center ends roller skating, citing safety & less participation - WATM",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMiuAFBVV95cUxQNVBFMFRmNlFwOWlHUi1tRnBZSjc1Mm1FejZ2SVRNVDFvLUx0c3ZqZEZxRTBIVzdQU2tXVW9aMGowRTd2VkZiakc5Q3RTOGdJRjlsUFZidDFrbUpEZERDZFN5QzhJc3dlRE5FVEM2bkphUktLaXM1Q3cwbzFDR291WjQyOXFrOXBRbTRJNEl3SS1kanNQM2ozenBXZndLVmdldVJpZ2libEZfQU5TcWl2a2FwT3hCc1lm",
           "author": null,
           "description": "Huntingdon County Community Center ends roller skating, citing safety & less participation  WWCP",
@@ -10230,16 +10320,6 @@
           "wordCount": 3818,
           "title": "Philip Godfrey’s ‘Hotchpotch’",
           "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvcGlhbm9kYW8uY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvUGhpbGlwLUdvZGZyZXktSG90Y2hwb3RjaC5qcGciLCJ0eHQiOiJQaGlsaXAgR29kZnJleSYjODIxNztzICYjODIxNjtIb3RjaHBvdGNoJiM4MjE3OyIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo2MDQ2MjMxOX0.eAVq2oDify_Xtx9LEoCHxEEVrSYfFns5pvjzRAqdq8AMQ"
-        },
-        {
-          "id": "https://pianodao.com/?p=155613",
-          "author": "Andrew Eales",
-          "description": "Études by Women Composers, features 42 progressive piano studies by 16 women composers, with technique tips for advancing pianists.",
-          "link": "https://pianodao.com/2026/11/27/etudes-by-women-composers/",
-          "publishedOn": "2026-11-27T07:30:00.000Z",
-          "wordCount": 4030,
-          "title": "Études by Women Composers",
-          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9waWFub2Rhby5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzExXC9FdHVkZXMtYnktV29tZW4tQ29tcG9zZXJzLmpwZz9maXQ9NjYwJTJDNDA4JnNzbD0xIiwidHh0IjoiXHUwMGM5dHVkZXMgYnkgV29tZW4gQ29tcG9zZXJzIiwidGVtcGxhdGUiOiJmdWxsc2NyZWVuIiwiZm9udCI6IiIsImJsb2dfaWQiOjYwNDYyMzE5fQ.OdVSeMtoSUCuviiOtpwpfSLqhTHj8wDpXNxPql7aA7QMQ"
         }
       ]
     },
@@ -10529,21 +10609,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2017/12/2-5-434x650.jpg"
-        },
-        {
-          "id": "https://so-sew-easy.com/?p=6508",
-          "author": "Deby at So Sew Easy",
-          "description": "Hi everyone! I’m Jann, from Newton Custom Interiors, where I blog about home decor, sewing and DIY projects. I’m thrilled to be a part of Deby’s Seasonal Sewing Series! Today I’m going to share with you a tutorial for sewing a Christmas tree advent calendar. This advent calendar is based …  Continue reading →",
-          "link": "https://so-sew-easy.com/christmas-tree-advent-calendar/",
-          "publishedOn": "2026-11-27T20:16:55.000Z",
-          "wordCount": 4998,
-          "title": "Free Christmas Tree Advent Calendar Sewing Pattern",
-          "enclosure": {
-            "url": "https://so-sew-easy.com/wp-content/uploads/2013/10/Christmas-tree-advent-calendar.jpg",
-            "length": "30013",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2013/10/Christmas-tree-advent-calendar.jpg"
         }
       ]
     },
@@ -10981,26 +11046,6 @@
           "wordCount": 2930,
           "title": "The Dark Wood of the Golden Birds: Margaret Wise Brown’s Lost Masterpiece about Mortality and the Meaning of Life, Newly Illustrated",
           "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/10/darkwood0.jpg?fit=900%2C473&ssl=1"
-        },
-        {
-          "id": "https://www.themarginalian.org/?p=85190",
-          "author": "Maria Popova",
-          "description": "When AI first began colonizing language — which is still our best instrument for bridging the abyss between us, a container for thought and feeling that shapes the contents — I asked chatGPT to compose a poem about a solar eclipse in the style of Walt Whitman. It returned a ledger of cliches in rhymed couplets. Getting the form wrong — Whitman did not rhyme — seemed like an easy correction by a line of code. Getting poetry itself wrong was the interesting question, the question that gets at the heart of why we make poems (or paintings or novels… read article",
-          "link": "https://www.themarginalian.org/2026/11/27/carl-jung-neurosis-creativity/",
-          "publishedOn": "2026-11-27T21:51:07.000Z",
-          "wordCount": 2500,
-          "title": "The Pain in You and the God in You: Carl Jung on the Relationship Between Psychological Suffering and Creativity",
-          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2012/03/carljung.jpg?fit=640%2C360&ssl=1"
-        },
-        {
-          "id": "https://www.themarginalian.org/?p=88490",
-          "author": "Maria Popova",
-          "description": "We call it “the long run,” life, and spend it trying to understand what keeps us running, trying to run toward, to see the true goal through all the false trophies promised us by the merchants of approval and acclaim. What keeps the body running is glycogen — the essential fuel of muscles. What keeps the soul running is a substance we must each synthesize out of the mystery we are. There are two kinds of running the soul does: running away from — our fears, our past, our mistakes — and running toward. The first kind is easier, for… read article",
-          "link": "https://www.themarginalian.org/2026/11/27/gerty-cori-this-i-believe/",
-          "publishedOn": "2026-11-27T18:26:56.000Z",
-          "wordCount": 2119,
-          "title": "Nobel-Winning Biochemist Gerty Cori on the Single Most Important Element of a Meaningful Life",
-          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/11/woodpecker.jpg?fit=1200%2C630&ssl=1"
         }
       ]
     },
@@ -11203,6 +11248,26 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/events061227/",
+          "author": "Good News Network",
+          "description": "46 years ago today—just three weeks before he was killed—John Lennon released his seventh, and final, studio album: Double Fantasy. It hit No.1 and stayed atop the US charts for 8 weeks, along with its hit song Just Like Starting Over. The Grammy-winning album marked Lennon’s return to recording music full-time, following a five-year hiatus […]\nThe post Good News in History, December 27 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061227/",
+          "publishedOn": "2026-12-27T08:00:00.000Z",
+          "wordCount": 9465,
+          "title": "Good News in History, December 27",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/12/double-fantasy-LP-cover.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245377",
+          "author": "Good News Network",
+          "description": "The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year. Named after the university’s badger mascot, Bucky’s Tuition Promise has already covered tuition and fees for 8,462 Wisconsin students since it was founded in 2018 and is expanding to serve even […]\nThe post Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/",
+          "publishedOn": "2026-12-26T20:10:48.000Z",
+          "wordCount": 8583,
+          "title": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/University-of-Wisconsin-Madison-campus-by-Taylor-Wolfram-and-UW–Madison-cropped.jpeg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245368",
           "author": "Good News Network",
@@ -13037,6 +13102,17 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=429003",
+          "author": "Michael Kozlowski",
+          "description": "Did you buy a new Kindle in 2026 and want to know all of the core things you can do with it? Read our bullet point guide, that is better than the Kindle Manual. \n<p>The post Things to do with a new Kindle in 2026 and 2027 first appeared on Good e-Reader.</p>",
+          "link": "https://goodereader.com/blog/kindle/things-to-do-with-a-new-kindle-in-2026-and-2027/",
+          "publishedOn": "2026-12-27T05:35:36.000Z",
+          "wordCount": null,
+          "title": "Things to do with a new Kindle in 2026 and 2027",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=428999",
           "author": "Michael Kozlowski",
