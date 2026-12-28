@@ -1313,6 +1313,26 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+          "publishedOn": "2026-12-28T05:05:00.000Z",
+          "wordCount": 3048,
+          "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1024&h=946&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+          "author": null,
+          "description": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+          "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+          "publishedOn": "2026-12-28T05:01:00.000Z",
+          "wordCount": 3512,
+          "title": "Counting Down to 2027: Four",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/utahbearriver_oli2_20260925_th.jpg?w=720&h=480&fit=clip"
+        },
+        {
           "id": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
           "author": null,
           "description": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
@@ -2079,6 +2099,46 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "author": null,
+          "description": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "publishedOn": "2026-12-28T13:00:00.000Z",
+          "wordCount": 5733,
+          "title": "I’m ready to hand my inbox over to AI",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "author": null,
+          "description": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
+          "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "publishedOn": "2026-12-28T12:30:00.000Z",
+          "wordCount": 9090,
+          "title": "The year AI broke our faith in the written world",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "author": null,
+          "description": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was [&#8230;]",
+          "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "publishedOn": "2026-12-28T12:00:00.000Z",
+          "wordCount": 7256,
+          "title": "The Pixel Tag is almost the best Android tracker around",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+          "author": null,
+          "description": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+          "publishedOn": "2026-12-28T12:00:00.000Z",
+          "wordCount": 8983,
+          "title": "The AI race to where?",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
         {
           "id": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
           "author": null,
@@ -3426,6 +3486,16 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3203733",
+          "author": "Anthony Ha",
+          "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "publishedOn": "2026-12-27T22:15:00.000Z",
+          "wordCount": 3086,
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
+        },
         {
           "id": "https://techcrunch.com/?p=3203724",
           "author": "Anthony Ha",
@@ -5881,6 +5951,36 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238933892&preview=true&preview_id=1238933892",
+          "author": "Howard Walker",
+          "description": "Built by Galpin Auto Sports based on the Ford GT, the unique supercar will be offered through RM Sotheby’s on January 28.",
+          "link": "https://robbreport.com/motors/cars/2005-galpin-gtr1-supercar-rm-sothebys-auction-1238933892/",
+          "publishedOn": "2026-12-28T13:00:00.000Z",
+          "wordCount": 9468,
+          "title": "The 2005 Galpin GTR1 Is a 1,058 HP One-Off That’s Now up for Grabs",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/2005-Galpin-GTR-1-opener.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238871787&preview=true&preview_id=1238871787",
+          "author": "John Vorwald",
+          "description": "28 ultra-exclusive gifts, a visit to Andorra, and more await.",
+          "link": "https://robbreport.com/lifestyle/news/editors-letter-2027-giving-issue-1238871787/",
+          "publishedOn": "2026-12-27T22:00:00.000Z",
+          "wordCount": 9039,
+          "title": "Inside Robb Report’s Annual Giving Issue",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/1226_EditorsLetter_Patek_PW2.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238923128",
+          "author": "Jonah Flicker",
+          "description": "This is the first age-statement expression in Fuji's core portfolio.",
+          "link": "https://robbreport.com/food-drink/spirits/whiskey-review-fuji-12-year-japanese-whisky-1238923128/",
+          "publishedOn": "2026-12-27T20:00:00.000Z",
+          "wordCount": 8831,
+          "title": "Taste Test: This New 12-Year-Old Japanese Whisky Is Perfect for Bourbon Lovers",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Fuji_12_Year_Whisky.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238871784&preview=true&preview_id=1238871784",
           "author": "Paige Reddinger",
           "description": "The French enclave, visited by Coco Chanel and Winston Churchill, is full of chic glamour.",
@@ -6777,6 +6877,126 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b210be5e65b87a759923404",
+          "author": null,
+          "description": "Gucci Fall 1997 Ready-to-Wear collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/gucci",
+          "publishedOn": "2026-12-28T13:01:23.000Z",
+          "wordCount": 42311,
+          "title": "Gucci Fall 1997 Ready-to-Wear",
+          "imageUrl": "https://assets.vogue.com/photos/6b21206fbc8a25e0ff1f1c5e/16:9/pass/00001-gucci-fall-1997-ready-to-wear-CN10074827-stella-tennant.jpg"
+        },
+        {
+          "id": "6b1c21c45225f2ec45b8ffbb",
+          "author": "Audrey Noble",
+          "description": "From the mullet comeback to the pixie movement, celebrity hairstylists Lacy Redway and Dindi Hojah break down the seven biggest haircut trends that will be everywhere in 2027.",
+          "link": "https://www.vogue.com/article/2027-haircut-trends",
+          "publishedOn": "2026-12-28T13:00:00.000Z",
+          "wordCount": 26554,
+          "title": "2027 Haircut Trends: 7 Looks That Will Be Everywhere",
+          "imageUrl": "https://assets.vogue.com/photos/6b24496a6afda0391d36fba6/16:9/w_1280,c_limit/Hair.jpg"
+        },
+        {
+          "id": "6171aff78082af0e9a589fcd",
+          "author": "Lilah Ramzi",
+          "description": "Be an informed buyer and learn everything you need to know about the best Bottega Veneta handbags.",
+          "link": "https://www.vogue.com/article/bottega-veneta-handbags",
+          "publishedOn": "2026-12-28T11:00:00.000Z",
+          "wordCount": 37392,
+          "title": "The Best Bottega Veneta Handbags (and Their Histories) to Shop Right Now, From the Giorno to the Jodie",
+          "imageUrl": "https://assets.vogue.com/photos/6b2049998a906aa9027809ef/16:9/w_1280,c_limit/V2_121426_bottega101holding.jpg"
+        },
+        {
+          "id": "693a24f78d6dc416afbf2cc0",
+          "author": "Andrea Zendejas, Christina Holevas",
+          "description": "Puffer up! Take notes on how to wear the puffer jacket this season with eight Vogue-approved outfit ideas plus our favorite styles to shop this season.",
+          "link": "https://www.vogue.com/article/puffer-coat-outfit-ideas",
+          "publishedOn": "2026-12-28T11:00:00.000Z",
+          "wordCount": 31579,
+          "title": "How to Style a Puffer Jacket This Winter—8 Outfit Ideas to Re-create",
+          "imageUrl": "https://assets.vogue.com/photos/6b23f05d77d328f60f511bed/16:9/w_1280,c_limit/121726_puffercoatstryp.jpg"
+        },
+        {
+          "id": "6b243b20a9a6ddfe68b271c3",
+          "author": "Irene Kim",
+          "description": "Our favorite backstage photos from 2026.",
+          "link": "https://www.vogue.com/slideshow/the-best-backstage-photos-of-2026",
+          "publishedOn": "2026-12-28T11:00:00.000Z",
+          "wordCount": 23729,
+          "title": "From Horse Girls at Stella McCartney to John Galliano at Dior: These Are the Best Backstage Photos of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/697791004a1fdbb8b3607a29/16:9/w_1280,c_limit/Dior_ParisMensFW26_backstage_acielle_12.jpg"
+        },
+        {
+          "id": "6578b54116e5ee3786999a79",
+          "author": "Margaux Anbouba",
+          "description": "Nobody does boho beauty quite like the 45-year-old mom of three, Sienna Miller.",
+          "link": "https://www.vogue.com/slideshow/sienna-miller-best-beauty-looks",
+          "publishedOn": "2026-12-28T11:00:00.000Z",
+          "wordCount": 23307,
+          "title": "Happy Birthday, Sienna Miller!  See Her Best Beauty Looks Through the Years",
+          "imageUrl": "https://assets.vogue.com/photos/6578b55b08bae76a1b954cbb/16:9/w_1280,c_limit/1665916480"
+        },
+        {
+          "id": "6946ff74b5e29574c2916444",
+          "author": "Elly Leavitt",
+          "description": "The best Airbnbs for solo travel span everything from fresco-filled apartments in Lisbon to treetop stays in Costa Rica.",
+          "link": "https://www.vogue.com/article/best-airbnbs-for-solo-travel",
+          "publishedOn": "2026-12-28T11:00:00.000Z",
+          "wordCount": 33511,
+          "title": "The 16 Best Airbnbs for Solo Travel Around the World",
+          "imageUrl": "https://assets.vogue.com/photos/694740cfae9d99d668461a71/16:9/w_1280,c_limit/5d832550-948a-43d0-b3a9-5764178a.jpg"
+        },
+        {
+          "id": "65d50cf0804d28524a66734b",
+          "author": "Christian Allaire",
+          "description": "Big Birkins and Bottegas! Men—from athletes to rappers—are going luxe.",
+          "link": "https://www.vogue.com/article/mens-power-bags-trend-hermes-birkin-the-row",
+          "publishedOn": "2026-12-28T11:00:00.000Z",
+          "wordCount": 26871,
+          "title": "It Was a Great Year for Men’s Power Bags",
+          "imageUrl": "https://assets.vogue.com/photos/6b216da67dc7b7ab77aca624/16:9/w_1280,c_limit/GettyImages-2292473164.jpg"
+        },
+        {
+          "id": "65830ca4a46b72b451ee3ad0",
+          "author": "Kiana Murden, Conçetta Ciarlo",
+          "description": "What are the Vogue beauty team’s favorite beauty products? Vogue and British Vogue beauty editors share their top skin, hair, fragrance, and wellness picks.",
+          "link": "https://www.vogue.com/article/best-beauty-product",
+          "publishedOn": "2026-12-28T11:00:00.000Z",
+          "wordCount": 40043,
+          "title": "The Best Beauty Products of 2026, According to Vogue’s Beauty Team",
+          "imageUrl": "https://assets.vogue.com/photos/6a7cc7e684530b878cba4c15/16:9/w_1280,c_limit/081226_bestbeautyproducts_pushpin_beautyholding.jpg"
+        },
+        {
+          "id": "6b320d32dea90e68dd632536",
+          "author": "Lisa Stardust",
+          "description": "Ditch the rigid resolutions this New Year’s Day and manifest instead. Here’s your guide to how and when to do it—broken down by every star sign.",
+          "link": "https://www.vogue.com/article/january-1-manifestation-tips-astrology",
+          "publishedOn": "2026-12-28T11:00:00.000Z",
+          "wordCount": 26480,
+          "title": "January 1 Is an Important Manifestation Day—Here’s How to Make the Most of It",
+          "imageUrl": "https://assets.vogue.com/photos/67f52ab26d0fd86913442220/16:9/w_1280,c_limit/1090048002"
+        },
+        {
+          "id": "6b1f01ee6da5378c3479ea93",
+          "author": "Lisa Wong Macabasco",
+          "description": "At the British Museum, the Bayeux Tapestry proves an unexpectedly entertaining medieval epic, full of political intrigue, bawdy humor, and exquisite needlework.",
+          "link": "https://www.vogue.com/article/the-surprisingly-cinematic-delights-of-the-bayeux-tapestry-british-museum",
+          "publishedOn": "2026-12-28T05:28:00.000Z",
+          "wordCount": 27885,
+          "title": "Why the Bayeux Tapestry Is the Year’s Most Unlikely Blockbuster",
+          "imageUrl": "https://assets.vogue.com/photos/6b31f2fc1294dba3f2112cbc/16:9/w_1280,c_limit/Bayeux%20Tapestry%20%5BJ%5D%20%C2%A9%20La%20Fabrique%20de%20Patrimoines%20en%20Normandie%20_%20Antoine%20Cazin%20(1).jpg"
+        },
+        {
+          "id": "6b2af43c7816ad4da5f8df11",
+          "author": "Vogue",
+          "description": "From dance tracks to love songs, post-punk bangers, chart-topping hits, and everything in between, here are the new releases Vogue loved the most this year.",
+          "link": "https://www.vogue.com/article/best-songs-of-2026",
+          "publishedOn": "2026-12-28T05:06:06.000Z",
+          "wordCount": 31667,
+          "title": "The 22 Best Songs of 2026, According to Vogue Editors",
+          "imageUrl": "https://assets.vogue.com/photos/6b2b016e2ddd098f069a33df/16:9/w_1280,c_limit/Best_Songs.jpg"
+        },
         {
           "id": "63865a6f96613e216be59318",
           "author": "Andrea Zendejas",
@@ -10412,6 +10632,16 @@
       "siteUrl": "https://pianodao.com",
       "articles": [
         {
+          "id": "https://pianodao.com/?p=164469",
+          "author": "Andrew Eales",
+          "description": "As we approach the end of 2026, here is my annual list of the ten most read articles, and top ten reviews of the year, based on reader stats. I hope you enjoy discovering, or revisiting, these highlights!",
+          "link": "https://pianodao.com/2026/12/28/the-pianodao-top-ten-2026/",
+          "publishedOn": "2026-12-28T07:00:00.000Z",
+          "wordCount": 4067,
+          "title": "The Pianodao Top Ten 2026",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9waWFub2Rhby5jb21cL3dwLWNvbnRlbnRcL3VwbG9hZHNcLzIwMjZcLzEyXC8yMDI2LVBpYW5vZGFvLVRvcC1Qb3N0cy5qcGc_Zml0PTY2MCUyQzQwOCZzc2w9MSIsInR4dCI6IlRoZSBQaWFub2RhbyBUb3AgVGVuIDIwMjYiLCJ0ZW1wbGF0ZSI6ImZ1bGxzY3JlZW4iLCJmb250IjoiIiwiYmxvZ19pZCI6NjA0NjIzMTl9.g8TWzgcUMDpihVbN69zihCsR4FyDWI-1FShzerP01vwMQ"
+        },
+        {
           "id": "https://pianodao.com/?p=164399",
           "author": "Andrew Eales",
           "description": "A seasonal selection of reflective highlights which I hope you will find a rewarding read this festive holiday, and a new piano recording to enjoy...",
@@ -10774,21 +11004,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2017/12/3-1-434x650.jpg"
-        },
-        {
-          "id": "https://so-sew-easy.com/?p=41587",
-          "author": "Mayra Cecilia",
-          "description": "This is a free Christmas apron pattern, a full bib apron with a ruffled hem, a divided patch pocket and ties that criss-cross at the back so nothing pulls on your neck. Sew it plain in a Christmas print and it is an afternoon project; add the patchwork tree and …  Continue reading →",
-          "link": "https://so-sew-easy.com/christmas-apron-pattern-with-lights/",
-          "publishedOn": "2026-11-28T10:33:05.000Z",
-          "wordCount": 7134,
-          "title": "Free Christmas Apron Pattern PDF: Ruffled Bib Apron With Optional Lights",
-          "enclosure": {
-            "url": "https://so-sew-easy.com/wp-content/uploads/2017/12/2-5-434x650.jpg",
-            "length": "123217",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2017/12/2-5-434x650.jpg"
         }
       ]
     },
@@ -11418,6 +11633,41 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245455",
+          "author": "Andy Corbley",
+          "description": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the UK capital. Completed in 2016, the project restored around 500 yards of a tributary of Pymmes Brook that had been hidden under the […]\nThe post Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+          "publishedOn": "2026-12-28T12:30:19.000Z",
+          "wordCount": 8622,
+          "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+          "enclosure": {
+            "url": "https://en.wikipedia.org/wiki/File:River_Fleet_-_Saffron_Hill.webm",
+            "length": "0",
+            "type": "video/webm"
+          },
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Londons-River-Fleet-passing-under-Saffron-Hill-credit-Z22-CC-4.0.-BY-SA.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events061228/",
+          "author": "Good News Network",
+          "description": "Happy Birthday to Denzel Washington who turns 72 today. The acclaimed actor grew up in blue-collar households in Mount Vernon, New York, and Florida, after which he attended university and discovered his talent for acting while working at a summer camp. He went on to win a Tony and two Academy Awards: Best Supporting Actor […]\nThe post Good News in History, December 28 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061228/",
+          "publishedOn": "2026-12-28T08:00:00.000Z",
+          "wordCount": 9540,
+          "title": "Good News in History, December 28",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/12/Denzel-Washington-CC-Nathan-Congleton-flickr.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245428",
+          "author": "Good News Network",
+          "description": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing scenes were shot in London’s Heathrow. SWNS News captured the tender moments this week as a quarter-million people reunited with families for the […]\nThe post Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
+          "publishedOn": "2026-12-27T23:04:42.000Z",
+          "wordCount": 8371,
+          "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Emotional-scenes-at-Heathrow-airport-friends-family-SWNS.jpeg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245413",
           "author": "Good News Network",
@@ -13302,6 +13552,17 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=429010",
+          "author": "Michael Kozlowski",
+          "description": "The Pocketbook Q Mini e-reader is finally available via Amazon.com and now is a good time to buy one. \n<p>The post Pocketbook Q Mini E-Reader is now available via Amazon first appeared on Good e-Reader.</p>",
+          "link": "https://goodereader.com/blog/pocketbook-news/pocketbook-q-mini-e-reader-is-now-available-via-amazon/",
+          "publishedOn": "2026-12-28T01:13:12.000Z",
+          "wordCount": null,
+          "title": "Pocketbook Q Mini E-Reader is now available via Amazon",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=429003",
           "author": "Michael Kozlowski",
