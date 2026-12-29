@@ -6,6 +6,36 @@
       "siteUrl": "https://www.sciencedaily.com/news/top/",
       "articles": [
         {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+          "author": null,
+          "description": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+          "publishedOn": "2026-12-28T16:53:48.000Z",
+          "wordCount": 1938,
+          "title": "Strange distortions in cosmic light could unmask dark matter",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/lensing-schematic.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+          "author": null,
+          "description": "A natural nutrient commonly taken to protect eyesight may also supercharge the immune system’s ability to fight cancer. Early experiments suggest zeaxanthin could make cancer immunotherapy more effective, though its benefits in patients remain unproven.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261221080453.htm",
+          "publishedOn": "2026-12-28T10:42:26.000Z",
+          "wordCount": 2214,
+          "title": "A common eye health supplement could supercharge cancer treatments",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/cell-explosion-cancer-destruction.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+          "author": null,
+          "description": "Scientists have discovered the first known Denisovan forearm bone alongside four other fossils in a cave in Southwest China. Its surprising blend of Neanderthal-like and modern human features offers fresh clues to how these mysterious ancient humans lived and adapted.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm",
+          "publishedOn": "2026-12-28T09:53:23.000Z",
+          "wordCount": 2426,
+          "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/primeval-caveman-holding-torch-fire-in-cave.webp"
+        },
+        {
           "id": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
           "author": null,
           "description": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
@@ -1313,6 +1343,36 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://www.nasa.gov/?p=1076482",
+          "author": "Elizabeth Shaw",
+          "description": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.  A record 20 nations […]",
+          "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+          "publishedOn": "2026-12-28T20:58:44.000Z",
+          "wordCount": 4585,
+          "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg"
+        },
+        {
+          "id": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+          "author": null,
+          "description": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+          "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+          "publishedOn": "2026-12-28T15:25:51.000Z",
+          "wordCount": 3711,
+          "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/Utility%20evaluation.jpg?w=1024&fit=clip"
+        },
+        {
+          "id": "https://www.nasa.gov/?post_type=image-article&p=1076110",
+          "author": "HQ Web Team",
+          "description": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
+          "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "publishedOn": "2026-12-28T15:13:01.000Z",
+          "wordCount": 3894,
+          "title": "Webb Telescope Brings Hidden Stars to Light",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg"
+        },
+        {
           "id": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
           "author": null,
           "description": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, […]",
@@ -2099,6 +2159,46 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "author": null,
+          "description": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "publishedOn": "2026-12-28T17:16:06.000Z",
+          "wordCount": 4964,
+          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "author": null,
+          "description": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no [&#8230;]",
+          "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "publishedOn": "2026-12-28T15:46:39.000Z",
+          "wordCount": 3267,
+          "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "author": null,
+          "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "publishedOn": "2026-12-28T15:13:10.000Z",
+          "wordCount": 3747,
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+          "author": null,
+          "description": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But [&#8230;]",
+          "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+          "publishedOn": "2026-12-28T14:00:00.000Z",
+          "wordCount": 12398,
+          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&strip=all&crop=0%2C8.5099026825435%2C100%2C78.534031413613&w=1200"
+        },
         {
           "id": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
           "author": null,
@@ -3487,6 +3587,36 @@
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
         {
+          "id": "https://techcrunch.com/?p=3203814",
+          "author": "Connie Loizos",
+          "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+          "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "publishedOn": "2026-12-28T22:30:28.000Z",
+          "wordCount": 3249,
+          "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3201834",
+          "author": "Aditya Mehta",
+          "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "publishedOn": "2026-12-28T21:27:00.000Z",
+          "wordCount": 5336,
+          "title": "Can a word-guessing game keep AI under control?",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3202321",
+          "author": "Rebecca Bellan",
+          "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "publishedOn": "2026-12-28T20:33:01.000Z",
+          "wordCount": 4248,
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
+        },
+        {
           "id": "https://techcrunch.com/?p=3203733",
           "author": "Anthony Ha",
           "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
@@ -4533,6 +4663,21 @@
       "feedUrl": "https://fashionista.com/.rss/excerpt/",
       "siteUrl": "https://fashionista.com",
       "articles": [
+        {
+          "id": "https://fashionista.com/2026/12/fashion-jobs-highest-salary-pay-2026-2",
+          "author": "Dhani Mau",
+          "description": "See average salaries for design, retail, PR and more — and make sure you’re getting what you deserve.",
+          "link": "https://fashionista.com/2026/12/fashion-jobs-highest-salary-pay-2026-2",
+          "publishedOn": "2026-12-28T15:00:00.000Z",
+          "wordCount": null,
+          "title": "Which Fashion Jobs Pay the Most? (Best of 2026)",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg5OTI0/fashion-job-salaries-pay-2026.jpg?profile=rss",
+            "length": "399813",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg5OTI0/fashion-job-salaries-pay-2026.jpg?profile=rss"
+        },
         {
           "id": "https://fashionista.com/2026/12/accessories-council-ac-is-hiring-an-editorial-business-operations-coordinator-in-new-york-ny",
           "author": "Winnie Liu",
@@ -5951,6 +6096,56 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238934065&preview=true&preview_id=1238934065",
+          "author": "Hikmat Mohammed for ARTnews",
+          "description": "Luxury dominated at the auction house, with sales in the category rising 23 percent year over year and 94 percent since 2021.",
+          "link": "https://robbreport.com/lifestyle/news/bonhams-auction-sales-1238934065/",
+          "publishedOn": "2026-12-28T22:00:00.000Z",
+          "wordCount": 8737,
+          "title": "Bonhams’s Sales Surpassed $1 Billion This Year",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/bonhams-2026-sales.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238934070&preview=true&preview_id=1238934070",
+          "author": "Nicole Hoey",
+          "description": "'Explora I' was turned into a fictitious vessel in the hit Netflix series.",
+          "link": "https://robbreport.com/lifestyle/news/explora-journeys-explora-1-emily-in-paris-1238934070/",
+          "publishedOn": "2026-12-28T21:00:00.000Z",
+          "wordCount": 8779,
+          "title": "Explora Journeys’s 814-Foot Ship Just Starred in the Final Season of ‘Emily in Paris’",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/emily-in-paris-explora-1.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238934059",
+          "author": "Jonah Flicker",
+          "description": "These are fantastic new reposado tequilas designed for sipping.",
+          "link": "https://robbreport.com/food-drink/spirits/cachasol-rare-beauty-reposado-series-1238934059/",
+          "publishedOn": "2026-12-28T20:00:00.000Z",
+          "wordCount": 8627,
+          "title": "This Superb New Tequila Series Was Aged in Wine, Bourbon, and Mexican Rum Barrels",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Cachasol_Tequila_Reposado.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238929674&preview=true&preview_id=1238929674",
+          "author": "Wendy Bowman",
+          "description": "The NoMad residence also has a custom climbing wall connecting to a lofted passage above the children's bedrooms.",
+          "link": "https://robbreport.com/shelter/homes-for-sale/260-5th-avenue-7th-floor-loft-new-york-1238929674/",
+          "publishedOn": "2026-12-28T19:00:00.000Z",
+          "wordCount": 8858,
+          "title": "This $6 Million Fifth Avenue Loft Pairs Empire State Views With an Indoor Slide",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/260FifthAvenue-7thFlr-NY-FI.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238928456&preview=true&preview_id=1238928456",
+          "author": "Victoria Gomelsky",
+          "description": "The Escapement is landing in Sin City this Feburary.",
+          "link": "https://robbreport.com/style/watch-collector/the-escapement-las-vegas-1238928456/",
+          "publishedOn": "2026-12-28T17:00:00.000Z",
+          "wordCount": 9141,
+          "title": "A Disneyland for Watch Lovers Is Heading to Las Vegas",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/the-escapement-show-preview.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238933892&preview=true&preview_id=1238933892",
           "author": "Howard Walker",
           "description": "Built by Galpin Auto Sports based on the Ford GT, the unique supercar will be offered through RM Sotheby’s on January 28.",
@@ -6878,6 +7073,16 @@
       "siteUrl": "https://www.vogue.com",
       "articles": [
         {
+          "id": "6b2995bfc20d8c46594f9711",
+          "author": "Marley Marius",
+          "description": "Joshua Henry breaks down five albums and songs that helped him and Julia Harriman crack the sound of “The Conversation,” playing at the Astor Place Theatre through January 10.",
+          "link": "https://www.vogue.com/article/a-soundtrack-to-the-conversation-joshua-henry-julia-harriman",
+          "publishedOn": "2026-12-28T20:30:30.000Z",
+          "wordCount": 25004,
+          "title": "A Soundtrack to ‘The Conversation’",
+          "imageUrl": "https://assets.vogue.com/photos/6b32c59bddeb4e35a60b7580/16:9/w_1280,c_limit/0218%20-%20Julia%20Harriman%20and%20Joshua%20Henry%20in%20The%20Conversation,%20directed%20by%20Kenny%20Leon%20%C2%A9Matthew%20Murphy..jpg"
+        },
+        {
           "id": "6b210be5e65b87a759923404",
           "author": null,
           "description": "Gucci Fall 1997 Ready-to-Wear collection, runway looks, beauty, models, and reviews.",
@@ -6976,6 +7181,16 @@
           "wordCount": 26480,
           "title": "January 1 Is an Important Manifestation Day—Here’s How to Make the Most of It",
           "imageUrl": "https://assets.vogue.com/photos/67f52ab26d0fd86913442220/16:9/w_1280,c_limit/1090048002"
+        },
+        {
+          "id": "6b2bc687c22f1f97622c8a13",
+          "author": "Liam Hess, Nicole Kliest",
+          "description": "Where to stay, eat, and shop in New York’s most discreetly glamorous neighborhood.",
+          "link": "https://www.vogue.com/article/vogue-guide-to-tribeca-new-york",
+          "publishedOn": "2026-12-28T08:30:00.000Z",
+          "wordCount": 31961,
+          "title": "Vogue’s Guide to Tribeca: Where to Stay, Shop, and Eat",
+          "imageUrl": "https://assets.vogue.com/photos/6b3286f2322eeee0566599e7/16:9/w_1280,c_limit/GettyImages-1009144718.jpg"
         },
         {
           "id": "6b1f01ee6da5378c3479ea93",
@@ -10015,6 +10230,36 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMickFVX3lxTE04ZGpLemg2MjMyRUxxeHZwcUhOS2Z0c2xldklDTWFhZW9XN3Y1amNITmk0T19nUGxVWlB0ZTB3VlFkbWV1dmkzRlF0ZXc0a1g2bi00MkpfOWhaa2VzV1p6Tzk4WmQ3MnhENmJGWGVGRTBMZ9IBckFVX3lxTE53YVZ2RHF2V1BieG1Wb09TZGRFSTdTWmd2NGlIUDVRTmZjWXUzOS1qeTlMREx6X05iU2pXLWZIbWNEV1lwOGpVYmJ6Z0RlU2F3SXNhamhsdXlvZS1QZlNSZ0w4WnNtb08tNnJqTFNjMTJ5UQ",
+          "author": null,
+          "description": "Roller skating, restaurants & Harris Teeters: What’s new or coming in 2027 around Rock Hill  Rock Hill Herald",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04ZGpLemg2MjMyRUxxeHZwcUhOS2Z0c2xldklDTWFhZW9XN3Y1amNITmk0T19nUGxVWlB0ZTB3VlFkbWV1dmkzRlF0ZXc0a1g2bi00MkpfOWhaa2VzV1p6Tzk4WmQ3MnhENmJGWGVGRTBMZ9IBckFVX3lxTE53YVZ2RHF2V1BieG1Wb09TZGRFSTdTWmd2NGlIUDVRTmZjWXUzOS1qeTlMREx6X05iU2pXLWZIbWNEV1lwOGpVYmJ6Z0RlU2F3SXNhamhsdXlvZS1QZlNSZ0w4WnNtb08tNnJqTFNjMTJ5UQ?oc=5",
+          "publishedOn": "2026-12-28T16:23:42.000Z",
+          "wordCount": 12722,
+          "title": "Roller skating, restaurants & Harris Teeters: What’s new or coming in 2027 around Rock Hill - Rock Hill Herald",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMiUkFVX3lxTE9pWWJwX2JWNnFtWnIzWENvcURZLWYzZFR2aGhxN0p0S1hGS1N3SThfWWlFWE02bEZwUUoyOE9rU2pSUG5iUmdFdkhZTXpMZy1EcUE",
+          "author": null,
+          "description": "This Thursday, Dec. 31, kids can celebrate New Year’s Eve at noon at the National Building Museum: storytime, party hats and roller skating for $12 a child  Secret DC",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pWWJwX2JWNnFtWnIzWENvcURZLWYzZFR2aGhxN0p0S1hGS1N3SThfWWlFWE02bEZwUUoyOE9rU2pSUG5iUmdFdkhZTXpMZy1EcUE?oc=5",
+          "publishedOn": "2026-12-28T15:08:48.000Z",
+          "wordCount": 12722,
+          "title": "This Thursday, Dec. 31, kids can celebrate New Year’s Eve at noon at the National Building Museum: storytime, party hats and roller skating for $12 a child - Secret DC",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMiqAFBVV95cUxPR1FIRTVTcno3Y2djOVJESEFsM1FnWDhVV0k4OHF3MFlfSEJGTTd3UUltU0NaQUhoRDFHVE9aMjd2YVBLYWZwY3UzZUNHVGhFbHlTQzVmUHR4YkVoZjhOcnE4LXlQeEY5RzM0VzBLMmJyMVR4Mkc2SWlJTjQtVGpqM2NZX1dLNW1fWmsxLXpZYURhSHBuNHB3QTM5WlItRk8xZVBoeGl2dEU",
+          "author": null,
+          "description": "Hawks Bring Atlanta’s Roller-Skating Culture to State Farm Arena  Atlanta Daily World",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1FIRTVTcno3Y2djOVJESEFsM1FnWDhVV0k4OHF3MFlfSEJGTTd3UUltU0NaQUhoRDFHVE9aMjd2YVBLYWZwY3UzZUNHVGhFbHlTQzVmUHR4YkVoZjhOcnE4LXlQeEY5RzM0VzBLMmJyMVR4Mkc2SWlJTjQtVGpqM2NZX1dLNW1fWmsxLXpZYURhSHBuNHB3QTM5WlItRk8xZVBoeGl2dEU?oc=5",
+          "publishedOn": "2026-12-27T17:17:00.000Z",
+          "wordCount": 12722,
+          "title": "Hawks Bring Atlanta’s Roller-Skating Culture to State Farm Arena - Atlanta Daily World",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMijgFBVV95cUxQQmQ4Vk5hMTJjeEVLTHpXRnZtR25mRWt3eWtnbDNPTjBYaFU1SElOTXp6bG80M2NvbDhQTGhOMzJlejV4V1dJMGhwei1ZZFFUalJqUU1BWVhRTmhUWlhVYlFlc3pBSTFyeHRKLTJtdlpDSk1IQWxZei16YW5yLUlVMlZ1Y2FDTkJacFJJZHV3",
           "author": null,
           "description": "Happenings around the Perham area, Dec. 24-Jan. 3  Perham Focus",
@@ -11013,6 +11258,26 @@
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
         {
+          "id": "https://www.themarginalian.org/?p=87390",
+          "author": "Maria Popova",
+          "description": "We are the survivors of immense and minute events — violent cosmic collisions and subtle genetic mutations, the deaths of innumerable suns and the births of innumerable cells, the splitting of continents and the splitting of atoms. Out of it all, we emerged as creatures muzzled by a consciousness that demands we give meaning to our survival. It will not come like alms dropped from the unfeeling hand of the universe. It cannot be found ready-made in the great books and the great teachers, or bought at the price of an Ivy League tuition, or sold by Silicon Valley in… read article",
+          "link": "https://www.themarginalian.org/2026/12/28/le-guin-life/",
+          "publishedOn": "2026-12-28T18:17:50.000Z",
+          "wordCount": 2203,
+          "title": "Ursula K. Le Guin on the Meaning of Life",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2018/04/ursulakleguin_galaxy.jpg?fit=600%2C315&ssl=1"
+        },
+        {
+          "id": "https://www.themarginalian.org/?p=87319",
+          "author": "Maria Popova",
+          "description": "The great myth is that truth is an emergent property of fact, that it bubbles up from the bottom of reality once the mind attains enough fathoms of factuality. But objective reality — all those things like gravity and light and the fossil of the Archaeopteryx that exist whether or not we believe in them — is pocked with myriad subjective realities, each lensed through the particular qualia of the perceiver, each a function not of the mind alone but of the entire organism and the whole of its lived experience, embodied and enacted by the total creature. What we… read article",
+          "link": "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth/",
+          "publishedOn": "2026-12-28T16:05:17.000Z",
+          "wordCount": 2189,
+          "title": "Truth, Fact, and the Patterning of Reality: Virginia Woolf on How We Come to Know the World",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2023/09/virginiawoolf0000.jpg?fit=600%2C315&ssl=1"
+        },
+        {
           "id": "https://www.themarginalian.org/?p=88653",
           "author": "Maria Popova",
           "description": "We are singing stardust. Before we spoke, before we summed, we sang — older than language, more primal than mathematics, it is music we sent into interstellar space when we reached for contact, trying to articulate to an alien civilization who and what we are. Music sings our own secret knowledge back to ourselves, those things we know not with the mind but with the being, things beyond explanation, beyond understanding, beyond the reach of reason. This is so because, in strumming our neurophysiology, music channels the wisdom of the body electric, which contains but transcends the mind, for the… read article",
@@ -11440,6 +11705,16 @@
       "siteUrl": "https://tinybuddha.com/",
       "articles": [
         {
+          "id": "https://tinybuddha.com/?p=463109",
+          "author": "Elyane Cloarec",
+          "description": "“Between stimulus and response there is a space. In that space is our power to choose our response.” ~Viktor Frankl\nFor years, I had a sentence I repeated to myself almost every evening: “Tomorrow, I’ll really start.”\nI said it on the couch, on my third episode of a series I didn’t even like. I said it in bed, phone in hand, thumb still scrolling long after I’d stopped seeing anything. I said it with a heavy kind of tiredness that had nothing to do with my body.\nFrom the outside, my life looked fine. I had responsibilities, deadlines, people …",
+          "link": "https://tinybuddha.com/blog/i-wasnt-lazy-the-truth-about-my-avoidance/",
+          "publishedOn": "2026-12-28T16:23:50.000Z",
+          "wordCount": 9711,
+          "title": "I Wasn’t Lazy: The Truth About My Avoidance",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Avoidance.jpg"
+        },
+        {
           "id": "https://tinybuddha.com/?p=463050",
           "author": "Robert S. Mooshagian",
           "description": "“You must love in such a way that the person you love feels free.” ~Thich Nhat Hanh\nI spent a long time believing that if I cared enough about something, I needed to keep pushing until it was fixed.\nAn unanswered message called for another message. A disagreement called for a clearer explanation. If I thought someone misunderstood me, I kept talking until I believed I had made myself understood.\nThat habit came from a place I once considered admirable. I didn’t want to give up on people. I wanted to show commitment through effort.\nEventually I had to …",
@@ -11633,6 +11908,46 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245468",
+          "author": "Andy Corbley",
+          "description": "Chinese hospitals have started commercial use of photon-counting CT scanners, a substantially improved form of the technology that reduces a patient’s radiation exposure by up to 90%. Developed by Neusoft Medical Systems after a decade of R&D, hospitals in the far north and southeast of China took delivery of the new medical imager after it […]\nThe post New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90% appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
+          "publishedOn": "2026-12-28T20:30:32.000Z",
+          "wordCount": 8553,
+          "title": "New Commercial CT Scanner Design Cuts Patient Radiation Exposure by 90%",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-photon-counting-CT-machine-can-reveal.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245464",
+          "author": "Andy Corbley",
+          "description": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history. Nearly 1 in 3 Americans gave their time to help others, whether at food banks, schools, hospitals, shelters, or the countless local organizations that rely on volunteers to […]\nThe post Volunteering in America Surges to Highest Rate on Record According to Two-Year Study appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
+          "publishedOn": "2026-12-28T16:30:32.000Z",
+          "wordCount": 8417,
+          "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/volunteer-volunteering-credit-unsplash.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245459",
+          "author": "Andy Corbley",
+          "description": "“I could have been Jack the Ripper and she was getting in,” said the motorist who saved a woman and her dog from an impending coyote attack. A suburb in Washington state was the stage for what could have been a tragedy red in tooth and claw, as one of Rose Adams’ neighbors found herself […]\nThe post Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
+          "publishedOn": "2026-12-28T14:00:08.000Z",
+          "wordCount": 8426,
+          "title": "Woman and Her Dog Rescued by Neighbor After Getting Swarmed by Coyotes",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-30.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245154",
+          "author": "Daniel Kuhn",
+          "description": "With a new year on the way, many need a reminder that it’s never too late to chase a dream. Ed Cerni, 99, just a fulfilled a goal decades in the making, becoming the oldest graduate in the University of Central Florida’s history. His route to a diploma was anything but conventional. At 13, after […]\nThe post 99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/99-year-old-wwii-veteran-ucf-oldest-graduate/",
+          "publishedOn": "2026-12-28T13:21:11.000Z",
+          "wordCount": 8535,
+          "title": "99-Year-Old WWII Navy Veteran Becomes UCF’s Oldest Graduate",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-25.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245455",
           "author": "Andy Corbley",
@@ -12826,6 +13141,16 @@
       "siteUrl": "https://reactormag.com/",
       "articles": [
         {
+          "id": "https://reactormag.com/?p=865902",
+          "author": "Leah Schnelbach",
+          "description": "A brutal, breathtaking masterpiece. \nThe post With <em>Werwulf</em>, Robert Eggers May Have Made The Best Film of 2026 appeared first on Reactor.",
+          "link": "https://reactormag.com/movie-review-werwulf/",
+          "publishedOn": "2026-12-28T14:30:06.000Z",
+          "wordCount": null,
+          "title": "With Werwulf, Robert Eggers May Have Made The Best Film of 2026",
+          "imageUrl": null
+        },
+        {
           "id": "https://reactormag.com/?p=865825",
           "author": "Matthew Byrd",
           "description": "More like Edward the Worst, amiright?\nThe post Robert Eggers Reveals the Obscure Piece of Medieval History that Inspired <i>Werewulf</i> appeared first on Reactor.",
@@ -13552,6 +13877,17 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=429019",
+          "author": "Michael Kozlowski",
+          "description": "The EEGOREAD A4 is a pocket-sized 3.98-inch magnetic E Ink e-reader designed to attach magnetically to the back of a smartphone or protective cover. \n<p>The post EEGOREAD A4 Mini E-Reader is now available first appeared on Good e-Reader.</p>",
+          "link": "https://goodereader.com/blog/electronic-readers/eegoread-a4-mini-e-reader-is-now-available/",
+          "publishedOn": "2026-12-28T18:47:03.000Z",
+          "wordCount": null,
+          "title": "EEGOREAD A4 Mini E-Reader is now available",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=429010",
           "author": "Michael Kozlowski",
