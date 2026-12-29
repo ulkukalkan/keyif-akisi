@@ -1343,6 +1343,26 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "publishedOn": "2026-12-29T05:05:00.000Z",
+          "wordCount": 2840,
+          "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1024&h=740&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+          "author": null,
+          "description": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+          "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+          "publishedOn": "2026-12-29T05:00:00.000Z",
+          "wordCount": 3727,
+          "title": "Counting Down to 2027: Three",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdownthree_oli_20140906_th.jpg?w=720&h=480&fit=clip"
+        },
+        {
           "id": "https://www.nasa.gov/?p=1076482",
           "author": "Elizabeth Shaw",
           "description": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords.  A record 20 nations […]",
@@ -2159,6 +2179,26 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+          "author": null,
+          "description": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging [&#8230;]",
+          "link": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+          "publishedOn": "2026-12-29T12:00:00.000Z",
+          "wordCount": 7821,
+          "title": "The movies we couldn’t stop talking about in 2026",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "author": null,
+          "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "publishedOn": "2026-12-29T11:11:29.000Z",
+          "wordCount": 3663,
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
         {
           "id": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
           "author": null,
@@ -7073,6 +7113,106 @@
       "siteUrl": "https://www.vogue.com",
       "articles": [
         {
+          "id": "6b1bbb7bd98d9572736533f4",
+          "author": null,
+          "description": "Ralph Lauren Fall 1995 Ready-to-Wear collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
+          "publishedOn": "2026-12-29T12:30:17.000Z",
+          "wordCount": 59796,
+          "title": "Ralph Lauren Fall 1995 Ready-to-Wear",
+          "imageUrl": "https://assets.vogue.com/photos/6b2414fb96e54e1d8d4240bb/16:9/pass/00001-ralph-lauren-fall-1995-ready-to-wear-CN10074434-ingrid-seynhaeve.jpg"
+        },
+        {
+          "id": "6b246914fe781bf724f06d32",
+          "author": "Corinne Pierre-Louis",
+          "description": "Planning a wedding? Look to Vogue brides for inspiration: From re-imagined minis to classic ballgowns, these are the 2026 wedding dress trends worth bookmarking for your own day.",
+          "link": "https://www.vogue.com/article/top-wedding-dress-trends-vogue-brides-2026",
+          "publishedOn": "2026-12-29T11:00:00.000Z",
+          "wordCount": 30973,
+          "title": "5 Wedding Dress Trends We Spotted on Vogue Brides in 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6acc1176ea3b489c2be6374a/16:9/w_1280,c_limit/AllisonSimu-VogueFinal-046.jpg"
+        },
+        {
+          "id": "6b24057197821f6c36d6c262",
+          "author": "Laura Hawkins",
+          "description": "Seven staffers reveal the second-hand fashion they’re coveting for the new year, from Phoebe Philo-era Céline to Prada skirts.",
+          "link": "https://www.vogue.com/article/seven-holy-grail-vintage-items-for-2027",
+          "publishedOn": "2026-12-29T11:00:00.000Z",
+          "wordCount": 25775,
+          "title": "The 7 Holy Grail Vintage Pieces The Vogue Editors Are Hunting For in 2027",
+          "imageUrl": "https://assets.vogue.com/photos/6b240571a3d3ed12ba1bf4eb/16:9/w_1280,c_limit/GettyImages-104429140.jpg"
+        },
+        {
+          "id": "6b1f1184234e74677102a90d",
+          "author": "Joan Kennedy",
+          "description": "Vogue asked a tarot reader and astrologer to predict 2027 trends.",
+          "link": "https://www.vogue.com/article/fashion-forecast-a-tarot-reader-and-astrologer-predict-2027-trends",
+          "publishedOn": "2026-12-29T11:00:00.000Z",
+          "wordCount": 26628,
+          "title": "Fashion Forecast: a Tarot Reader and Astrologer Predict 2027 Trends",
+          "imageUrl": "https://assets.vogue.com/photos/6b297d79900368eef2ce34d6/16:9/w_1280,c_limit/Astrology_V2.jpg"
+        },
+        {
+          "id": "5e3aed3aed54710008d909d9",
+          "author": "Kristina Rutkowski",
+          "description": "These are the best lingerie brands for all bodies, styles, and price ranges. Whether it’s comfort or confidence, shop Natori, Skims, Fleur du Mal and more.",
+          "link": "https://www.vogue.com/article/best-lingerie-brands",
+          "publishedOn": "2026-12-29T11:00:00.000Z",
+          "wordCount": 42313,
+          "title": "Vogue’s Guide to the Lingerie Brands to Know in 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b1c53ed6ba133d27aa46e60/16:9/w_1280,c_limit/ARAKS_QUINTANA_JAM_SHOPIFY-2.jpg"
+        },
+        {
+          "id": "6b240f3b31fbcb3e440c074a",
+          "author": "Hannah Matthews",
+          "description": "“Virtually every person I speak with expresses a version of this: Soft stomachs are sexy, arousing, aesthetically pleasing, divine, erotic, not just tolerable but deeply lovable, worthy of admiration and worship. I love soft bellies and find them hot, each of my (objectively hot as hell) friends tells me, one by one..except for my own.",
+          "link": "https://www.vogue.com/article/ode-to-a-soft-belly",
+          "publishedOn": "2026-12-29T10:00:00.000Z",
+          "wordCount": 27930,
+          "title": "Ode to a Soft Belly",
+          "imageUrl": "https://assets.vogue.com/photos/6b24125cfe781bf724f0528f/16:9/w_1280,c_limit/GettyImages-544282552.jpeg"
+        },
+        {
+          "id": "6b33573c93a8b7c29f58a544",
+          "author": "Hannah Coates",
+          "description": "From high-gloss lilac ceilings to velvety aubergine walls, top interior designers share how to bring purple—the shade that conquered the fall 2026 runways—into your home.",
+          "link": "https://www.vogue.com/article/purple-interior-design-trend",
+          "publishedOn": "2026-12-29T08:00:00.000Z",
+          "wordCount": 28194,
+          "title": "Fashion’s New Favorite Color Is Coming for Your Interiors, Too",
+          "imageUrl": "https://assets.vogue.com/photos/6b33626cbdeb5df1ce59100c/16:9/w_1280,c_limit/Boz%20Gagovski(2).JPEG"
+        },
+        {
+          "id": "6584f2d9aa6d5a8046264ee1",
+          "author": "Gia Yetikyel  , Nicole Kliest, Anna Grace Lee",
+          "description": "From black-eyed peas to red underwear and more, read up on these international traditions for good fortune in the new year.",
+          "link": "https://www.vogue.com/article/new-years-eve-traditions",
+          "publishedOn": "2026-12-29T07:17:50.000Z",
+          "wordCount": 28362,
+          "title": "16 New Year’s Superstitions From Around the World",
+          "imageUrl": "https://assets.vogue.com/photos/6584f91d077faa100443d1ba/16:9/w_1280,c_limit/514703066"
+        },
+        {
+          "id": "6b320d245990220525aeab1a",
+          "author": "Liam Hess",
+          "description": "If “You Can See Everything” had you bowing at the altar of Amanda Seyfried, wait until you watch her play an 18th-century religious leader in the criminally underwatched “The Testament of Ann Lee.”",
+          "link": "https://www.vogue.com/article/you-really-should-have-watched-the-testament-of-ann-lee",
+          "publishedOn": "2026-12-29T05:51:51.000Z",
+          "wordCount": 27038,
+          "title": "‘The Testament of Ann Lee’ Is the Ecstatic, Unhinged Amanda Seyfried Showcase You Might Have Missed",
+          "imageUrl": "https://assets.vogue.com/photos/695d8231ef502e75c852e8e1/16:9/w_1280,c_limit/Eddie_Wrey_EDIT_57_FINAL_4BY5.jpg"
+        },
+        {
+          "id": "69d85d9ff925f724a83b886f",
+          "author": "Vogue",
+          "description": "We at Vogue have sifted through the archives for the most charming old pictures of Jude Law, who celebrates his 54th birthday today.",
+          "link": "https://www.vogue.com/slideshow/vintage-pictures-of-jude-law",
+          "publishedOn": "2026-12-29T05:05:00.000Z",
+          "wordCount": 25315,
+          "title": "19 Vintage Pictures of a Jolly, Young Jude Law",
+          "imageUrl": "https://assets.vogue.com/photos/6b334c2c322eeee05665a4c5/16:9/w_1280,c_limit/MSDMIIN_EC004%20(1).jpg"
+        },
+        {
           "id": "6b2995bfc20d8c46594f9711",
           "author": "Marley Marius",
           "description": "Joshua Henry breaks down five albums and songs that helped him and Julia Harriman crack the sound of “The Conversation,” playing at the Astor Place Theatre through January 10.",
@@ -10230,6 +10370,26 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMiqAFBVV95cUxOTTB3N05pR1BfcXN6bzl1cFVxV2VLRFRXelY0c1dNUTVleWtDUm44ZlFyc3h2ZEsxRFRrczZBR1pJTUkxd2o1dGlXT2dZSWQ5RHNzU1hMYVZYNG8wVmJZUXVNYXBSSjJsSGdJTk9qZ2xCa0FxSFJQN015NWhPR08xRndaRDJSRjlkOU5NVnZ4ckdreTNleDZFRzdxX0lFOGgwaXN2aXh4cE_SAa4BQVVfeXFMTkdVdnpBR0xxendfNlFZUkxUbll6a0twekRPdmltSTdfNTlsWkZVRXhQeGhjNmwyMHMtSXNSWWRIUEw1Wk96ZlNNOVZuT09pUi1KbmVjdFB4QnM4QU5tSWhEZV8yOTBGWmtGT0tCWjNxVUZiY3o4NHlGdzRDdW1NazIxTnhUbktKdzQ3WmF4ZFI3dHNWaUhJc01idlRDVjg0dlBxWUVxMlZOeVIyREhR",
+          "author": null,
+          "description": "Sayre roller skating rink to host all-night New Year’s event  WETM",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTTB3N05pR1BfcXN6bzl1cFVxV2VLRFRXelY0c1dNUTVleWtDUm44ZlFyc3h2ZEsxRFRrczZBR1pJTUkxd2o1dGlXT2dZSWQ5RHNzU1hMYVZYNG8wVmJZUXVNYXBSSjJsSGdJTk9qZ2xCa0FxSFJQN015NWhPR08xRndaRDJSRjlkOU5NVnZ4ckdreTNleDZFRzdxX0lFOGgwaXN2aXh4cE_SAa4BQVVfeXFMTkdVdnpBR0xxendfNlFZUkxUbll6a0twekRPdmltSTdfNTlsWkZVRXhQeGhjNmwyMHMtSXNSWWRIUEw1Wk96ZlNNOVZuT09pUi1KbmVjdFB4QnM4QU5tSWhEZV8yOTBGWmtGT0tCWjNxVUZiY3o4NHlGdzRDdW1NazIxTnhUbktKdzQ3WmF4ZFI3dHNWaUhJc01idlRDVjg0dlBxWUVxMlZOeVIyREhR?oc=5",
+          "publishedOn": "2026-12-29T01:53:21.000Z",
+          "wordCount": 12722,
+          "title": "Sayre roller skating rink to host all-night New Year’s event - WETM",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMiiAFBVV95cUxOTmF4UzBXZWkycV9IZmNTXzg2eHd0RjVJbko4Nkw1eVFzZ3ZMenJNR2xYaXFzSDBjZVB5b19nelFpQ3ZxNE9nME44Nm5MRG85WXBlby0tLVhtM2ZENzF3RmJpZUFxVDVlMllKZmNOVDN5aW1CY2V4Rm1QWndJZFJWNVpMQ2lVcUl3",
+          "author": null,
+          "description": "Sayre roller skating rink to host all-night New Year’s event  Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTmF4UzBXZWkycV9IZmNTXzg2eHd0RjVJbko4Nkw1eVFzZ3ZMenJNR2xYaXFzSDBjZVB5b19nelFpQ3ZxNE9nME44Nm5MRG85WXBlby0tLVhtM2ZENzF3RmJpZUFxVDVlMllKZmNOVDN5aW1CY2V4Rm1QWndJZFJWNVpMQ2lVcUl3?oc=5",
+          "publishedOn": "2026-12-29T01:53:21.000Z",
+          "wordCount": 12722,
+          "title": "Sayre roller skating rink to host all-night New Year’s event - Yahoo",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMickFVX3lxTE04ZGpLemg2MjMyRUxxeHZwcUhOS2Z0c2xldklDTWFhZW9XN3Y1amNITmk0T19nUGxVWlB0ZTB3VlFkbWV1dmkzRlF0ZXc0a1g2bi00MkpfOWhaa2VzV1p6Tzk4WmQ3MnhENmJGWGVGRTBMZ9IBckFVX3lxTE53YVZ2RHF2V1BieG1Wb09TZGRFSTdTWmd2NGlIUDVRTmZjWXUzOS1qeTlMREx6X05iU2pXLWZIbWNEV1lwOGpVYmJ6Z0RlU2F3SXNhamhsdXlvZS1QZlNSZ0w4WnNtb08tNnJqTFNjMTJ5UQ",
           "author": null,
           "description": "Roller skating, restaurants & Harris Teeters: What’s new or coming in 2027 around Rock Hill  Rock Hill Herald",
@@ -11258,6 +11418,16 @@
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
         {
+          "id": "https://www.themarginalian.org/?p=88662",
+          "author": "Maria Popova",
+          "description": "Hindsight is where we recognize the patterns of our lives, lives shaped by the quality and direction of our attention. What we pay attention to says more about who we are than all of our declarations, bios, and resumés combined. In the annual hindsight ritual of distilling the “best” of The Marginalian, here is a Venn diagram of what I gave my most passionate attention in writing (besides the book that came out this year, seven years in the making) and what readers gave their most passionate attention in reading, which never perfectly coincide — a lovely reminder that we… read article",
+          "link": "https://www.themarginalian.org/2026/12/28/best-of-2026/",
+          "publishedOn": "2026-12-29T01:19:33.000Z",
+          "wordCount": 2055,
+          "title": "The Bird in the Heart, the Sea in the Soul, and How to Be More Alive: The Best of The Marginalian 2026",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/01/CirrocumulusSea_MariaPopova_cr.jpg?fit=1200%2C630&ssl=1"
+        },
+        {
           "id": "https://www.themarginalian.org/?p=87390",
           "author": "Maria Popova",
           "description": "We are the survivors of immense and minute events — violent cosmic collisions and subtle genetic mutations, the deaths of innumerable suns and the births of innumerable cells, the splitting of continents and the splitting of atoms. Out of it all, we emerged as creatures muzzled by a consciousness that demands we give meaning to our survival. It will not come like alms dropped from the unfeeling hand of the universe. It cannot be found ready-made in the great books and the great teachers, or bought at the price of an Ivy League tuition, or sold by Silicon Valley in… read article",
@@ -11908,6 +12078,16 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/events061229/",
+          "author": "Good News Network",
+          "description": "On this day 80 years ago, a decade and a half after the Irish War of Independence and its treaty-induced interim government, Ireland was born when it adopted its own Constitution. A document committed to democratic ideals that enshrined the people as masters, it also provided the right to every child for a free primary education provided by the State. (1937)\nThe post Good News in History, December 29 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061229/",
+          "publishedOn": "2026-12-29T08:00:00.000Z",
+          "wordCount": 8899,
+          "title": "Good News in History, December 29",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/12/Fred-Newton-swimmer-fair-use.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245468",
           "author": "Andy Corbley",
@@ -13877,6 +14057,17 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=429024",
+          "author": "Michael Kozlowski",
+          "description": "Winter is upon us and it is time to curl up in a warm blanket and read some e-books, manga or listen to audiobooks with a new e-reader\n<p>The post The Best E-Readers for winter 2027 first appeared on Good e-Reader.</p>",
+          "link": "https://goodereader.com/blog/electronic-readers/the-best-e-readers-for-winter-2027/",
+          "publishedOn": "2026-12-29T04:24:42.000Z",
+          "wordCount": null,
+          "title": "The Best E-Readers for winter 2027",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=429019",
           "author": "Michael Kozlowski",
