@@ -6,6 +6,56 @@
       "siteUrl": "https://www.sciencedaily.com/news/top/",
       "articles": [
         {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+          "author": null,
+          "description": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+          "publishedOn": "2026-12-29T16:28:00.000Z",
+          "wordCount": 2203,
+          "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/skull-fusion-mri-mra-brain-stenosis-stroke-disease.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+          "author": null,
+          "description": "Apollo Moon rocks have revealed that water-rich meteorites arriving over the past 4 billion years could not have supplied most of Earth’s water. The discovery challenges a long-standing theory about the origin of our oceans and offers fresh clues to how Earth became habitable.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
+          "publishedOn": "2026-12-29T15:52:13.000Z",
+          "wordCount": 2934,
+          "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/moon-earth-rising.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+          "author": null,
+          "description": "A groundbreaking new method for identifying fossil species has revealed that fossils previously classified as a single species of Velociraptor actually represent four distinct species. The discovery suggests that dinosaur diversity may have been seriously underestimated, with other species potentially hiding in plain sight.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261219225150.htm",
+          "publishedOn": "2026-12-29T15:02:37.000Z",
+          "wordCount": 2366,
+          "title": "Velociraptor was hiding three new dinosaur species in plain sight",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/velociraptor-mongoliensis.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+          "author": null,
+          "description": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+          "publishedOn": "2026-12-29T12:31:37.000Z",
+          "wordCount": 2231,
+          "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/earthquake-fault-wireframe.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+          "author": null,
+          "description": "The world’s largest known wild chimpanzee community has split into two rival groups, leading to years of lethal attacks against former companions. The extraordinarily rare event offers new clues about the origins of social polarization, collective violence, and human warfare.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+          "publishedOn": "2026-12-29T06:46:46.000Z",
+          "wordCount": 1920,
+          "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/adult-chimpanzee-bares-teeth.webp"
+        },
+        {
           "id": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
           "author": null,
           "description": "Astrophysicists have developed groundbreaking simulations showing how wave-like dark matter could leave hidden fingerprints in light from distant cosmic objects. Their findings suggest that gravitational lensing could help reveal the true nature of the universe’s mysterious invisible matter.",
@@ -1343,6 +1393,26 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://www.nasa.gov/?post_type=press-release&p=1076808",
+          "author": "Lauren E. Low",
+          "description": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
+          "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+          "publishedOn": "2026-12-29T21:05:59.000Z",
+          "wordCount": 3967,
+          "title": "NASA Awards Program Analysis, Support Services Contract",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp"
+        },
+        {
+          "id": "https://www.nasa.gov/?post_type=image-article&p=1076220",
+          "author": "HQ Web Team",
+          "description": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out […]",
+          "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+          "publishedOn": "2026-12-29T15:23:02.000Z",
+          "wordCount": 3932,
+          "title": "Dramatic, Colorful Scene in Orion A",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg"
+        },
+        {
           "id": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
           "author": null,
           "description": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated The […]",
@@ -2179,6 +2249,76 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+          "author": null,
+          "description": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for $10 [&#8230;]",
+          "link": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+          "publishedOn": "2026-12-29T16:30:00.000Z",
+          "wordCount": 4904,
+          "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+          "author": null,
+          "description": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light [&#8230;]",
+          "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+          "publishedOn": "2026-12-29T16:04:50.000Z",
+          "wordCount": 3306,
+          "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0%2C0.49834813799811%2C100%2C93.077370564282&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+          "author": null,
+          "description": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and triggers are excellent, and there [&#8230;]",
+          "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+          "publishedOn": "2026-12-29T14:00:00.000Z",
+          "wordCount": 6967,
+          "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+          "author": null,
+          "description": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously [&#8230;]",
+          "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+          "publishedOn": "2026-12-29T14:00:00.000Z",
+          "wordCount": 5115,
+          "title": "A new app tries to redefine your relationship with phone calls",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "author": null,
+          "description": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]",
+          "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "publishedOn": "2026-12-29T13:57:14.000Z",
+          "wordCount": 3936,
+          "title": "PlayStation has been training AI on your personal data for months",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "author": null,
+          "description": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "publishedOn": "2026-12-29T13:00:00.000Z",
+          "wordCount": 6991,
+          "title": "Claude’s office suite is a logical step toward workplace slopification",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=2.5956566701138%2C0%2C94.808686659772%2C100&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "author": null,
+          "description": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+          "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "publishedOn": "2026-12-29T13:00:00.000Z",
+          "wordCount": 14942,
+          "title": "A guide to Congress’ big plans for Big Tech",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
         {
           "id": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
           "author": null,
@@ -3627,6 +3767,36 @@
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
         {
+          "id": "https://techcrunch.com/?p=3202350",
+          "author": "Kate Park",
+          "description": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+          "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "publishedOn": "2026-12-29T20:15:00.000Z",
+          "wordCount": 3495,
+          "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800"
+        },
+        {
+          "id": "https://techcrunch.com/?p=2942343",
+          "author": "Amanda Silberling",
+          "description": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+          "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "publishedOn": "2026-12-29T16:05:00.000Z",
+          "wordCount": 6708,
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3202869",
+          "author": "Rebecca Bellan",
+          "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+          "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "publishedOn": "2026-12-29T15:45:00.000Z",
+          "wordCount": 4339,
+          "title": "AI will get cheaper to use, and pricier to build, in 2027",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800"
+        },
+        {
           "id": "https://techcrunch.com/?p=3203814",
           "author": "Connie Loizos",
           "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -4703,6 +4873,66 @@
       "feedUrl": "https://fashionista.com/.rss/excerpt/",
       "siteUrl": "https://fashionista.com",
       "articles": [
+        {
+          "id": "https://fashionista.com/2026/12/jone-apparel-brand",
+          "author": "Fashionista",
+          "description": "Artisans use Kalamkari and Ajrakh, centuries-old hand-painting, block-printing and natural-dyeing techniques.",
+          "link": "https://fashionista.com/2026/12/jone-apparel-brand",
+          "publishedOn": "2026-12-29T15:30:00.000Z",
+          "wordCount": null,
+          "title": "Jone: An Apparel Brand That Creates Handmade Designs In Collaboration With Indian Artisans",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMjk4/jone.jpg?profile=rss",
+            "length": "2395881",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMjk4/jone.jpg?profile=rss"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/fashion-week-heatwaves-climate-change-2026-2",
+          "author": "Neia Dizon",
+          "description": "Record heat during Paris' Men's and Couture weeks exposed the fragility of a fashion calendar built for a climate that no longer exists, and New York may be next.",
+          "link": "https://fashionista.com/2026/12/fashion-week-heatwaves-climate-change-2026-2",
+          "publishedOn": "2026-12-29T15:00:00.000Z",
+          "wordCount": null,
+          "title": "Is The Future of Fashion Weeks… Sweat? (Best of 2026)",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg5NjYz/untitled.jpg?profile=rss",
+            "length": "1358414",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzg5NjYz/untitled.jpg?profile=rss"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/fashionista-editors-best-purchases-december-2026",
+          "author": "Catie Pusateri",
+          "description": "We're wrapping up 2026 with updated denim silhouettes and stylish outerwear.",
+          "link": "https://fashionista.com/2026/12/fashionista-editors-best-purchases-december-2026",
+          "publishedOn": "2026-12-29T13:30:00.000Z",
+          "wordCount": null,
+          "title": "Fashionista's December Shopping List: 19 Items Our Editors Love",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExODkz/fashionista-editors-december-2026-shopping-list.jpg?profile=rss&x=48&y=22",
+            "length": "436545",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExODkz/fashionista-editors-december-2026-shopping-list.jpg?profile=rss&x=48&y=22"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/live-shopping-indie-beauty-brands-2",
+          "author": "Elizabeth Denton",
+          "description": "Indie labels can't outspend the biggest players on TikTok Shop, so they're competing via community, consistency and a willingness to do the work themselves.",
+          "link": "https://fashionista.com/2026/12/live-shopping-indie-beauty-brands-2",
+          "publishedOn": "2026-12-29T13:00:00.000Z",
+          "wordCount": null,
+          "title": "How Do Small Beauty Brands Compete in the Labor-Intensive World of Live Selling? (Best of 2026)",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzkwNDQ2/untitled.jpg?profile=rss&x=51&y=47",
+            "length": "4516882",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzkwNDQ2/untitled.jpg?profile=rss&x=51&y=47"
+        },
         {
           "id": "https://fashionista.com/2026/12/fashion-jobs-highest-salary-pay-2026-2",
           "author": "Dhani Mau",
@@ -6136,6 +6366,36 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238935447",
+          "author": "Jonah Flicker",
+          "description": "This is the first new brand from the Japanese whisky giant in nearly a decade.",
+          "link": "https://robbreport.com/food-drink/spirits/suntory-gate-blend-of-scotch-and-japanese-whisky-1238935447/",
+          "publishedOn": "2026-12-29T21:00:00.000Z",
+          "wordCount": 8720,
+          "title": "Suntory Made a Mellow Scotch and Japanese Whisky Blend to Appeal to Young Drinkers",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Suntory_Gate.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238934068&preview=true&preview_id=1238934068",
+          "author": "Hikmat Mohammed for ARTnews",
+          "description": "The Ukrainian parliament revealed that since the beginning of December, 783 museum artifacts have been secretly shipped including unique icons to protect them from Russia's attacks",
+          "link": "https://robbreport.com/lifestyle/news/ukraine-evacuates-museum-artifacts-louvre-museum-1238934068/",
+          "publishedOn": "2026-12-29T18:00:00.000Z",
+          "wordCount": 8475,
+          "title": "Ukraine Has Evacuated Nearly 800 Artifacts to the Louvre and Other European Museums",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/louvre-museum.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238933875&preview=true&preview_id=1238933875",
+          "author": "Wendy Bowman",
+          "description": "The property pairs Howard Backen’s architecture with a starring role in the movie \"Artificial.\"",
+          "link": "https://robbreport.com/shelter/celebrity-homes/thomas-keller-estate-napa-valley-1238933875/",
+          "publishedOn": "2026-12-29T14:00:00.000Z",
+          "wordCount": 9007,
+          "title": "Thomas Keller Co-Owns This 500-Acre Napa Valley Estate. Now It Can Be Yours for $39 Million.",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/ThomasKellerHouse_CA_FI.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238934065&preview=true&preview_id=1238934065",
           "author": "Hikmat Mohammed for ARTnews",
           "description": "Luxury dominated at the auction house, with sales in the category rising 23 percent year over year and 94 percent since 2021.",
@@ -7112,6 +7372,46 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b33b8c937b8e74725ec98c7",
+          "author": "Laure Guilbault",
+          "description": "Isabel Marant will return to the creative leadership of the house.",
+          "link": "https://www.vogue.com/article/kim-bekker-exits-isabel-marant",
+          "publishedOn": "2026-12-29T13:48:44.000Z",
+          "wordCount": 23258,
+          "title": "Kim Bekker Exits Isabel Marant",
+          "imageUrl": "https://assets.vogue.com/photos/6b34234238ec76ccbf2cff88/16:9/w_1280,c_limit/77282.jpg"
+        },
+        {
+          "id": "6b2b208db27599508a5cd421",
+          "author": "Jacqueline Kilikita",
+          "description": "It’s been an eventful year for the royal family, with plenty of noteworthy beauty moments along the way. From Kate’s teak brunette hair to Meghan’s smoky eyes, here’s our pick of the standout royal beauty looks of 2026.",
+          "link": "https://www.vogue.com/article/best-royal-beauty-looks-of-2026",
+          "publishedOn": "2026-12-29T13:30:00.000Z",
+          "wordCount": 27246,
+          "title": "Smoky Eyes And Sleek Ponytails: The Best Royal Beauty Looks Of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b2b208c9295c784d7892e04/16:9/w_1280,c_limit/GettyImages-2296654946.jpg"
+        },
+        {
+          "id": "6b2199d09759dd7edeb5980d",
+          "author": "Alexandra Hildreth",
+          "description": "New year, new you? Don't scrap the closet completely—sometimes all your wardrobe needs is a subtle styling trick. Check out our favorite trends we hope to take into 2027.",
+          "link": "https://www.vogue.com/article/this-years-five-smallest-styling-tricks-with-the-biggest-impact",
+          "publishedOn": "2026-12-29T13:00:00.000Z",
+          "wordCount": 27463,
+          "title": "This Year’s Five Smallest Styling Tricks With the Biggest Impact",
+          "imageUrl": "https://assets.vogue.com/photos/6b219c5aac8f1e97f664776a/16:9/w_1280,c_limit/Alex_Collage%20(1).jpg"
+        },
+        {
+          "id": "6b15f638cd56f34bd6aed4a2",
+          "author": "Audrey Noble",
+          "description": "From Baroque designs to romantic lace decals, celebrity nail artists Betina Goldstein, Emi Kudo, and Elle Gerstein break down the eight biggest nail art designs they think will be huge in the new year.",
+          "link": "https://www.vogue.com/article/nail-art-trends-2027",
+          "publishedOn": "2026-12-29T13:00:00.000Z",
+          "wordCount": 27338,
+          "title": "Baroque! Jacquard Velvet! Lace! There are the 8 Biggest Nail-Art Trends of 2027",
+          "imageUrl": "https://assets.vogue.com/photos/6b21913de0e3c621b78b6f45/16:9/w_1280,c_limit/GettyImages-567401143%20(1).jpg"
+        },
         {
           "id": "6b1bbb7bd98d9572736533f4",
           "author": null,
@@ -10370,6 +10670,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMiTkFVX3lxTE5MNGlTVDY4RXlLdUhXM1JxVDhoVXJKR1k0TlRvNVlQcjdJYWFqT09tcnFjLWJwNmM1Nmp0c1JSSDRXWW9wMWhkNDh3U196Zw",
+          "author": null,
+          "description": "Roller-skating track by the viaduct in Bolesławiec almost complete  istotne.pl",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MNGlTVDY4RXlLdUhXM1JxVDhoVXJKR1k0TlRvNVlQcjdJYWFqT09tcnFjLWJwNmM1Nmp0c1JSSDRXWW9wMWhkNDh3U196Zw?oc=5",
+          "publishedOn": "2026-12-29T08:00:00.000Z",
+          "wordCount": 12722,
+          "title": "Roller-skating track by the viaduct in Bolesławiec almost complete - istotne.pl",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMiqAFBVV95cUxOTTB3N05pR1BfcXN6bzl1cFVxV2VLRFRXelY0c1dNUTVleWtDUm44ZlFyc3h2ZEsxRFRrczZBR1pJTUkxd2o1dGlXT2dZSWQ5RHNzU1hMYVZYNG8wVmJZUXVNYXBSSjJsSGdJTk9qZ2xCa0FxSFJQN015NWhPR08xRndaRDJSRjlkOU5NVnZ4ckdreTNleDZFRzdxX0lFOGgwaXN2aXh4cE_SAa4BQVVfeXFMTkdVdnpBR0xxendfNlFZUkxUbll6a0twekRPdmltSTdfNTlsWkZVRXhQeGhjNmwyMHMtSXNSWWRIUEw1Wk96ZlNNOVZuT09pUi1KbmVjdFB4QnM4QU5tSWhEZV8yOTBGWmtGT0tCWjNxVUZiY3o4NHlGdzRDdW1NazIxTnhUbktKdzQ3WmF4ZFI3dHNWaUhJc01idlRDVjg0dlBxWUVxMlZOeVIyREhR",
           "author": null,
           "description": "Sayre roller skating rink to host all-night New Year’s event  WETM",
@@ -11875,6 +12185,16 @@
       "siteUrl": "https://tinybuddha.com/",
       "articles": [
         {
+          "id": "https://tinybuddha.com/?p=463127",
+          "author": "Corynne Wall",
+          "description": "“I wish you happiness and peace, and know I cannot make your choices for you.” ~Sharon Salzberg\nFor a long time, I felt guilty whenever something good happened in my life.\nNot because I didn’t appreciate what I had, but because somewhere in Philadelphia, my younger brother was struggling to survive. While I was raising my children, building a marriage, going to work, and celebrating birthdays, I was constantly aware that he might be sleeping outside, hungry, or in danger.\nIt was difficult to enjoy anything completely when I didn’t even know whether he was safe.\nMy brother’s name is …",
+          "link": "https://tinybuddha.com/blog/how-to-enjoy-your-life-when-someone-you-love-is-struggling/",
+          "publishedOn": "2026-12-29T16:39:50.000Z",
+          "wordCount": 9891,
+          "title": "How to Enjoy Your Life When Someone You Love Is Struggling",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Woman-and-a-butterfly.png"
+        },
+        {
           "id": "https://tinybuddha.com/?p=463109",
           "author": "Elyane Cloarec",
           "description": "“Between stimulus and response there is a space. In that space is our power to choose our response.” ~Viktor Frankl\nFor years, I had a sentence I repeated to myself almost every evening: “Tomorrow, I’ll really start.”\nI said it on the couch, on my third episode of a series I didn’t even like. I said it in bed, phone in hand, thumb still scrolling long after I’d stopped seeing anything. I said it with a heavy kind of tiredness that had nothing to do with my body.\nFrom the outside, my life looked fine. I had responsibilities, deadlines, people …",
@@ -12078,6 +12398,46 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245211",
+          "author": "Andy Corbley",
+          "description": "The son of a Vietnam War veteran is seeking out the authors of a collection of Christmas cards that Vietnamese schoolgirls mailed to his father in 1966. Despite 60 years, an ocean, the fog of war, and a rather significant language barrier separating Dave Jacobson and the card writers from a Christian girls’ school in […]\nThe post Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
+          "publishedOn": "2026-12-29T19:32:17.000Z",
+          "wordCount": 9163,
+          "title": "Man Seeks to Thank the Vietnamese Kids Who Mailed His Father Wartime Christmas Cards",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-GNN-by-fireswepttrail.org_-1.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245486",
+          "author": "Daniel Kuhn",
+          "description": "San Francisco Giants outfielder Jung Hoo Lee had 149 hits last season and each one meant a lot more than a trip around the diamond. After making good on his promise of one donation for each of his runs, plus an additional gift on top, a South Korean rehabilitation center helping kids with disabilities received […]\nThe post San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
+          "publishedOn": "2026-12-29T19:00:55.000Z",
+          "wordCount": 8500,
+          "title": "San Francisco Giants Outfielder Turns 2026 Hits Into Support for Children with Disabilities",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245524",
+          "author": "Andy Corbley",
+          "description": "A new portable, low-cost incubator, has saved thousands of preterm infants in countries like India and Senegal since the design was commercialized some years ago. It was built specifically to address the three largest obstacles for hospitals in low and middle-income countries to getting an incubator: cost, energy use, and portability. Called the IncuNest, it […]\nThe post New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
+          "publishedOn": "2026-12-29T14:00:45.000Z",
+          "wordCount": 8387,
+          "title": "New, Low-Cost Incubators Have Saved Thousands of Newborns in 37 Countries",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245520",
+          "author": "Andy Corbley",
+          "description": "Two Philippine coast guard members have been recognized for “exceptional bravery, leadership and determination” in leading the evacuation response from a ferry they were stationed on which went down after nightfall. Encountering technical problems just after midnight, the MV Trisha Kerstin 3 suddenly tilted to one side in the wind, and began to take on […]\nThe post They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+          "publishedOn": "2026-12-29T12:30:13.000Z",
+          "wordCount": 8451,
+          "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-IMO-retrieved-from-Flickr-CC-2.0.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/events061229/",
           "author": "Good News Network",
