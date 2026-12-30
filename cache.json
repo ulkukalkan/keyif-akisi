@@ -6,6 +6,16 @@
       "siteUrl": "https://www.sciencedaily.com/news/top/",
       "articles": [
         {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+          "author": null,
+          "description": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+          "publishedOn": "2026-12-29T23:18:10.000Z",
+          "wordCount": 2383,
+          "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/last-of-us-zombie-ant-fungus-corpse.webp"
+        },
+        {
           "id": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
           "author": null,
           "description": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots. Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.",
@@ -1393,6 +1403,26 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
+          "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+          "publishedOn": "2026-12-30T05:05:00.000Z",
+          "wordCount": 3058,
+          "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=1024&h=702&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+          "author": null,
+          "description": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+          "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+          "publishedOn": "2026-12-30T05:00:00.000Z",
+          "wordCount": 3472,
+          "title": "Counting Down to 2027: Two",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_th.jpg?w=720&h=480&fit=clip"
+        },
+        {
           "id": "https://www.nasa.gov/?post_type=press-release&p=1076808",
           "author": "Lauren E. Low",
           "description": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, […]",
@@ -2249,6 +2279,36 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "author": null,
+          "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
+          "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "publishedOn": "2026-12-30T11:00:48.000Z",
+          "wordCount": 4714,
+          "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+          "author": null,
+          "description": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The [&#8230;]",
+          "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+          "publishedOn": "2026-12-29T23:24:45.000Z",
+          "wordCount": 3637,
+          "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0%2C10.774015657569%2C100%2C78.451968684863&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "author": null,
+          "description": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "publishedOn": "2026-12-29T22:44:41.000Z",
+          "wordCount": 5075,
+          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200"
+        },
         {
           "id": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
           "author": null,
@@ -3766,6 +3826,26 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3203884",
+          "author": "Connie Loizos",
+          "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+          "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "publishedOn": "2026-12-30T00:02:26.000Z",
+          "wordCount": 3433,
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024"
+        },
+        {
+          "id": "https://techcrunch.com/?p=3203609",
+          "author": "Kirsten Korosec",
+          "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+          "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "publishedOn": "2026-12-29T23:23:56.000Z",
+          "wordCount": 4689,
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933"
+        },
         {
           "id": "https://techcrunch.com/?p=3202350",
           "author": "Kate Park",
@@ -6297,66 +6377,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4ODM4/visuals-13.jpg?profile=rss"
-        },
-        {
-          "id": "https://fashionista.com/2026/11/david-koma-blumarine-creative-director-exit",
-          "author": "Janelle Sessoms",
-          "description": "Plus, Julia Collier rejoins Skims as CMO.",
-          "link": "https://fashionista.com/2026/11/david-koma-blumarine-creative-director-exit",
-          "publishedOn": "2026-11-30T17:00:00.000Z",
-          "wordCount": null,
-          "title": "Must Read: David Koma Steps Down From Blumarine, Dior Names Sabrina Carpenter Its Newest Brand Ambassador",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4OTgx/untitled.jpg?profile=rss&x=50&y=35",
-            "length": "16932584",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4OTgx/untitled.jpg?profile=rss&x=50&y=35"
-        },
-        {
-          "id": "https://fashionista.com/2026/11/cili-nochi-anastasia-bobrovska-interview",
-          "author": "Elizabeth Denton",
-          "description": "On The Fashionista Network, watch co-founder Anastasia Bobrovska discuss creating day-to-night dressing, building a Ukrainian fashion brand amid wartime and taking Cili Nochi international.",
-          "link": "https://fashionista.com/2026/11/cili-nochi-anastasia-bobrovska-interview",
-          "publishedOn": "2026-11-30T16:00:00.000Z",
-          "wordCount": null,
-          "title": "How Kyiv's Changing Nightlife Inspired Cili Nochi's Approach to Occasionwear",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4ODgx/anastasia-bobrovska.jpg?profile=rss&x=52&y=16",
-            "length": "3393445",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4ODgx/anastasia-bobrovska.jpg?profile=rss&x=52&y=16"
-        },
-        {
-          "id": "https://fashionista.com/2026/11/fashionista-editors-best-purchases-november-2026",
-          "author": "Catie Pusateri",
-          "description": "We're prepping for holiday party season with a fringe-trim pencil skirt, a tartan mini dress and a gold signet ring.",
-          "link": "https://fashionista.com/2026/11/fashionista-editors-best-purchases-november-2026",
-          "publishedOn": "2026-11-30T15:00:00.000Z",
-          "wordCount": null,
-          "title": "Fashionista's November Shopping List: 21 Items Our Editors Love",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4NjYy/fashionista-editors-november-2026-shopping-list.jpg?profile=rss&x=32&y=44",
-            "length": "537207",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4NjYy/fashionista-editors-november-2026-shopping-list.jpg?profile=rss&x=32&y=44"
-        },
-        {
-          "id": "https://fashionista.com/2026/11/luvme-hair-highlights-originalive-approach-to-lasting-human-hair-quality",
-          "author": "Luvme Hair",
-          "description": "Moving beyond first impressions, the collection brings together five considerations of wig quality, from hair integrity and natural-looking construction to color craftsmanship and styling performance.",
-          "link": "https://fashionista.com/2026/11/luvme-hair-highlights-originalive-approach-to-lasting-human-hair-quality",
-          "publishedOn": "2026-11-30T15:00:00.000Z",
-          "wordCount": null,
-          "title": "Luvme Hair Highlights Originalive™ Approach to Lasting Human Hair Quality",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4NzA0/alive_in_every_strand_59b703df-d2f7-4f78-a93e-7bce07dee18c.png?profile=rss",
-            "length": "2280754",
-            "type": "image/png"
-          },
-          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4NzA0/alive_in_every_strand_59b703df-d2f7-4f78-a93e-7bce07dee18c.png?profile=rss"
         }
       ]
     },
@@ -6365,6 +6385,16 @@
       "feedUrl": "https://robbreport.com/feed/",
       "siteUrl": "https://robbreport.com",
       "articles": [
+        {
+          "id": "https://robbreport.com/?p=1238934821&preview=true&preview_id=1238934821",
+          "author": "Nicole Hoey",
+          "description": "'Alfa G,' which was refit in 2024, just sold for an undisclosed sum.",
+          "link": "https://robbreport.com/motors/marine/oceanco-alfa-g-superyacht-sale-1238934821/",
+          "publishedOn": "2026-12-29T22:00:00.000Z",
+          "wordCount": 8436,
+          "title": "Oceanco’s Award-Winning 197-Foot Superyacht Has a New Owner",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2025/05/RR_Marine_AlfaG.jpg?w=681&h=383&crop=1"
+        },
         {
           "id": "https://robbreport.com/?p=1238935447",
           "author": "Jonah Flicker",
@@ -7372,6 +7402,76 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b1bbb4260d62f0797360a51",
+          "author": null,
+          "description": "Ralph Lauren Fall 1999 Ready-to-Wear collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/fall-1999-ready-to-wear/ralph-lauren",
+          "publishedOn": "2026-12-30T11:50:45.000Z",
+          "wordCount": 45180,
+          "title": "Ralph Lauren Fall 1999 Ready-to-Wear",
+          "imageUrl": "https://assets.vogue.com/photos/6b23cbeea22d6b50aec40e8f/16:9/pass/00044-ralph-lauren-fall-1999-ready-to-wear-CN10074348-teresa-lourenco.jpg"
+        },
+        {
+          "id": "692e5987123d082007786028",
+          "author": "Nicole Kliest",
+          "description": "Escape to the Sierra Nevada Mountains with one of the best Airbnbs in Lake Tahoe, from waterfront cabins to stylish A-frames.",
+          "link": "https://www.vogue.com/article/best-airbnbs-in-lake-tahoe",
+          "publishedOn": "2026-12-30T11:00:00.000Z",
+          "wordCount": 31042,
+          "title": "15 Quintessential Lake Tahoe Airbnbs for a True Alpine Experience",
+          "imageUrl": "https://assets.vogue.com/photos/6b1d3c5df2268c77d3d6e424/16:9/w_1280,c_limit/4a94bebd-8ba9-4a6b-abfe-4d7a5d56eee0.jpg"
+        },
+        {
+          "id": "6b2ac47d541061432b6787ca",
+          "author": "Christina Holevas",
+          "description": "These were the year’s best street style outfits, with the trends decoded for you to recreate in 2027.",
+          "link": "https://www.vogue.com/article/outfit-ideas-best-street-style-2026",
+          "publishedOn": "2026-12-30T11:00:00.000Z",
+          "wordCount": 32617,
+          "title": "New Year Outfit Inspiration, Courtesy of 2026’s Best Street Style Looks",
+          "imageUrl": "https://assets.vogue.com/photos/6b2afbf5f29406a3dc7e3465/16:9/w_1280,c_limit/122226_beststreetstylelooks26-holding.jpg"
+        },
+        {
+          "id": "62ab970188b88c58f7d6bb8f",
+          "author": "Kristina Rutkowski",
+          "description": "Kickstart your workout with the best pilates clothes and gear, as recommended by experts themselves, from Alo, Free People, Lululemon, and more.",
+          "link": "https://www.vogue.com/article/what-to-wear-to-pilates",
+          "publishedOn": "2026-12-30T11:00:00.000Z",
+          "wordCount": 33340,
+          "title": "The Best Pilates Clothes & Gear to Wear for a Mat or Reformer Class",
+          "imageUrl": "https://assets.vogue.com/photos/6b2aa0a711ea329914b5c74b/16:9/w_1280,c_limit/dcf30953bd892860942dced52e99d048286114eb-2000x3000.jpg"
+        },
+        {
+          "id": "6ac126accebfac3465f87e75",
+          "author": "Julia Gray",
+          "description": "“Whenever fat camp comes up, my dad insists there was no other choice. He’ll tell you he saved me from the bullies and mean girls. His approach was blunt (I mean, Jesus, he could’ve just sent me to a sports camp), but it worked. I finally saw my body the way everyone else did. Or, at least, the way he did.”",
+          "link": "https://www.vogue.com/article/what-i-lost-at-fat-camp",
+          "publishedOn": "2026-12-30T11:00:00.000Z",
+          "wordCount": 31631,
+          "title": "What I Lost at Fat Camp",
+          "imageUrl": "https://assets.vogue.com/photos/6ac126c86e7230f67237423e/16:9/w_1280,c_limit/GettyImages-2226109948%20copy.jpg"
+        },
+        {
+          "id": "6b32e6dc6ff31d75cc554739",
+          "author": "Lisa Wong Macabasco",
+          "description": "Chef Hirohisa Hayashi of New York’s Soba Ulala shares the history and symbolism of toshikoshi soba and his tips for enjoying it at home.",
+          "link": "https://www.vogue.com/article/toshikoshi-soba-noodles-new-years-eve",
+          "publishedOn": "2026-12-30T08:00:00.000Z",
+          "wordCount": 27713,
+          "title": "Why Soba Noodles Are a Japanese New Year’s Eve Tradition",
+          "imageUrl": "https://assets.vogue.com/photos/6b32eb2cfbef4ff068afc24d/16:9/w_1280,c_limit/SobaUlala69.jpg"
+        },
+        {
+          "id": "6570be0b2d9555d29da32f22",
+          "author": "Gia Yetikyel  , Anna Grace Lee",
+          "description": "Unpack the history of the New Year’s Eve kiss tradition and learn from a relationship expert about how to make the most of your night full of fireworks.",
+          "link": "https://www.vogue.com/article/new-years-kiss-tradition",
+          "publishedOn": "2026-12-30T07:59:33.000Z",
+          "wordCount": 27267,
+          "title": "The New Year’s Kiss Tradition, Explained",
+          "imageUrl": "https://assets.vogue.com/photos/6570bf98a30dc282818773a7/16:9/w_1280,c_limit/515351192"
+        },
         {
           "id": "6b33b8c937b8e74725ec98c7",
           "author": "Laure Guilbault",
@@ -10670,6 +10770,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMilgFBVV95cUxPc0tJYkw2Y1VkdzI5RFNPaFhCTlJlVURnZW55Sm9CSFpiRFNicVRhQm9VbDQ0SXdyT2NvTEpCMUxxa0FSemE1SHpEeUhVbHNNRERBNHQzUFNRZ0tvLUlvR19tWnZwM3pkd3ZtZjdmX1BSQnFoVnJ0MzlpQVY5Zk1uT1NKQVZsYUZUclNrUzdyWHdpYUM4d1HSAaoBQVVfeXFMTldpZ2hVSnc4WVlRc2Yza1ZYR1hNOUNCS1NMVElLX29xaXVXYUlPalNrcEFET29FZDFDTDA2cnE2S2ppUjlIRGtIZ0E1WWZzOWZYZWd0Y21BdTY1TE9zcWZkSzJnNk51c1l0dVNVYW9QRDBNb19MT0ZlZ3pMUnVscmMyWkRXeERzVUNhX084RDVjMG9mbVp0M190MXZTSW5ZV2dRN1V0Y3Q2WEE",
+          "author": null,
+          "description": "Free Roller Skating, Music and Balloon Drop for Rochester’s New Year’s Eve  KTTC | Rochester, MN",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc0tJYkw2Y1VkdzI5RFNPaFhCTlJlVURnZW55Sm9CSFpiRFNicVRhQm9VbDQ0SXdyT2NvTEpCMUxxa0FSemE1SHpEeUhVbHNNRERBNHQzUFNRZ0tvLUlvR19tWnZwM3pkd3ZtZjdmX1BSQnFoVnJ0MzlpQVY5Zk1uT1NKQVZsYUZUclNrUzdyWHdpYUM4d1HSAaoBQVVfeXFMTldpZ2hVSnc4WVlRc2Yza1ZYR1hNOUNCS1NMVElLX29xaXVXYUlPalNrcEFET29FZDFDTDA2cnE2S2ppUjlIRGtIZ0E1WWZzOWZYZWd0Y21BdTY1TE9zcWZkSzJnNk51c1l0dVNVYW9QRDBNb19MT0ZlZ3pMUnVscmMyWkRXeERzVUNhX084RDVjMG9mbVp0M190MXZTSW5ZV2dRN1V0Y3Q2WEE?oc=5",
+          "publishedOn": "2026-12-29T19:22:00.000Z",
+          "wordCount": 12722,
+          "title": "Free Roller Skating, Music and Balloon Drop for Rochester’s New Year’s Eve - KTTC | Rochester, MN",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMiTkFVX3lxTE5MNGlTVDY4RXlLdUhXM1JxVDhoVXJKR1k0TlRvNVlQcjdJYWFqT09tcnFjLWJwNmM1Nmp0c1JSSDRXWW9wMWhkNDh3U196Zw",
           "author": null,
           "description": "Roller-skating track by the viaduct in Bolesławiec almost complete  istotne.pl",
@@ -12166,16 +12276,6 @@
           "wordCount": 1736,
           "title": "So You Want to Change Your Life",
           "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/mountains_mariapopova.jpg?fit=1200%2C630&ssl=1"
-        },
-        {
-          "id": "https://www.themarginalian.org/?p=88510",
-          "author": "Maria Popova",
-          "description": "It was an inconceivable notion, the notion the young Cambridge student conceived of as he watched an apple fall in his mother’s orchard while quarantined at home during the black plague. But the notion that an intangible, invisible, inaudible force could act on objects from a distance shouldn’t have so surprised Newton’s contemporaries: Other forces act on us daily without physical touch — notions, feelings, dreams — tugging at our lives with their peculiar gravity. When Einstein upended Newton’s physics with relativity, he revealed space and time to be a single fabric, which gravity bends to tell matter how to… read article",
-          "link": "https://www.themarginalian.org/2026/11/30/gravity-and-other-substances/",
-          "publishedOn": "2026-11-30T21:28:55.000Z",
-          "wordCount": 2091,
-          "title": "Gravity and Other Substances: A Breathtaking Visual Poem about How to Hold Your Happiness and How to Bear Your Dreams",
-          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/11/gravityandothersubstances0.jpg?fit=1120%2C588&ssl=1"
         }
       ]
     },
@@ -12333,16 +12433,6 @@
           "wordCount": 10490,
           "title": "My Fear at 72: Is the World Finished with Me?",
           "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2024/03/Hope-in-dark-times.png"
-        },
-        {
-          "id": "https://tinybuddha.com/?p=462561",
-          "author": "Suzanne L'Heureux",
-          "description": "“One does not become enlightened by imagining figures of light, but by making the darkness conscious.” ~Carl Jung\nI was in a coffee shop with a friend I hadn’t seen in a long time. As we were catching up, I shared that I’d been spending some time really sitting with the grief I felt, knowing that there are ways I have hurt my children. I’d been looking closely at my patterns and owning that some of my ways of taking charge, being in control, my reactivity, and my anger had impacted them in different ways.\nMy friend interrupted me …",
-          "link": "https://tinybuddha.com/blog/how-to-let-go-of-shame-by-embracing-your-dark-side/",
-          "publishedOn": "2026-11-30T16:16:47.000Z",
-          "wordCount": 9476,
-          "title": "How to Let Go of Shame by Embracing Your Dark Side",
-          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2024/04/Man-in-the-dark.png"
         }
       ]
     },
@@ -12398,6 +12488,16 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/events061230/",
+          "author": "Good News Network",
+          "description": "161 years ago today, author and poet Rudyard Kipling, was born. Beloved for his children’s stories, he wrote The Jungle Book at age 29 after settling in Vermont. 8 years later he became the world’s youngest Nobel Prize laureate for literature. Born to British parents in India, his novel Kim is full of vivid narrative […]\nThe post Good News in History, December 30 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events061230/",
+          "publishedOn": "2026-12-30T08:00:00.000Z",
+          "wordCount": 9455,
+          "title": "Good News in History, December 30",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rudyard_Kipling_portrait.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245211",
           "author": "Andy Corbley",
@@ -14417,6 +14517,39 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=429073",
+          "author": "Michael Kozlowski",
+          "description": "The Metalio E4 Plus is a 4.7-inch, 100-gram pocket e-reader powered by an ESP32-S31 processor that stands out in the mini e-reader space.\nThe post Metalio E4 Plus is a pocket sized e-reader first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/electronic-readers/metalio-e4-plus-is-a-pocket-sized-e-reader/",
+          "publishedOn": "2026-12-30T07:09:05.000Z",
+          "wordCount": null,
+          "title": "Metalio E4 Plus is a pocket sized e-reader",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=429034",
+          "author": "Michael Kozlowski",
+          "description": "For digital comics, the best e-reader depends on whether you prioritize native CBZ/CBR archive support, Android comic apps, or screen size so speech bubbles don't turn into constant zooming.\nThe post These are the best color e-readers for digital comics first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/electronic-readers/these-are-the-best-color-e-readers-for-digital-comics/",
+          "publishedOn": "2026-12-29T18:20:40.000Z",
+          "wordCount": null,
+          "title": "These are the best color e-readers for digital comics",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=429040",
+          "author": "Markus Reily",
+          "description": "I finished Middlemarch on my third try with a chatbot open on…\nThe post How to use an AI assistant while you read a challenging book first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/digital-publishing/how-to-use-an-ai-assistant-while-you-read-a-challenging-book/",
+          "publishedOn": "2026-12-29T17:36:17.000Z",
+          "wordCount": null,
+          "title": "How to use an AI assistant while you read a challenging book",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=429024",
           "author": "Michael Kozlowski",
