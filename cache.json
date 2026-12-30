@@ -6,6 +6,36 @@
       "siteUrl": "https://www.sciencedaily.com/news/top/",
       "articles": [
         {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+          "author": null,
+          "description": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+          "publishedOn": "2026-12-30T15:49:22.000Z",
+          "wordCount": 1704,
+          "title": "Life on Mars could be hiding just millimeters beneath the surface",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/mars-surface-hypolith-inset.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+          "author": null,
+          "description": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be worth considering.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+          "publishedOn": "2026-12-30T14:13:57.000Z",
+          "wordCount": 2134,
+          "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/2027-new-years-goals-and-resolutions.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+          "author": null,
+          "description": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+          "publishedOn": "2026-12-30T13:40:21.000Z",
+          "wordCount": 1747,
+          "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/vibrant-strawberry-plants-in-outdoor-field.webp"
+        },
+        {
           "id": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
           "author": null,
           "description": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
@@ -1403,6 +1433,46 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://www.nasa.gov/?p=1077081",
+          "author": "Alexandra Walker",
+          "description": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology. Dr. Jessica A. Gaskin In recognition of outstanding leadership, innovation, […]",
+          "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+          "publishedOn": "2026-12-30T20:20:27.000Z",
+          "wordCount": 4696,
+          "title": "2026 NASA Engineering & Safety Center Honor Awards",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg"
+        },
+        {
+          "id": "https://www.nasa.gov/?p=1077054",
+          "author": "Antonia Jaramillo",
+          "description": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting […]",
+          "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+          "publishedOn": "2026-12-30T19:21:39.000Z",
+          "wordCount": 5198,
+          "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+          "imageUrl": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg"
+        },
+        {
+          "id": "https://www.nasa.gov/?p=1077036",
+          "author": "Alexandra Walker",
+          "description": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® […]",
+          "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+          "publishedOn": "2026-12-30T19:07:59.000Z",
+          "wordCount": 4539,
+          "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2015/04/tb-26-11-figure-1-jaguar-220-twill-grey-fabric.png"
+        },
+        {
+          "id": "https://www.nasa.gov/?post_type=image-article&p=1076224",
+          "author": "HQ Web Team",
+          "description": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station activity on the International Space Station blog. […]",
+          "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+          "publishedOn": "2026-12-30T16:33:12.000Z",
+          "wordCount": 3851,
+          "title": "Snowy Chicago",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg"
+        },
+        {
           "id": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
           "author": null,
           "description": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the […]",
@@ -2279,6 +2349,66 @@
       "feedUrl": "https://www.theverge.com/rss/index.xml",
       "siteUrl": "https://www.theverge.com",
       "articles": [
+        {
+          "id": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "author": null,
+          "description": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [&#8230;]",
+          "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "publishedOn": "2026-12-30T18:25:25.000Z",
+          "wordCount": 4569,
+          "title": "Trump signs ban on prediction market gambling involving war and death",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+          "author": null,
+          "description": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 states and territories that are [&#8230;]",
+          "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+          "publishedOn": "2026-12-30T15:23:46.000Z",
+          "wordCount": 5179,
+          "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "author": null,
+          "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+          "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "publishedOn": "2026-12-30T14:28:47.000Z",
+          "wordCount": 4103,
+          "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+          "author": null,
+          "description": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the [&#8230;]",
+          "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+          "publishedOn": "2026-12-30T14:00:00.000Z",
+          "wordCount": 7696,
+          "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "author": null,
+          "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "publishedOn": "2026-12-30T13:00:00.000Z",
+          "wordCount": 10524,
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "author": null,
+          "description": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+          "publishedOn": "2026-12-30T12:00:00.000Z",
+          "wordCount": 8672,
+          "title": "The year AI hacked it all",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
         {
           "id": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
           "author": null,
@@ -3827,6 +3957,16 @@
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
         {
+          "id": "https://techcrunch.com/?p=3134048",
+          "author": "Amanda Silberling",
+          "description": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+          "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+          "publishedOn": "2026-12-30T15:27:00.000Z",
+          "wordCount": 3431,
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800"
+        },
+        {
           "id": "https://techcrunch.com/?p=3203884",
           "author": "Connie Loizos",
           "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -4953,6 +5093,81 @@
       "feedUrl": "https://fashionista.com/.rss/excerpt/",
       "siteUrl": "https://fashionista.com",
       "articles": [
+        {
+          "id": "https://fashionista.com/2026/12/pop-star-celebrity-fragrance-new-era-trend-2",
+          "author": "Catie Pusateri",
+          "description": "As stars like Megan Thee Stallion and Ice Spice enter the fragrance space, today's beauty consumers want more from celebrity-led scents.",
+          "link": "https://fashionista.com/2026/12/pop-star-celebrity-fragrance-new-era-trend-2",
+          "publishedOn": "2026-12-30T16:00:00.000Z",
+          "wordCount": null,
+          "title": "The New Era of Pop Star Fragrances Is Upon Us (Best of 2026)",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzkyNjQz/pop-star-fragrances.png?profile=rss",
+            "length": "4196051",
+            "type": "image/png"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzkyNjQz/pop-star-fragrances.png?profile=rss"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/skinberry-skin-care-brand",
+          "author": "Catie Pusateri",
+          "description": "Founder Sarah LaGreca created gentle formulas specifically designed for 8- to 18-year-olds.",
+          "link": "https://fashionista.com/2026/12/skinberry-skin-care-brand",
+          "publishedOn": "2026-12-30T15:30:00.000Z",
+          "wordCount": null,
+          "title": "SkinBerry: A Berry-Powered Skin-Care Brand for Tweens and Teens",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMzA3/skinberry.jpg?profile=rss&x=47&y=7",
+            "length": "29419518",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExMzA3/skinberry.jpg?profile=rss&x=47&y=7"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-december-2026",
+          "author": "Catie Pusateri",
+          "description": "Including a frizz-fighting heat protectant spray, a peptide-infused hydrogel mask and lots of hydrating lip care.",
+          "link": "https://fashionista.com/2026/12/fashionista-editors-favorite-beauty-products-december-2026",
+          "publishedOn": "2026-12-30T13:30:00.000Z",
+          "wordCount": null,
+          "title": "The 14 Best Beauty Products Fashionista Editors Tried in December",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExOTMx/best-beauty-december-2026.jpg?profile=rss&x=50&y=33",
+            "length": "811380",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExOTMx/best-beauty-december-2026.jpg?profile=rss&x=50&y=33"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/olivia-jade-beauty-style-interview",
+          "author": "Neia Dizon",
+          "description": "For \"Payment Processing,\" the YouTuber-turned-beauty founder shares the drugstore curl cream she swears by current fashion obsessions.",
+          "link": "https://fashionista.com/2026/12/olivia-jade-beauty-style-interview",
+          "publishedOn": "2026-12-30T13:00:00.000Z",
+          "wordCount": null,
+          "title": "Olivia Jade Is Heading Into 2027 With Vintage Bags and a Signature Scent",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExNzYx/untitled.jpg?profile=rss",
+            "length": "132845",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODExNzYx/untitled.jpg?profile=rss"
+        },
+        {
+          "id": "https://fashionista.com/2026/12/teen-magazine-revival-2",
+          "author": "Ana Beatriz Reitz Gameiro",
+          "description": "While new print titles like WYouth and Cuqui champion analog content, Teen Vogue and Seventeen meet Zoomers and Gen Alphas where they are: online. Maybe this mix of formats is exactly what teen media has been missing.",
+          "link": "https://fashionista.com/2026/12/teen-magazine-revival-2",
+          "publishedOn": "2026-12-30T12:30:00.000Z",
+          "wordCount": null,
+          "title": "In the Age of Algorithms, Teen Magazines Are Making a Comeback (Best of 2026)",
+          "enclosure": {
+            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA2MDcy/teen-magazines.png?profile=rss",
+            "length": "4376066",
+            "type": "image/png"
+          },
+          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA2MDcy/teen-magazines.png?profile=rss"
+        },
         {
           "id": "https://fashionista.com/2026/12/jone-apparel-brand",
           "author": "Fashionista",
@@ -6386,6 +6601,66 @@
       "siteUrl": "https://robbreport.com",
       "articles": [
         {
+          "id": "https://robbreport.com/?p=1238937411&preview=true&preview_id=1238937411",
+          "author": "Nicole Hoey",
+          "description": "He said his most loyal customers are people \"we milk like cows until exhaustion.\"",
+          "link": "https://robbreport.com/lifestyle/news/kering-ceo-luca-de-meo-gucci-backlash-1238937411/",
+          "publishedOn": "2026-12-30T21:00:00.000Z",
+          "wordCount": 8509,
+          "title": "Kering’s CEO Apologizes for Calling Gucci’s Biggest Spenders ‘Crazies’",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2025/02/guccifourthquarter2024.png?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238937172",
+          "author": "Jonah Flicker",
+          "description": "Just 109 bottles of this Longmorn single malt were released.",
+          "link": "https://robbreport.com/food-drink/spirits/duncan-taylor-longmorn-54-year-single-malt-scotch-whisky-1238937172/",
+          "publishedOn": "2026-12-30T20:00:13.000Z",
+          "wordCount": 8634,
+          "title": "One of Scotland’s Most Underrated Distilleries Dropped a Fantastic 54-Year-Old Single Malt",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Longmorn_54_Whisky.png?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238935750",
+          "author": "Oren Hartov",
+          "description": "Four top dealers share their favorites—one of which even warranted a text from Drake.",
+          "link": "https://robbreport.com/style/watch-collector/coolest-watches-dealers-sold-2026-1238935750/",
+          "publishedOn": "2026-12-30T18:00:00.000Z",
+          "wordCount": 9396,
+          "title": "The 12 Coolest Watches That Dealers Sold in 2026",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/rolex-watch-dealer-coolest-watches.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238936547&preview=true&preview_id=1238936547",
+          "author": "Harrison Jacobs for ARTNews",
+          "description": "The auction house opened the new space last year.",
+          "link": "https://robbreport.com/lifestyle/news/sothebys-breuer-building-loan-1238936547/",
+          "publishedOn": "2026-12-30T17:00:00.000Z",
+          "wordCount": 8607,
+          "title": "Sotheby’s Has Taken Out a $90 Million Loan on Its Breuer Building Headquarters in New York",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/sothebys-breuer-building.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238934551&preview=true&preview_id=1238934551",
+          "author": "Wendy Bowman",
+          "description": "The actor's Keawakapu Beach estate was Maui's priciest residential deal of 2026.",
+          "link": "https://robbreport.com/shelter/celebrity-homes/jim-carrey-house-maui-hawaii-1238934551/",
+          "publishedOn": "2026-12-30T14:00:00.000Z",
+          "wordCount": 8815,
+          "title": "Jim Carrey Has Sold His Oceanfront Home in Hawaii for $30 Million",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/JimCarreyHouse_HI_FI.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238936527&preview=true&preview_id=1238936527",
+          "author": "Rachel Cormack",
+          "description": "The first Majesty 160 has just started sea trials, with delivery expected in March.",
+          "link": "https://robbreport.com/motors/marine/majesty-160-superyacht-sea-trials-1238936527/",
+          "publishedOn": "2026-12-30T12:00:00.000Z",
+          "wordCount": 8692,
+          "title": "This New 164-Foot Superyacht Has an Infinity Pool Perched on the Sundeck",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/Majesty-160-Superyacht-1.jpg?w=681&h=383&crop=1"
+        },
+        {
           "id": "https://robbreport.com/?p=1238934821&preview=true&preview_id=1238934821",
           "author": "Nicole Hoey",
           "description": "'Alfa G,' which was refit in 2024, just sold for an undisclosed sum.",
@@ -7402,6 +7677,66 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "68e41251f0e4dc99d6b41faf",
+          "author": "Ana Morales",
+          "description": "Ichijū-sansai, the traditional Japanese approach to balanced eating, emphasizes seasonal ingredients, nutritional variety, and habits associated with longevity.",
+          "link": "https://www.vogue.com/article/ichiju-sansai-japanese-diet-longevity",
+          "publishedOn": "2026-12-30T20:00:00.000Z",
+          "wordCount": 27037,
+          "title": "This Traditional Japanese Way of Eating Might Be a Longevity Hack",
+          "imageUrl": "https://assets.vogue.com/photos/6b25aa86e7e88536f87530c9/16:9/w_1280,c_limit/2220704403"
+        },
+        {
+          "id": "6b34f54a107c6fb837810eff",
+          "author": "Laure Guilbault",
+          "description": "On Wednesday, Kering CEO Luca de Meo posted a video on his social media, apologizing for his comments, particularly those about clients and the Gucci teams.",
+          "link": "https://www.vogue.com/article/kering-ceo-luca-de-meo-apologizes-following-leaked-videos",
+          "publishedOn": "2026-12-30T14:19:01.000Z",
+          "wordCount": 25446,
+          "title": "Kering CEO Luca de Meo Apologizes Following Leaked Videos",
+          "imageUrl": "https://assets.vogue.com/photos/6b34f64ddbcc52a0f1b8357a/16:9/w_1280,c_limit/DE-MEO-SOCIAL.jpg"
+        },
+        {
+          "id": "6b229dfa7f107b1f27c8d57d",
+          "author": "Joan Kennedy",
+          "description": "The gowns we gasped at, the street style we wanted to steal: Of the thousands of celebrity outfits that crossed our desks in 2026, these are the ones that stayed with us.",
+          "link": "https://www.vogue.com/article/vogue-editors-favorite-celebrity-style-moments-of-2026",
+          "publishedOn": "2026-12-30T13:44:39.000Z",
+          "wordCount": 26280,
+          "title": "Vogue Editors’ Favorite Celebrity Style Moments of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b22c8b27f107b1f27c8dfa9/16:9/w_1280,c_limit/Joan%20(2).jpg"
+        },
+        {
+          "id": "6b15d486b183dd0b69575a1e",
+          "author": "Audrey Noble",
+          "description": "Celebrity nail artists Emi Kudo and Betina Goldstein break down the seven biggest nail-color trends they think will be everywhere in the new year.",
+          "link": "https://www.vogue.com/article/nail-color-trends-2027",
+          "publishedOn": "2026-12-30T13:00:00.000Z",
+          "wordCount": 28867,
+          "title": "The 8 Biggest Nail-Color Trends of 2027, According to the Pros",
+          "imageUrl": "https://assets.vogue.com/photos/6b2182937dc7b7ab77acaad6/16:9/w_1280,c_limit/best-base-top-coat-nail-polishes-1.jpg"
+        },
+        {
+          "id": "6b2173c5bd05511b2e5756b3",
+          "author": "Hannah Jackson",
+          "description": "For those looking for some new outfit inspiration, fear not, for there won’t be a dearth of model-off-duty style for long: couture week kicks off in January.",
+          "link": "https://www.vogue.com/slideshow/model-off-duty-style-2026",
+          "publishedOn": "2026-12-30T12:00:00.000Z",
+          "wordCount": 23361,
+          "title": "The Best Model-Off-Duty Style of 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b2180ed728bb35c5335362b/16:9/w_1280,c_limit/2297149841"
+        },
+        {
+          "id": "6b1f0fdf43019773a88af2e2",
+          "author": "Joan Kennedy",
+          "description": "All the big takeaways from 2026 in the Vogue App Group Chats.",
+          "link": "https://www.vogue.com/article/what-you-said-in-the-vogue-app-group-chats",
+          "publishedOn": "2026-12-30T12:00:00.000Z",
+          "wordCount": 26129,
+          "title": "The Vogue App Group Chat Recap: What You Had to Say About Demna’s Gucci, the Fashion Lover Who Spent $89,894.35 in July, and More",
+          "imageUrl": "https://assets.vogue.com/photos/6aaec6faa46a1b6ad350270b/16:9/w_1280,c_limit/LondonFashionweek_SS27_streetstyle_day1_philoh_32.jpg"
+        },
         {
           "id": "6b1bbb4260d62f0797360a51",
           "author": null,
@@ -10770,6 +11105,26 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMi8gFBVV95cUxOckFPQl8ta0dUUWxxV29BYl9FSTBsb3Q3UVZYRmJ1WUpUZHhXczNOTUZGRW1BX2Z3eTFJN3FKejZXMER3UGhXOE5BTUJSR0ZwU1M0dFFFQjM3Y0hJd0lUc0tWbzBOSmtIcDdINlBYNWJsZlVBQS1LUG5nc1AxalB6VkJuektWa205N0ZwdFNUMFN4dEhUZWxkeTdMdHk1QkZJZ25FR1o1dWZzM3VYWkxiLUkwWDFORmhmNW9nSXgwOEpaZzNVeTh5OG9nblFBb01jRG1PWHRsQ2FmeHF5TWdRcDl5YlR2X3RFaGVvOGhqM08xUQ",
+          "author": null,
+          "description": "Wagon Wheel Roller Skating to host New Year's Eve celebration  Your Wyoming Link",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOckFPQl8ta0dUUWxxV29BYl9FSTBsb3Q3UVZYRmJ1WUpUZHhXczNOTUZGRW1BX2Z3eTFJN3FKejZXMER3UGhXOE5BTUJSR0ZwU1M0dFFFQjM3Y0hJd0lUc0tWbzBOSmtIcDdINlBYNWJsZlVBQS1LUG5nc1AxalB6VkJuektWa205N0ZwdFNUMFN4dEhUZWxkeTdMdHk1QkZJZ25FR1o1dWZzM3VYWkxiLUkwWDFORmhmNW9nSXgwOEpaZzNVeTh5OG9nblFBb01jRG1PWHRsQ2FmeHF5TWdRcDl5YlR2X3RFaGVvOGhqM08xUQ?oc=5",
+          "publishedOn": "2026-12-30T20:14:00.000Z",
+          "wordCount": 12722,
+          "title": "Wagon Wheel Roller Skating to host New Year's Eve celebration - Your Wyoming Link",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMiswFBVV95cUxPSTVMeE9WX2FQQXpwdU1IWlFaN3hmMEdjYjI4WnptWl9rUGFEc0h5YlRRVkVuY0JRTVhqSjF3bmxsODdJTXU3RU1kU3NZUWQ5U3Ruam1pSEYzYnlJZEdVRlUxYi1iMF9XNGc2NFVHejNyQy0xRUlMRXhwVl9UbnBPN2ZjNldiVlpiUmFlQzN2ZG5sWk1lejIzb01xUHFfRkhBOHF5enduaDBRUDV5VDNrZzNsOA",
+          "author": null,
+          "description": "Firehouse Skate ‘N Play offering free roller skating to those without power on Dec. 30  WSLS",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSTVMeE9WX2FQQXpwdU1IWlFaN3hmMEdjYjI4WnptWl9rUGFEc0h5YlRRVkVuY0JRTVhqSjF3bmxsODdJTXU3RU1kU3NZUWQ5U3Ruam1pSEYzYnlJZEdVRlUxYi1iMF9XNGc2NFVHejNyQy0xRUlMRXhwVl9UbnBPN2ZjNldiVlpiUmFlQzN2ZG5sWk1lejIzb01xUHFfRkhBOHF5enduaDBRUDV5VDNrZzNsOA?oc=5",
+          "publishedOn": "2026-12-30T18:41:05.000Z",
+          "wordCount": 12722,
+          "title": "Firehouse Skate ‘N Play offering free roller skating to those without power on Dec. 30 - WSLS",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMilgFBVV95cUxPc0tJYkw2Y1VkdzI5RFNPaFhCTlJlVURnZW55Sm9CSFpiRFNicVRhQm9VbDQ0SXdyT2NvTEpCMUxxa0FSemE1SHpEeUhVbHNNRERBNHQzUFNRZ0tvLUlvR19tWnZwM3pkd3ZtZjdmX1BSQnFoVnJ0MzlpQVY5Zk1uT1NKQVZsYUZUclNrUzdyWHdpYUM4d1HSAaoBQVVfeXFMTldpZ2hVSnc4WVlRc2Yza1ZYR1hNOUNCS1NMVElLX29xaXVXYUlPalNrcEFET29FZDFDTDA2cnE2S2ppUjlIRGtIZ0E1WWZzOWZYZWd0Y21BdTY1TE9zcWZkSzJnNk51c1l0dVNVYW9QRDBNb19MT0ZlZ3pMUnVscmMyWkRXeERzVUNhX084RDVjMG9mbVp0M190MXZTSW5ZV2dRN1V0Y3Q2WEE",
           "author": null,
           "description": "Free Roller Skating, Music and Balloon Drop for Rochester’s New Year’s Eve  KTTC | Rochester, MN",
@@ -11290,6 +11645,16 @@
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         {
+          "id": "CBMi1gFBVV95cUxNcmNwQWNIaThHanE5bFExNGNsV3NhTDdQUkxwd2JScDQ0UjViTGhSWEVISnNLYUdCcHBGR0NlV0p1Q0Y3UU1QOE9nQUx3TjkydXRuS1ZDMk5UeXRVeE41WkJkS2x3aXgxV3d2Wnl5WklxZHpxRWtaR3BtVkZJakM1NkpOOVA1UkhldFZhUEJOSVRsQ3p6VEFzRW1VTjdfNE9QMEhDQU04Wm9wa19KNEVqczM3VTdTaWpmU09haEhUWXVmUV9uSjdTMEFMRWdSRnhidHJUUmR3",
+          "author": null,
+          "description": "Huntingdon County Community Center ends roller skating, citing safety & less participation  WWCP",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcmNwQWNIaThHanE5bFExNGNsV3NhTDdQUkxwd2JScDQ0UjViTGhSWEVISnNLYUdCcHBGR0NlV0p1Q0Y3UU1QOE9nQUx3TjkydXRuS1ZDMk5UeXRVeE41WkJkS2x3aXgxV3d2Wnl5WklxZHpxRWtaR3BtVkZJakM1NkpOOVA1UkhldFZhUEJOSVRsQ3p6VEFzRW1VTjdfNE9QMEhDQU04Wm9wa19KNEVqczM3VTdTaWpmU09haEhUWXVmUV9uSjdTMEFMRWdSRnhidHJUUmR3?oc=5",
+          "publishedOn": "2026-12-15T08:00:00.000Z",
+          "wordCount": 12722,
+          "title": "Huntingdon County Community Center ends roller skating, citing safety & less participation - WWCP",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMi1AFBVV95cUxNcjJ2cVlXbko2cERjRnpZWHIzeE0tM1RhNXBJWkk5Uk5mcnRIbU5PN3RBdFZxZlp0ZHpvNVVnaXZUbjhhQTJhSnF2RWQwYWVQalNHLVpHa04yU2FVNjBGSXpRcG9hdFRkOFRsQVJIaTlVMzlFSVg4LTRsYV9oMTgyRW5BMkNqUHplZHcwQkhHUEprWkNzaXlBVWhTaTlPWVB1cGUzOFVZU1RSQWJmd3BWTmtCRkRXTmFYZEpPYTNGMlhvZGZZNUhiLU9ZdkVTSWtQOUxZaw",
           "author": null,
           "description": "Huntingdon County Community Center ends roller skating, citing safety & less participation  WATM",
@@ -11545,16 +11910,6 @@
           "wordCount": 4262,
           "title": "The Joy of Pop Piano",
           "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvcGlhbm9kYW8uY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMlwvVGhlLUpveS1vZi1Qb3AtUGlhbm8tQnVsbGFyZC5qcGciLCJ0eHQiOiJUaGUgSm95IG9mIFBvcCBQaWFubyIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo2MDQ2MjMxOX0.tYXJiJpzXmlR1xh3jldS2tvjysUC4Mix979JpX1LT5oMQ"
-        },
-        {
-          "id": "https://pianodao.com/?p=163764",
-          "author": "Andrew Eales",
-          "description": "Philip Godfrey's 'Hotchpotch' books offer enjoyable, varied, and musically rewarding pieces suitable for late elementary to early intermediate players of all ages.",
-          "link": "https://pianodao.com/2026/12/01/philip-godfreys-hotchpotch-series/",
-          "publishedOn": "2026-12-01T06:45:00.000Z",
-          "wordCount": 3818,
-          "title": "Philip Godfrey’s ‘Hotchpotch’",
-          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvcGlhbm9kYW8uY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMVwvUGhpbGlwLUdvZGZyZXktSG90Y2hwb3RjaC5qcGciLCJ0eHQiOiJQaGlsaXAgR29kZnJleSYjODIxNztzICYjODIxNjtIb3RjaHBvdGNoJiM4MjE3OyIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo2MDQ2MjMxOX0.eAVq2oDify_Xtx9LEoCHxEEVrSYfFns5pvjzRAqdq8AMQ"
         }
       ]
     },
@@ -11590,6 +11945,21 @@
       "feedUrl": "https://so-sew-easy.com/feed/",
       "siteUrl": "https://so-sew-easy.com/",
       "articles": [
+        {
+          "id": "https://so-sew-easy.com/?p=86485",
+          "author": "Mayra Cecilia",
+          "description": "A magnetic seam guide keeps every seam allowance dead straight. What it does, the one machine type you must never use it on, and whether the expensive one is worth it.  Continue reading →",
+          "link": "https://so-sew-easy.com/tool-tips-budget-or-quality-magnetic-seam-guides/",
+          "publishedOn": "2026-12-30T18:05:00.000Z",
+          "wordCount": 4779,
+          "title": "Tool Tips: Budget Or Quality? Magnetic Seam Guides",
+          "enclosure": {
+            "url": "https://so-sew-easy.com/wp-content/uploads/2026/12/magnetic-seam-guides-budget-or-quality-500x400.jpg",
+            "length": "158918",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2026/12/magnetic-seam-guides-budget-or-quality-500x400.jpg"
+        },
         {
           "id": "https://so-sew-easy.com/?p=19601",
           "author": "So Sew Easy",
@@ -11837,6 +12207,16 @@
       "feedUrl": "https://www.themarginalian.org/feed/",
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
+        {
+          "id": "https://www.themarginalian.org/?p=87998",
+          "author": "Maria Popova",
+          "description": "There are, in my experience, two fundaments of the creative life: putting yourself regularly in the path of wonder and getting out of your own way in order to receive what you encounter there. Wonder, like enchantment, is not something you can control or plan for or will — it is something that befalls you, overcomes you, pours upon you spontaneous and unbidden. Paradoxically, what makes such spontaneity possible is structure — an organizing principle for the hours of the day that makes room, and reserves it, for these moments of magic. This is not simple to configure and not… read article",
+          "link": "https://www.themarginalian.org/2026/12/30/c-s-lewis-schedule/",
+          "publishedOn": "2026-12-30T17:13:49.000Z",
+          "wordCount": 2604,
+          "title": "C.S. Lewis on How to Structure the Days of a Creative Life and Train the Receptive Imagination",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/09/CSLewis_TheMarginalian1.jpg?fit=1200%2C630&ssl=1"
+        },
         {
           "id": "https://www.themarginalian.org/?p=88662",
           "author": "Maria Popova",
@@ -12285,6 +12665,16 @@
       "siteUrl": "https://tinybuddha.com/",
       "articles": [
         {
+          "id": "https://tinybuddha.com/?p=463145",
+          "author": "Dr. Rasim Mirzayev",
+          "description": "“Laughter is the shortest distance between two people.” ~Victor Borge\nI am a physicist. For years I squeezed single molecules between sheets of graphene so we could watch them move under an electron microscope. I am used to taking small things seriously.\nSo it surprised me, late one night in Vienna, to discover that one of the most useful tools I’ve found for living came from a typo.\nI was tired and happy after a long day, chatting on my phone, and I meant to type “don’t you worry.” What came out was “dot yu wiri.”\nI laughed out loud, …",
+          "link": "https://tinybuddha.com/blog/how-to-make-your-worries-feel-smaller-with-one-simple-trick/",
+          "publishedOn": "2026-12-30T16:27:27.000Z",
+          "wordCount": 9101,
+          "title": "How to Make Your Worries Feel Smaller with One Simple Trick",
+          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2021/11/Anxious-thoughts.png"
+        },
+        {
           "id": "https://tinybuddha.com/?p=463127",
           "author": "Corynne Wall",
           "description": "“I wish you happiness and peace, and know I cannot make your choices for you.” ~Sharon Salzberg\nFor a long time, I felt guilty whenever something good happened in my life.\nNot because I didn’t appreciate what I had, but because somewhere in Philadelphia, my younger brother was struggling to survive. While I was raising my children, building a marriage, going to work, and celebrating birthdays, I was constantly aware that he might be sleeping outside, hungry, or in danger.\nIt was difficult to enjoy anything completely when I didn’t even know whether he was safe.\nMy brother’s name is …",
@@ -12488,6 +12878,56 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245592",
+          "author": "Andy Corbley",
+          "description": "From building a new island in the North Sea to lifting an enormous stadium roof 180 feet into the air, engineers found some remarkable solutions to seemingly impossible construction challenges this year. This included a world-first marriage back in March of two forms of infrastructure believed to be completely impossible to reconcile. GNN has already […]\nThe post Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+          "publishedOn": "2026-12-30T20:00:07.000Z",
+          "wordCount": 9175,
+          "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-©-SNAPePhoto-released-via-sbp.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245488",
+          "author": "Daniel Kuhn",
+          "description": "Mark Allison has been running a half marathon every day since Jan. 1, raising about $10,300 for a hospice in memory of his family. He plans to complete his 365th straight run on New Year’s Eve. Allison, an endurance runner from Bedlington in Northumberland, England, is known as ‘”Run Geordie Run.” He’s been running and […]\nThe post Runner Prepares for 365th Charity Half Marathon on New Year’s Eve appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+          "publishedOn": "2026-12-30T16:46:42.000Z",
+          "wordCount": 8462,
+          "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245577",
+          "author": "Andy Corbley",
+          "description": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s. The medium-sized wild cat is also the first predator brought back under the country’s ReWild Arabia program which seeks to restore healthy populations of 23 large wild animals on a landscape scale […]\nThe post ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+          "publishedOn": "2026-12-30T16:30:14.000Z",
+          "wordCount": 8822,
+          "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245582",
+          "author": "Andy Corbley",
+          "description": "Brazil has recorded its lowest levels of deforestation in both the Amazon rainforest and the neighboring Cerrado savannah since monitoring began. The Amazon Basin lost just 1,288 square miles of forests between July of 2025 and 2026. That represents a 42% reduction from the previous 12-month period, and marks a significant milestone for the country’s […]\nThe post Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+          "publishedOn": "2026-12-30T14:00:39.000Z",
+          "wordCount": 8559,
+          "title": "Deforestation in Two of Brazil’s Critical Ecosystems Slows to Lowest Level on Record in 2026",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245574",
+          "author": "Andy Corbley",
+          "description": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need. Known as the Magic Potty, the attraction is celebrating its 10th season in December 2026, having grown from a father-daughter decorating project into an elaborate Christmas […]\nThe post Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+          "publishedOn": "2026-12-30T12:30:15.000Z",
+          "wordCount": 8549,
+          "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/events061230/",
           "author": "Good News Network",
