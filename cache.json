@@ -6,6 +6,36 @@
       "siteUrl": "https://www.sciencedaily.com/news/top/",
       "articles": [
         {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+          "author": null,
+          "description": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans. However, certain Ethiopian coffee varieties appear surprisingly resilient, offering hope for growers and coffee lovers alike.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+          "publishedOn": "2027-01-01T14:09:49.000Z",
+          "wordCount": 2200,
+          "title": "Why the world’s best coffee could taste worse in the future",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/woman-drinking-bad-tasting-coffee.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+          "author": null,
+          "description": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential signature of elusive processes known as QCD instantons. If confirmed, the discovery would demonstrate that seemingly empty space possesses a complex underlying structure capable of influencing particle collisions.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+          "publishedOn": "2027-01-01T13:46:05.000Z",
+          "wordCount": 2093,
+          "title": "CERN may have just uncovered the hidden structure of empty space",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/astrophysics-dark-matter-particle-mystery.webp"
+        },
+        {
+          "id": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+          "author": null,
+          "description": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+          "link": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+          "publishedOn": "2027-01-01T12:53:41.000Z",
+          "wordCount": 1872,
+          "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+          "imageUrl": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp"
+        },
+        {
           "id": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
           "author": null,
           "description": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers to reconstruct the star’s final moments centuries after its destruction.",
@@ -2480,6 +2510,66 @@
       "siteUrl": "https://www.theverge.com",
       "articles": [
         {
+          "id": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "author": null,
+          "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone [&#8230;]",
+          "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "publishedOn": "2027-01-01T21:08:31.000Z",
+          "wordCount": 4285,
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "author": null,
+          "description": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 [&#8230;]",
+          "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "publishedOn": "2027-01-01T18:03:32.000Z",
+          "wordCount": 4228,
+          "title": "Google raises Pixel 11 prices by up to $350",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0%2C10.731298651824%2C100%2C78.537402696352&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "author": null,
+          "description": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it [&#8230;]",
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "publishedOn": "2027-01-01T16:56:47.000Z",
+          "wordCount": 4082,
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+          "author": null,
+          "description": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is [&#8230;]",
+          "link": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+          "publishedOn": "2027-01-01T14:00:00.000Z",
+          "wordCount": 5627,
+          "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&strip=all&crop=0%2C16.70357013263%2C100%2C66.592859734739&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "author": null,
+          "description": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI [&#8230;]",
+          "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "publishedOn": "2027-01-01T13:00:00.000Z",
+          "wordCount": 6932,
+          "title": "Meet the new tech laws of 2027",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+        },
+        {
+          "id": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+          "author": null,
+          "description": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope [&#8230;]",
+          "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+          "publishedOn": "2027-01-01T13:00:00.000Z",
+          "wordCount": 9659,
+          "title": "What to expect at CES 2027",
+          "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&strip=all&crop=0%2C10.601766195594%2C100%2C78.796467608813&w=1200"
+        },
+        {
           "id": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
           "author": null,
           "description": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since [&#8230;]",
@@ -4136,6 +4226,16 @@
       "feedUrl": "https://techcrunch.com/category/artificial-intelligence/feed/",
       "siteUrl": "https://techcrunch.com/category/artificial-intelligence/",
       "articles": [
+        {
+          "id": "https://techcrunch.com/?p=3133770",
+          "author": "Aisha Malik",
+          "description": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+          "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "publishedOn": "2027-01-01T18:00:00.000Z",
+          "wordCount": 3574,
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "imageUrl": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798"
+        },
         {
           "id": "https://techcrunch.com/?p=3203975",
           "author": "Connie Loizos",
@@ -7783,6 +7883,46 @@
       "siteUrl": "https://www.vogue.com",
       "articles": [
         {
+          "id": "6b1c3be94aa234f2118b4cae",
+          "author": "Audrey Noble",
+          "description": "The new year is about getting hyperfocused on your overall health goals. From maximum optimization to the evolution of GLP-1s, here are the six biggest wellness trends that will be on everyone's minds next year.",
+          "link": "https://www.vogue.com/article/2027-wellness-trends",
+          "publishedOn": "2027-01-01T20:30:00.000Z",
+          "wordCount": 28011,
+          "title": "The 6 Biggest Wellness Trends of 2027, Predicted By Experts",
+          "imageUrl": "https://assets.vogue.com/photos/66c0d55d9c02316218f129e5/16:9/w_1280,c_limit/Lympatic%20Drainage.jpg"
+        },
+        {
+          "id": "6b37e23bde59cbe4f1168284",
+          "author": "Vogue",
+          "description": "From Kylie Jenner and Timothée Chalamet to the Biebers, Hollywood’s A-list traded St. Barts for the Colorado mountains this New Year’s Eve. See all the photos here.",
+          "link": "https://www.vogue.com/slideshow/celebrities-in-aspen-new-years-eve-2027",
+          "publishedOn": "2027-01-01T17:56:45.000Z",
+          "wordCount": 23481,
+          "title": "Aspen After Dark: See All the Stars Celebrating New Year’s Eve 2027 in the Mountains",
+          "imageUrl": "https://assets.vogue.com/photos/6b37e2caaed5c0d98aa519c3/16:9/w_1280,c_limit/BGUS_3767781_001.jpg"
+        },
+        {
+          "id": "6b37d5785fc5707c3ef6ef53",
+          "author": "Liam Hess",
+          "description": "The first lady of New York City stepped out alongside her husband, Mayor Zohran Mamdani, to the Times Square Ball Drop wearing a top decorated with coins by the Central Saint Martins graduate Zeina Issa.",
+          "link": "https://www.vogue.com/article/rama-duwaji-new-years-eve-ball-drop-zeina-issa-syrian-designer",
+          "publishedOn": "2027-01-01T17:14:01.000Z",
+          "wordCount": 25582,
+          "title": "Rama Duwaji Brought Meaningful Sparkle to New Year’s Eve in an Up-and-Coming Syrian Designer",
+          "imageUrl": "https://assets.vogue.com/photos/6b37d9767a43b72745d3469c/16:9/w_1280,c_limit/GettyImages-2312465012.jpg"
+        },
+        {
+          "id": "6b11ca4ca27b0b463452a911",
+          "author": "Olivia Allen",
+          "description": "Forget the wine-stained handbags. Mary-Kate and Ashley Olsen’s favourite accessory is a handmade Kashmiri shawl.",
+          "link": "https://www.vogue.com/article/yaser-shaw-scarf-olsen-style",
+          "publishedOn": "2027-01-01T14:00:00.000Z",
+          "wordCount": 25750,
+          "title": "A Yaser Shaw Scarf Is the Shortcut to Olsen Style",
+          "imageUrl": "https://assets.vogue.com/photos/6b11c938f9979db0517cf040/16:9/w_1280,c_limit/Goff_Mary_Kate_and__4857187.jpg"
+        },
+        {
           "id": "6b1bb7dc1c788f42935ffdd4",
           "author": null,
           "description": "Chanel Spring 1999 Ready-to-Wear collection, runway looks, beauty, models, and reviews.",
@@ -11420,6 +11560,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMihAJBVV95cUxPWnBHQ0lrejl1aTdabDgyUHczNDBXMHVMY0tEdmdwUzhERS1fdk5lNWpvRFhTdkZlcHFucFhvaDlFRHdCeVJiQ1ZMSDBWTl9jazdMS3NndnFsNlRsMk50V0YtbGRJUkd3Q3BMVTA3ZGhuRm9qcW1xVzh2dlRIbURJTlF1MmpEVmpad2ZHdmtHeUkteUFkdjJzdDM0em5qSTkybUdxT0p4ZTYxTm1ZVmROSXVwbkJrakVZZWhFVF9jcWFGVF9zLVRzWGhHdDhSb2lnT0RWeWJlbHZwYlBmQmFmUVRlVko2M0dteU03dzhjQmo4UWhkU1F5ZEljOFNCcllMczh1Qw",
+          "author": null,
+          "description": "Historic Car-Vel Skate Center destroyed by fire after more than 60 years of memories  WOAI",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWnBHQ0lrejl1aTdabDgyUHczNDBXMHVMY0tEdmdwUzhERS1fdk5lNWpvRFhTdkZlcHFucFhvaDlFRHdCeVJiQ1ZMSDBWTl9jazdMS3NndnFsNlRsMk50V0YtbGRJUkd3Q3BMVTA3ZGhuRm9qcW1xVzh2dlRIbURJTlF1MmpEVmpad2ZHdmtHeUkteUFkdjJzdDM0em5qSTkybUdxT0p4ZTYxTm1ZVmROSXVwbkJrakVZZWhFVF9jcWFGVF9zLVRzWGhHdDhSb2lnT0RWeWJlbHZwYlBmQmFmUVRlVko2M0dteU03dzhjQmo4UWhkU1F5ZEljOFNCcllMczh1Qw?oc=5",
+          "publishedOn": "2027-01-01T12:58:23.000Z",
+          "wordCount": 12722,
+          "title": "Historic Car-Vel Skate Center destroyed by fire after more than 60 years of memories - WOAI",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMiiAFBVV95cUxNMG1fVHlKTkwxY3VDMnVib2QtbmFfTF9sN1BvZDNHSVM0Wk9QTGJDVTUxVGdzTTlZaTd5Y0c0Q1kwdzhwUk5hRU9wVUFmUUxBckZsSVI3TVVnbTZWRVZpdkxLdFRLMC1aNzgzT0dzN1prc1ZqaFBzcVQtOU84RmlDVTRhYXZkY2FT",
           "author": null,
           "description": "Estro Jen ignites the roller skating revival  Yahoo",
@@ -11447,6 +11597,16 @@
           "publishedOn": "2026-12-31T12:51:00.000Z",
           "wordCount": 12722,
           "title": "Over-30s roller-skating club LaterSkater raises hundreds for Fratton community centre - Portsmouth News",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
+          "id": "CBMi2AFBVV95cUxPTk9sdzAyNlJ2NUF5c3RaTEJ2dk5NV3g5SkRjREFrS3RZdkJHa1ZoME1jXzdnNDF4T3BqWmludDhOd1dPYlZidVMxZTZHNlZaTjd4V29NQkk2LXFwZGdianA5cFJQTEFhSDZpZkYtVDAzNHQyYlBqVEdsMlVqT3k2UmJZaHFKZFU2UkRhNWd6djdsRWFzZ1o0RWIzejVncnh5dk5hZUh2bzBMY01lYVdVRXJxdlFKbHpJb18yODhQcE1pMHZQQ05sYkdSa3c3cTBxNThMZ2RNN0o",
+          "author": null,
+          "description": "No New Year's Eve plans? Try these 5 Rhode Island events  The Providence Journal",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTk9sdzAyNlJ2NUF5c3RaTEJ2dk5NV3g5SkRjREFrS3RZdkJHa1ZoME1jXzdnNDF4T3BqWmludDhOd1dPYlZidVMxZTZHNlZaTjd4V29NQkk2LXFwZGdianA5cFJQTEFhSDZpZkYtVDAzNHQyYlBqVEdsMlVqT3k2UmJZaHFKZFU2UkRhNWd6djdsRWFzZ1o0RWIzejVncnh5dk5hZUh2bzBMY01lYVdVRXJxdlFKbHpJb18yODhQcE1pMHZQQ05sYkdSa3c3cTBxNThMZ2RNN0o?oc=5",
+          "publishedOn": "2026-12-31T11:08:00.000Z",
+          "wordCount": 12722,
+          "title": "No New Year's Eve plans? Try these 5 Rhode Island events - The Providence Journal",
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         {
@@ -12321,6 +12481,21 @@
       "siteUrl": "https://so-sew-easy.com/",
       "articles": [
         {
+          "id": "https://so-sew-easy.com/?p=80129",
+          "author": "Mayra Cecilia",
+          "description": "Pullover, cowl neck, Fair Isle or batwing? 12 types of sweaters with a picture of each, how to tell them apart, and which ones you can sew yourself.  Continue reading →",
+          "link": "https://so-sew-easy.com/types-of-sweaters/",
+          "publishedOn": "2027-01-01T15:00:00.000Z",
+          "wordCount": 5229,
+          "title": "12 Types Of Sweaters: A Visual Guide",
+          "enclosure": {
+            "url": "https://so-sew-easy.com/wp-content/uploads/2026/12/12-types-of-sweaters-guide-500x400.jpg",
+            "length": "168198",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://so-sew-easy.com/wp-content/uploads/2026/12/12-types-of-sweaters-guide-500x400.jpg"
+        },
+        {
           "id": "https://so-sew-easy.com/?p=86498",
           "author": "Mayra Cecilia",
           "description": "From tailors' secrets and magazine diagrams to Butterick's graded tissue patterns and today's print at home PDFs, the story of the sewing pattern.  Continue reading →",
@@ -12597,6 +12772,16 @@
       "feedUrl": "https://www.themarginalian.org/feed/",
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
+        {
+          "id": "https://www.themarginalian.org/?p=88676",
+          "author": "Maria Popova",
+          "description": "Like a June dawn, hushed and numinous and lacking for nothing. Like the old stone that even after all the quakes and collisions, all the seismic shocks and tectonic tumults, keeps holding the world together with all that battered benevolence. Like the first green wisp sprouting fragile and inevitable from the field long fallow. Like the sky after the eclipse, twice as blue and bright for having touched the rim of the eternal night — and returned. Like the fiddlehead, unfurling smooth and silent with the secret knowledge of the aria of leaves within. Like a cloud, breath by evanescent… read article",
+          "link": "https://www.themarginalian.org/2027/01/01/how-to-begin/",
+          "publishedOn": "2027-01-01T19:14:22.000Z",
+          "wordCount": 1848,
+          "title": "How to Begin",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2027/01/begin.jpg?fit=1200%2C630&ssl=1"
+        },
         {
           "id": "https://www.themarginalian.org/?p=81673",
           "author": "Maria Popova",
@@ -13278,6 +13463,36 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245657",
+          "author": "Andy Corbley",
+          "description": "European wildcats have bred in the English countryside for the first time in more than a century, producing kittens in Somerset after 36 animals were released into local woodlands last year. The young cats were spotted by trail cameras in the Forest of Selwood, where the population appears to be thriving and spreading naturally. Since […]\nThe post These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+          "publishedOn": "2027-01-01T19:30:23.000Z",
+          "wordCount": 8553,
+          "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/A-European-wildcat-kitten-in-Rodnei-Romania-credit-Lucian-via-Unsplash.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245542",
+          "author": "Daniel Kuhn",
+          "description": "Evanescence and its fans raised more than $500,000 on tour in 2026, with a donation from every concert ticket going to people dealing with serious illness and humanitarian emergencies. The Grammy-winning rock band, led by singer Amy Lee, announced the total and thanked its fans on X. “We are so beyond grateful that so many […]\nThe post Evanescence Raises More Than $500,000 for Charity with its 2026 Tour appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+          "publishedOn": "2027-01-01T17:30:40.000Z",
+          "wordCount": 8483,
+          "title": "Evanescence Raises More Than $500,000 for Charity with its 2026 Tour",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Evanescence-credit-Andreas-Lawen-CC-BY-SA-4.0.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245653",
+          "author": "Andy Corbley",
+          "description": "A 16-year-old student has helped bring a 136-year-old church organ back to life, restoring music to a Tennessee congregation that had gone years without hearing it during services. Dominic Botea wasn’t pawing around in guts of Bell Buckle United Methodist Church’s broken organ because he was hired to fix it, but rather because he had […]\nThe post Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+          "publishedOn": "2027-01-01T14:00:39.000Z",
+          "wordCount": 8589,
+          "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/church-organ-piano-player-music-unsplash-e1798795834945.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245649",
           "author": "Andy Corbley",
