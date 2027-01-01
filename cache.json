@@ -1493,6 +1493,36 @@
       "siteUrl": "https://www.nasa.gov",
       "articles": [
         {
+          "id": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+          "author": null,
+          "description": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An […]",
+          "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+          "publishedOn": "2027-01-01T05:05:00.000Z",
+          "wordCount": 2788,
+          "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/Outlook-2mtpqwvm.jpg?w=1024&h=640&fit=clip"
+        },
+        {
+          "id": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+          "author": null,
+          "description": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+          "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+          "publishedOn": "2027-01-01T05:00:00.000Z",
+          "wordCount": 3605,
+          "title": "2027 and Still Counting",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306_th.jpg?w=1024&h=682&fit=clip"
+        },
+        {
+          "id": "https://www.nasa.gov/?post_type=press-release&p=1077263",
+          "author": "Jennifer M. Dooren",
+          "description": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]",
+          "link": "https://www.nasa.gov/news-release/nasa/",
+          "publishedOn": "2027-01-01T03:02:03.000Z",
+          "wordCount": 4243,
+          "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+          "imageUrl": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg"
+        },
+        {
           "id": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
           "author": null,
           "description": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and […]",
@@ -6597,66 +6627,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5MTYw/untitled.jpg?profile=rss&x=50&y=8"
-        },
-        {
-          "id": "https://fashionista.com/2026/12/mega-mega-projects-is-seeking-winter-spring-2027-prsales-and-digital-marketing-interns-in-new-york-ny",
-          "author": "Winnie Liu",
-          "description": "Mega Mega Projects is a multi-label full-service brand development agency that specializes in jewelry. We combine public relations, sales, and digital strategy to grow brands in today’s digital world.",
-          "link": "https://fashionista.com/2026/12/mega-mega-projects-is-seeking-winter-spring-2027-prsales-and-digital-marketing-interns-in-new-york-ny",
-          "publishedOn": "2026-12-02T19:02:52.000Z",
-          "wordCount": null,
-          "title": "Mega Mega Projects Is Seeking Winter/Spring 2027 PR+Sales and Digital Marketing Interns In New York, NY",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/MTY2NzAxMDY4MTcwODMxMjAw/mega-mega.jpg?profile=rss",
-            "length": "292306",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://fashionista.com/.image/MTY2NzAxMDY4MTcwODMxMjAw/mega-mega.jpg?profile=rss"
-        },
-        {
-          "id": "https://fashionista.com/2026/12/karlie-kloss-invests-in-saisei",
-          "author": "Neia Dizon",
-          "description": "Plus, Richemont chairman cautions on AI.",
-          "link": "https://fashionista.com/2026/12/karlie-kloss-invests-in-saisei",
-          "publishedOn": "2026-12-02T17:00:00.000Z",
-          "wordCount": null,
-          "title": "Must Read: Karlie Kloss Invests in Saisei, New Zine Honors Britney Spears' Legacy",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5MjA4/courtesy-of-simon-elmalem.jpg?profile=rss&x=50&y=30",
-            "length": "32766974",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5MjA4/courtesy-of-simon-elmalem.jpg?profile=rss&x=50&y=30"
-        },
-        {
-          "id": "https://fashionista.com/2026/12/luvme-hair-showcases-half-wigs-for-effortless-everyday-styling",
-          "author": "Luvme Hair",
-          "description": "Explore Luvme half wigs featuring versatile textures, glueless designs, adjustable fits, and easy styling options for natural-looking everyday hairstyles.",
-          "link": "https://fashionista.com/2026/12/luvme-hair-showcases-half-wigs-for-effortless-everyday-styling",
-          "publishedOn": "2026-12-02T15:00:00.000Z",
-          "wordCount": null,
-          "title": "Luvme Hair Showcases Half Wigs for Effortless, Everyday Styling",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4NzM1/luvme-hair-showcases-half-wigs-for-effortless-everyday-styling.png?profile=rss",
-            "length": "1868708",
-            "type": "image/png"
-          },
-          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4NzM1/luvme-hair-showcases-half-wigs-for-effortless-everyday-styling.png?profile=rss"
-        },
-        {
-          "id": "https://fashionista.com/2026/12/tone-deaf-studios-new-york-city-store-tour",
-          "author": "Catie Pusateri",
-          "description": "For \"Store Tour,\" Founder Mustafa Ahmed shares how he created a space that honored his Pakistani culture without feeling like \"a caricature\".",
-          "link": "https://fashionista.com/2026/12/tone-deaf-studios-new-york-city-store-tour",
-          "publishedOn": "2026-12-02T13:30:00.000Z",
-          "wordCount": null,
-          "title": "Tone Deaf Studios' New Flagship Brings Pakistani Craftsmanship to the Lower East Side",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4OTcx/tone-deaf-studios-store-tour-1.jpg?profile=rss",
-            "length": "40194620",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA4OTcx/tone-deaf-studios-store-tour-1.jpg?profile=rss"
         }
       ]
     },
@@ -6665,6 +6635,26 @@
       "feedUrl": "https://robbreport.com/feed/",
       "siteUrl": "https://robbreport.com",
       "articles": [
+        {
+          "id": "https://robbreport.com/?p=1238938372&preview=true&preview_id=1238938372",
+          "author": "Alex Weprin for The Hollywood Reporter",
+          "description": "Larry Ellison and fashion mogul Bernard Arnault saw their fortunes fall this year, while Barry Diller, Charlie Ergen and tech titans like Jeff Bezos and Mark Zuckerberg saw their wealth soar.",
+          "link": "https://robbreport.com/lifestyle/news/moguls-wealth-changes-1238938372/",
+          "publishedOn": "2026-12-31T23:00:00.000Z",
+          "wordCount": 9028,
+          "title": "The Moguls Who Saw Their Wealth Soar or Collapse in 2026",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/larry-ellison-barry-diller-jeff-bezos.jpg?w=681&h=383&crop=1"
+        },
+        {
+          "id": "https://robbreport.com/?p=1238938296",
+          "author": "Jonah Flicker",
+          "description": "The Maven is a pricy but flavorful new entry into the crowded bourbon market.",
+          "link": "https://robbreport.com/food-drink/spirits/the-maven-bourbon-cask-finished-whiskey-1238938296/",
+          "publishedOn": "2026-12-31T22:00:00.000Z",
+          "wordCount": 9225,
+          "title": "This High-End Bourbon Was Aged in 5 Different Types of Barrels—Including Japanese Mizunara",
+          "imageUrl": "https://robbreport.com/wp-content/uploads/2026/12/The_Maven_Bourbon.jpg?w=681&h=383&crop=1"
+        },
         {
           "id": "https://robbreport.com/?p=1238938606",
           "author": "Paige Reddinger",
@@ -7792,6 +7782,96 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b1bb7dc1c788f42935ffdd4",
+          "author": null,
+          "description": "Chanel Spring 1999 Ready-to-Wear collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/spring-1999-ready-to-wear/chanel",
+          "publishedOn": "2027-01-01T12:46:25.000Z",
+          "wordCount": 43463,
+          "title": "Chanel Spring 1999 Ready-to-Wear",
+          "imageUrl": "https://assets.vogue.com/photos/6b227ac58a84fd150f7cff15/16:9/pass/00001-chanel-spring-1999-ready-to-wear-CN10007461-zora-star.jpg"
+        },
+        {
+          "id": "6b11db90b3a13de2d70f29ae",
+          "author": "Hannah Jackson",
+          "description": "It’s been two decades since the first iPhone launched, the final Harry Potter novel came out, and Rihanna released “Umbrella.” But some things aren’t so different!",
+          "link": "https://www.vogue.com/slideshow/celebrity-style-2007-look-back",
+          "publishedOn": "2027-01-01T12:00:00.000Z",
+          "wordCount": 23099,
+          "title": "Celebrity Style From 2007 Proves That Some Things Never Change",
+          "imageUrl": "https://assets.vogue.com/photos/6b11e50000e8bfe23438f9b7/16:9/w_1280,c_limit/2231102182"
+        },
+        {
+          "id": "6b1b24e0ce7b48994bdb2bff",
+          "author": "Hannah Jackson",
+          "description": "In 2027, the Vogue staff hopes to focus on wardrobe building blocks, adopt a uniform, and plan their outfits ahead of time.",
+          "link": "https://www.vogue.com/article/vogue-editors-share-2027-fashion-resolutions",
+          "publishedOn": "2027-01-01T12:00:00.000Z",
+          "wordCount": 27050,
+          "title": "13 Vogue Editors Share Their 2027 Fashion Resolutions",
+          "imageUrl": "https://assets.vogue.com/photos/6b219b288a84fd150f7ce6e0/16:9/w_1280,c_limit/VO0526_Pajama_01.jpg"
+        },
+        {
+          "id": "6b35ffdca198ea109a649fda",
+          "author": "Dan Howarth",
+          "description": "From Kunming’s lakeside retreats to Shangri-La’s 10,500-foot peaks, here’s where to stay—and what to see—across southern China’s cultural crossroads.",
+          "link": "https://www.vogue.com/article/yunnan-china-hotels",
+          "publishedOn": "2027-01-01T11:00:00.000Z",
+          "wordCount": 27354,
+          "title": "A New Wave of Hotels Is Opening (Intricately Carved) Doors to China’s Yunnan Province",
+          "imageUrl": "https://assets.vogue.com/photos/6b37832ddbcc52a0f1b84cc5/16:9/w_1280,c_limit/Shangri-La%20Kunming_28.jpeg"
+        },
+        {
+          "id": "641c5b9ba1da63a97ad5135b",
+          "author": "Alexandra Buell",
+          "description": "Curious what Vogue editors actually spend their money on? These are the items that you’ll actually find in our closets this fall.",
+          "link": "https://www.vogue.com/article/what-vogue-editors-purchased",
+          "publishedOn": "2027-01-01T11:00:00.000Z",
+          "wordCount": 40711,
+          "title": "What Vogue Editors Bought and Loved in 2026",
+          "imageUrl": "https://assets.vogue.com/photos/6b2c38b77fac8a09ec00aaf1/16:9/w_1280,c_limit/122326_final_buyersrejoice.jpg"
+        },
+        {
+          "id": "6b2414a1eccccfc051b0e8bd",
+          "author": "Mahoro Seward",
+          "description": "Discover the best bags – both vintage and new – from the likes of Chanel, Longchamp, Gucci, Loewe and more.",
+          "link": "https://www.vogue.com/article/vogue-editors-it-bags-2027",
+          "publishedOn": "2027-01-01T11:00:00.000Z",
+          "wordCount": 28475,
+          "title": "From Longchamp To Chanel, These Are The 2027 It-Bags To Know",
+          "imageUrl": "https://assets.vogue.com/photos/6b2418785d253df961da7aac/16:9/w_1280,c_limit/50820813"
+        },
+        {
+          "id": "5e9081377a15a60008d4cc22",
+          "author": "Nicole Kliest, Christina Holevas",
+          "description": "There’s no denying the appeal of effortless style. Here are our picks for the best sweatshirts and hoodies to get the look.",
+          "link": "https://www.vogue.com/article/best-hoodies-and-sweatshirts",
+          "publishedOn": "2027-01-01T11:00:00.000Z",
+          "wordCount": 28400,
+          "title": "30+ Best Sweatshirts That Channel Off-Duty Ease",
+          "imageUrl": "https://assets.vogue.com/photos/6b22bfef30a8bef3e7f9507c/16:9/w_1280,c_limit/121626_hoodies%20and%20sweatshirts%20blended_collage.jpg"
+        },
+        {
+          "id": "6b360040df8cbc9877241112",
+          "author": "Hayley Maitland",
+          "description": "With ancient-inspired feasts, rooftop cocktails, and after-hours access to the Valley of the Kings, Abercrombie & Kent’s Nile Seray brings golden-age elegance back to Upper Egypt.",
+          "link": "https://www.vogue.com/article/abercrombie-and-kent-nile-seray-egypt-river-cruise",
+          "publishedOn": "2027-01-01T07:00:00.000Z",
+          "wordCount": 30469,
+          "title": "Nile Style: A Star-Studded Journey on Egypt’s Most Luxurious New River Cruise",
+          "imageUrl": "https://assets.vogue.com/photos/6b377a7daf824d5697eb9ea8/16:9/w_1280,c_limit/Display%202k-CROP_261031_SERAY_Shot9_SUN%20DECK_1335%20AMENDED.jpg"
+        },
+        {
+          "id": "6b3612a998f2169b50b9eb88",
+          "author": "Liam Hess",
+          "description": "With its very own Palladio church, the largest spa in the city, and a late-night piano bar dreamed up with Elton John, the boutique French hotel group has made a showstopping Venetian debut.",
+          "link": "https://www.vogue.com/article/airelles-palladio-venice-hotel",
+          "publishedOn": "2027-01-01T06:00:00.000Z",
+          "wordCount": 30076,
+          "title": "Airelles Palladio Is the Dazzling New Crown Jewel of the Venice Hotel Scene",
+          "imageUrl": "https://assets.vogue.com/photos/6b3615e2dbcc52a0f1b840a8/16:9/w_1280,c_limit/Grand-VNZ%20-%20Lobby%20-%20@Vincent%20Leroux.jpg"
+        },
         {
           "id": "6b25ae1ba3d3ed12ba1c2f70",
           "author": "Violet Hayward",
@@ -11350,6 +11430,16 @@
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         },
         {
+          "id": "CBMikANBVV95cUxPU0trejhFSzcydGFESUEwdmhyeXlLSU52RUx6QWNxcTlCQkpDVTVVTDVUNFBVSm5WQmZlQjNhUTc3eHRqcy1VTjZsMXN0emk3N1ZUSTY3WUk3alFmcTlUc0pObVM4a05sd3QtZ2lOT0ZSdHVjbWRiZEphVjhWYjJBNEdKZEdsSzJWSVp1N05nVFVfSmQyWmJhZ243TGRRY29BcjIxcWtQTjhfSWNoN0NqMVdxZmlyWng5eVZockhpUXYtbGNFUW9OZ1MzSUVYU1UzUy11RmZrOUg0YjIwWTNPamVTaUh0ckRGam1uQ1ZNc1RXWHlqeFc4ejQyelBoei00RkpITTI5dGZHT1VCMUlFaFdzUDdPWTBlcl9nU1VMRlowVVlCOFVCQ2NtbFJiMDJxVU9uZm5fbi1QYW1IQXZwcnVQaUJGVkdLNVpfa2pDbWNLOFluOEZUQkhlcExWNDM3N044YXRqM2ZybGJaMlJwU3hGbm55MEFzLWliV3VOYnctUnpITDRpZjhDQkpTa2JJ",
+          "author": null,
+          "description": "In today’s episode of “Matt About Town,” @themattabouttownt is highlighting he 50th anniversary of Anacostia Park’s Roller Skating Pavilion! (🎥: WTOP/Matt Kaufax) Find more episodes of “Matt About Town” on WTOP’s website, insid...  NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPU0trejhFSzcydGFESUEwdmhyeXlLSU52RUx6QWNxcTlCQkpDVTVVTDVUNFBVSm5WQmZlQjNhUTc3eHRqcy1VTjZsMXN0emk3N1ZUSTY3WUk3alFmcTlUc0pObVM4a05sd3QtZ2lOT0ZSdHVjbWRiZEphVjhWYjJBNEdKZEdsSzJWSVp1N05nVFVfSmQyWmJhZ243TGRRY29BcjIxcWtQTjhfSWNoN0NqMVdxZmlyWng5eVZockhpUXYtbGNFUW9OZ1MzSUVYU1UzUy11RmZrOUg0YjIwWTNPamVTaUh0ckRGam1uQ1ZNc1RXWHlqeFc4ejQyelBoei00RkpITTI5dGZHT1VCMUlFaFdzUDdPWTBlcl9nU1VMRlowVVlCOFVCQ2NtbFJiMDJxVU9uZm5fbi1QYW1IQXZwcnVQaUJGVkdLNVpfa2pDbWNLOFluOEZUQkhlcExWNDM3N044YXRqM2ZybGJaMlJwU3hGbm55MEFzLWliV3VOYnctUnpITDRpZjhDQkpTa2JJ?oc=5",
+          "publishedOn": "2026-12-31T15:22:26.000Z",
+          "wordCount": 12722,
+          "title": "In today’s episode of “Matt About Town,” @themattabouttownt is highlighting he 50th anniversary of Anacostia Park’s Roller Skating Pavilion! (🎥: WTOP/Matt Kaufax) Find more episodes of “Matt About Town” on WTOP’s website, insid... - NewsBreak: Local News & Alerts",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMiqAFBVV95cUxPU1pqMzZoV1pMZy03bk5xMlNfMEdsbnRiaVp5UEQ2VnBfaHJMWGVYajV5SWpCTTViNkdMS3owRTIxSGJ2U3o5NWNCZkllaUdwTHg2WHpYdVhqd2loSDRkdkJyOHV4WXNSclNJS0Vfa0NKOE91SDdmNDd6ZXZIbHEzYWRRMzdvQ0xuT0lRbEJmRFo3bi1BajdlZDVnd3lFRVNDY043czFuWnM",
           "author": null,
           "description": "Over-30s roller-skating club LaterSkater raises hundreds for Fratton community centre  Portsmouth News",
@@ -12107,6 +12197,16 @@
       "siteUrl": "https://pianodao.com",
       "articles": [
         {
+          "id": "https://pianodao.com/?p=164594",
+          "author": "Andrew Eales",
+          "description": "⭐️ HAPPY NEW YEAR 2027 ⭐️\nMy wish for all Pianodao readers at the start of 2027 is this: that our piano journeys can be filled with hope, and powered by PLAY.\nDiscover your New Year resolution here!",
+          "link": "https://pianodao.com/2027/01/01/2027-resolve-to-play/",
+          "publishedOn": "2027-01-01T07:30:00.000Z",
+          "wordCount": 4105,
+          "title": "2027 • Resolve to Play!",
+          "imageUrl": "https://jetpack.com/redirect/?source=sigenerate&query=t%3DeyJpbWciOiJodHRwczpcL1wvcGlhbm9kYW8uY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDI2XC8xMlwvMjAyNy1SZXNvbHZlLXRvLVBsYXkuanBnIiwidHh0IjoiMjAyNyBcdTIwMjIgUmVzb2x2ZSB0byBQbGF5ISIsInRlbXBsYXRlIjoiZnVsbHNjcmVlbiIsImZvbnQiOiIiLCJibG9nX2lkIjo2MDQ2MjMxOX0.6SM4ZZqbOTmNIsuAiLz8TrGzASo9Gu--sSe9nPcEKjsMQ"
+        },
+        {
           "id": "https://pianodao.com/?p=164469",
           "author": "Andrew Eales",
           "description": "As we approach the end of 2026, here is my annual list of the ten most read articles, and top ten reviews of the year, based on reader stats. I hope you enjoy discovering, or revisiting, these highlights!",
@@ -12497,6 +12597,16 @@
       "feedUrl": "https://www.themarginalian.org/feed/",
       "siteUrl": "https://www.themarginalian.org",
       "articles": [
+        {
+          "id": "https://www.themarginalian.org/?p=81673",
+          "author": "Maria Popova",
+          "description": "\"Our very life here depends directly on continuous acts of beginning.\"",
+          "link": "https://www.themarginalian.org/2026/12/31/john-odonohue-blessings-beginnings/",
+          "publishedOn": "2026-12-31T23:50:55.000Z",
+          "wordCount": 2935,
+          "title": "A Spell Against Stagnation: John O’Donohue on Beginnings",
+          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2023/12/beginning.jpg?fit=1200%2C630&ssl=1"
+        },
         {
           "id": "https://www.themarginalian.org/?p=88671",
           "author": "Maria Popova",
@@ -12966,16 +13076,6 @@
           "wordCount": 4425,
           "title": "How to Be Kinder: Two Thousand Years of Wisdom, from Marcus Aurelius to Einstein",
           "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2022/01/oldfrenchfairytales_sterrett0.jpg?fit=1089%2C572&ssl=1"
-        },
-        {
-          "id": "https://www.themarginalian.org/?p=88530",
-          "author": "Maria Popova",
-          "description": "SO YOU WANT TO CHANGE YOUR LIFE by Maria Popova Yes, you could put a continent between you and all you have ever been      or done and part it to become an ocean. You could lift off thirty thousand feet above the fossil footprints left by the mastodon of your mistakes, past the thick clouds, the steel wool blanket of regret. But then when they suddenly part you will see the mountains still standing, the old stone that was there before it broke into continents      and welled into ocean           and pooled into life, before hemoglobin and heartbreak, before orcas and… read article",
-          "link": "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life/",
-          "publishedOn": "2026-12-02T20:54:18.000Z",
-          "wordCount": 1736,
-          "title": "So You Want to Change Your Life",
-          "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2026/12/mountains_mariapopova.jpg?fit=1200%2C630&ssl=1"
         }
       ]
     },
@@ -13123,16 +13223,6 @@
           "wordCount": 9332,
           "title": "What Happened When I Stopped Running from My Pain",
           "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Sitting-with-pain.png"
-        },
-        {
-          "id": "https://tinybuddha.com/?p=462601",
-          "author": "DD Mancini",
-          "description": "“You cannot save people. You can only love them.” ~Anaïs Nin\nI was eighteen years old when I learned that life could change without warning.\nMy father was forty-four when he died suddenly in his sleep. My mother was forty, and my little brother was only three.\nIn an instant, the life we knew was gone.\nI remember the grief, but I also remember something else—an overwhelming need to make everything better for everyone around me.\nI wanted to take away my mother’s sadness. I wanted to protect my little brother from the pain of growing up without his father. …",
-          "link": "https://tinybuddha.com/blog/how-i-stopped-losing-myself-trying-to-save-people-i-love/",
-          "publishedOn": "2026-12-02T16:25:27.000Z",
-          "wordCount": 10317,
-          "title": "How I Stopped Losing Myself Trying to Save People I Love",
-          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Woman-and-man.png"
         }
       ]
     },
@@ -13188,6 +13278,26 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245649",
+          "author": "Andy Corbley",
+          "description": "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall. Examining the deck, they found contact information that put them in touch with a North Carolina middle school called Newport. Its students had built the mini craft, called Mr. Boat-Jangles, and sent it off […]\nThe post Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+          "publishedOn": "2027-01-01T12:00:17.000Z",
+          "wordCount": 8361,
+          "title": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/credit-Farrelly-family-photo.jpg"
+        },
+        {
+          "id": "https://www.goodnewsnetwork.org/events070101/",
+          "author": "Good News Network",
+          "description": "126 years ago today, the Federation of Australia was born. The Constitution of Australia came into force, uniting the 6 colonies of Queensland, New South Wales, Victoria, Tasmania, South Australia, and Western Australia under one federal government. The idea of being ‘Australian’ had been celebrated in songs and poems for decades; finally, a fireworks display […]\nThe post Good News in History, January 1 appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/events070101/",
+          "publishedOn": "2027-01-01T08:00:00.000Z",
+          "wordCount": 9490,
+          "title": "Good News in History, January 1",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/01/Edmund-Barton-federation-of-Australia-1901-pubdomain.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245631",
           "author": "Andy Corbley",
@@ -15317,6 +15427,28 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=429098",
+          "author": "Michael Kozlowski",
+          "description": "OpenAudible appears to have effectively shut down, and the app will no longer receive any updates.\nThe post OpenAudible has been discontinued first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/audiobooks/openaudible-has-been-discontinued/",
+          "publishedOn": "2027-01-01T04:21:09.000Z",
+          "wordCount": null,
+          "title": "OpenAudible has been discontinued",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=429088",
+          "author": "Michael Kozlowski",
+          "description": "The Onyx BOOX Picco is best for convenience with its USB-C charging, polished closed software, and dual-tone front light.\nThe post Onyx BOOX Picco Mini E-Reader Review first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/electronic-readers/onyx-boox-picco-mini-e-reader-review/",
+          "publishedOn": "2027-01-01T00:14:32.000Z",
+          "wordCount": null,
+          "title": "Onyx BOOX Picco Mini E-Reader Review",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=429036",
           "author": "Michael Kozlowski",
