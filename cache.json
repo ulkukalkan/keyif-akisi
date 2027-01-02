@@ -1504,16 +1504,6 @@
           "wordCount": 2261,
           "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
           "imageUrl": "https://www.sciencedaily.com/images/1920/osteoporosis-stages-hip-bone-strength.webp"
-        },
-        {
-          "id": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-          "author": null,
-          "description": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
-          "link": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-          "publishedOn": "2026-12-03T19:37:21.000Z",
-          "wordCount": 2364,
-          "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-          "imageUrl": "https://www.sciencedaily.com/images/1920/chacma-baboon-adult-male-close.webp"
         }
       ]
     },
@@ -1522,6 +1512,16 @@
       "feedUrl": "https://www.nasa.gov/news-release/feed/",
       "siteUrl": "https://www.nasa.gov",
       "articles": [
+        {
+          "id": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+          "author": null,
+          "description": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in […]",
+          "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+          "publishedOn": "2027-01-02T05:05:00.000Z",
+          "wordCount": 2762,
+          "title": "APOD: 2027 January 2 – Galaxies in Space",
+          "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=1024&h=682&fit=clip"
+        },
         {
           "id": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
           "author": null,
@@ -6667,66 +6667,6 @@
             "type": "image/jpeg"
           },
           "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5Mzk1/amanda-doerr.jpg?profile=rss&x=46&y=18"
-        },
-        {
-          "id": "https://fashionista.com/2026/12/alta-moda-is-hiring-an-executive-assistant-in-beverly-hills-ca",
-          "author": "Winnie Liu",
-          "description": "This is an exciting opportunity for someone looking to gain exposure to the world of fashion, luxury, entertainment and communications in a fun, creative, dynamic and fast-paced environment.",
-          "link": "https://fashionista.com/2026/12/alta-moda-is-hiring-an-executive-assistant-in-beverly-hills-ca",
-          "publishedOn": "2026-12-03T23:03:09.000Z",
-          "wordCount": null,
-          "title": "Alta Moda Is Hiring An Executive Assistant In Beverly Hills, CA",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/MTg1NDUyNjk1NjY5MTg3ODc1/pexels-polina-zimmerman-3747457-1.jpg?profile=rss",
-            "length": "3420615",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://fashionista.com/.image/MTg1NDUyNjk1NjY5MTg3ODc1/pexels-polina-zimmerman-3747457-1.jpg?profile=rss"
-        },
-        {
-          "id": "https://fashionista.com/2026/12/zendaya-vogue-winter-2027-cover",
-          "author": "Catie Pusateri",
-          "description": "Plus, swimwear brand Summersalt closes.",
-          "link": "https://fashionista.com/2026/12/zendaya-vogue-winter-2027-cover",
-          "publishedOn": "2026-12-03T17:00:00.000Z",
-          "wordCount": null,
-          "title": "Must Read: Zendaya Covers Vogue, How Fashion Is Tapping Into Doomsday Prep",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5Mzg4/17th-governors-awards-arrivals.jpg?profile=rss",
-            "length": "5288324",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5Mzg4/17th-governors-awards-arrivals.jpg?profile=rss"
-        },
-        {
-          "id": "https://fashionista.com/2026/12/shop-fashion-expers-gift-guide-2026",
-          "author": "Janelle Sessoms",
-          "description": "Tanya Taylor, Julia Berolzheimer, Caroline Maguire and more share their holiday picks.",
-          "link": "https://fashionista.com/2026/12/shop-fashion-expers-gift-guide-2026",
-          "publishedOn": "2026-12-03T13:30:00.000Z",
-          "wordCount": null,
-          "title": "What Fashion People Are Gifting This Year",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5Mjk3/visuals.png?profile=rss",
-            "length": "13290158",
-            "type": "image/png"
-          },
-          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5Mjk3/visuals.png?profile=rss"
-        },
-        {
-          "id": "https://fashionista.com/2026/12/jordan-feise-two-of-a-kind-brows-interview",
-          "author": "Elizabeth Denton",
-          "description": "Founder Jordan Feise shares the philosophy behind the popular brow studio, from its approach to shaping and styling to the treatments and products her team swears by.",
-          "link": "https://fashionista.com/2026/12/jordan-feise-two-of-a-kind-brows-interview",
-          "publishedOn": "2026-12-03T13:00:00.000Z",
-          "wordCount": null,
-          "title": "L.A. Hot Spot Two of a Kind Is Taking a More Natural Approach to Brow Services",
-          "enclosure": {
-            "url": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5MTYw/untitled.jpg?profile=rss&x=50&y=8",
-            "length": "544613",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODA5MTYw/untitled.jpg?profile=rss&x=50&y=8"
         }
       ]
     },
@@ -7882,6 +7822,56 @@
       "feedUrl": "https://www.vogue.com/feed/rss",
       "siteUrl": "https://www.vogue.com",
       "articles": [
+        {
+          "id": "6b255ef2d62d0041445e723d",
+          "author": null,
+          "description": "Givenchy Fall 1998 Ready-to-Wear collection, runway looks, beauty, models, and reviews.",
+          "link": "https://www.vogue.com/fashion-shows/fall-1998-ready-to-wear/givenchy",
+          "publishedOn": "2027-01-02T11:24:07.000Z",
+          "wordCount": 42793,
+          "title": "Givenchy Fall 1998 Ready-to-Wear",
+          "imageUrl": "https://assets.vogue.com/photos/6b28f8b1fb4e5b4936056740/16:9/pass/00040-givenchy-fall-1998-ready-to-wear-CN10004386-jodie-kidd.jpg"
+        },
+        {
+          "id": "60300fb5b277e7f68f6d0a8f",
+          "author": "Alexandra Buell",
+          "description": "Vogue editors share the most comfortable jeans to wear at work, on weekends, and beyond. Shop our top picks from Agolde, Citizens of Humanity, Levi’s more.",
+          "link": "https://www.vogue.com/article/vogue-editors-favorite-jeans",
+          "publishedOn": "2027-01-02T11:00:00.000Z",
+          "wordCount": 33392,
+          "title": "The Most Comfortable Jeans on the Market, According to Vogue Editors",
+          "imageUrl": "https://assets.vogue.com/photos/6b2b0a1e0e2ea1a343b4abc5/16:9/w_1280,c_limit/2239463465"
+        },
+        {
+          "id": "6941b0c0dc7c7d139503f965",
+          "author": "Irene Kim",
+          "description": "A good ’fit can soften the impact of turning off your OOO message.",
+          "link": "https://www.vogue.com/article/ease-into-the-new-year-in-these-back-to-office-looks",
+          "publishedOn": "2027-01-02T11:00:00.000Z",
+          "wordCount": 25397,
+          "title": "Ease Into the New Year in These Back-to-Office Looks",
+          "imageUrl": "https://assets.vogue.com/photos/68c9a510a2abd27038868855/16:9/w_1280,c_limit/NYFW_SS26_streetstyle_day6_philoh_060.jpg"
+        },
+        {
+          "id": "6b37e4a15fc5707c3ef6ef61",
+          "author": "Anna Cafolla",
+          "description": "From Kylie Jenner’s doll-like lashes to Alix Earle’s “snow bangs,” plus enough frosted eyeshadow to see us through January.",
+          "link": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-january-2",
+          "publishedOn": "2027-01-02T08:00:00.000Z",
+          "wordCount": 25029,
+          "title": "Beauty Marks: The Best Beauty Looks of the Week",
+          "imageUrl": "https://assets.vogue.com/photos/6b37e72993e8b910e84e0f51/16:9/w_1280,c_limit/kyli_evibes_1798207809_4059983469636641729_70141691703.jpg"
+        },
+        {
+          "id": "6b18acf1f0ec9fdc65b38b22",
+          "author": "Beatrice Zocchi",
+          "description": "Does intermittent fasting really work? Here are the potential benefits, drawbacks, and what it’s really like to try different methods for yourself.",
+          "link": "https://www.vogue.com/article/intermittent-fasting",
+          "publishedOn": "2027-01-01T22:30:00.000Z",
+          "wordCount": 28428,
+          "title": "I Tried Intermittent Fasting—Here’s What Happened",
+          "imageUrl": "https://assets.vogue.com/photos/6b2b1f3c7f229f9d3578a0b8/16:9/w_1280,c_limit/2247953178"
+        },
         {
           "id": "6b1c3be94aa234f2118b4cae",
           "author": "Audrey Noble",
@@ -11560,6 +11550,16 @@
       "siteUrl": "https://news.google.com/search?q=%22roller+skating%22&hl=en-US&gl=US&ceid=US:en",
       "articles": [
         {
+          "id": "CBMimwFBVV95cUxNTERCNW95TmRHMThOQllfdTAzU0ZJdXR2blR6VzZqUHlYOWVzejIxenRqRmVScUs3MVNBQmswbU1lVERndWg5dENGNmRoMEhhWFlDd0xoVmd1VlNndUlhNEd3el9FT0xrbjgwZEZ4REVUdzFERFYxQ01ZMlkzZ3BpNW9vME1YZUNMck5LWlVWTTZBUGFndHZub2dJSdIBrwFBVV95cUxQQjY4b3Q0VEVuNlV4eEdreUlsc2dpcndxS2s0amJ0OER4SzFERWFiYkg1ZHUwQmo1RURtMFNVVjJJang4OVY1R0dWR1pidmVoWkxYQ193T2hUX290cEFVMWctdlBrMVhCVzF1VWhjNFQyOGVkYlZRTXFSNXMyZ3dveEpUUTQyZmp6Zm9Ra3ZZZkpMWlpVQ3ZwbThGY0pEaF95Y3kwNlpwQ2dRSzhESFpv",
+          "author": null,
+          "description": "Janesville skaters petition for roller rink at former ice arena  WMTV 15 NEWS",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTERCNW95TmRHMThOQllfdTAzU0ZJdXR2blR6VzZqUHlYOWVzejIxenRqRmVScUs3MVNBQmswbU1lVERndWg5dENGNmRoMEhhWFlDd0xoVmd1VlNndUlhNEd3el9FT0xrbjgwZEZ4REVUdzFERFYxQ01ZMlkzZ3BpNW9vME1YZUNMck5LWlVWTTZBUGFndHZub2dJSdIBrwFBVV95cUxQQjY4b3Q0VEVuNlV4eEdreUlsc2dpcndxS2s0amJ0OER4SzFERWFiYkg1ZHUwQmo1RURtMFNVVjJJang4OVY1R0dWR1pidmVoWkxYQ193T2hUX290cEFVMWctdlBrMVhCVzF1VWhjNFQyOGVkYlZRTXFSNXMyZ3dveEpUUTQyZmp6Zm9Ra3ZZZkpMWlpVQ3ZwbThGY0pEaF95Y3kwNlpwQ2dRSzhESFpv?oc=5",
+          "publishedOn": "2027-01-01T23:31:00.000Z",
+          "wordCount": 12722,
+          "title": "Janesville skaters petition for roller rink at former ice arena - WMTV 15 NEWS",
+          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
+        },
+        {
           "id": "CBMihAJBVV95cUxPWnBHQ0lrejl1aTdabDgyUHczNDBXMHVMY0tEdmdwUzhERS1fdk5lNWpvRFhTdkZlcHFucFhvaDlFRHdCeVJiQ1ZMSDBWTl9jazdMS3NndnFsNlRsMk50V0YtbGRJUkd3Q3BMVTA3ZGhuRm9qcW1xVzh2dlRIbURJTlF1MmpEVmpad2ZHdmtHeUkteUFkdjJzdDM0em5qSTkybUdxT0p4ZTYxTm1ZVmROSXVwbkJrakVZZWhFVF9jcWFGVF9zLVRzWGhHdDhSb2lnT0RWeWJlbHZwYlBmQmFmUVRlVko2M0dteU03dzhjQmo4UWhkU1F5ZEljOFNCcllMczh1Qw",
           "author": null,
           "description": "Historic Car-Vel Skate Center destroyed by fire after more than 60 years of memories  WOAI",
@@ -12337,16 +12337,6 @@
           "publishedOn": "2026-12-04T21:00:32.000Z",
           "wordCount": 12706,
           "title": "New Roller Skating Rink to Open in Montgomery County - The MoCo Show -",
-          "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
-        },
-        {
-          "id": "CBMipgFBVV95cUxON2RSOWVsMG5NV1BlamQ3ZUxqaHU0eG92UlZ6SnQ4X2VfaXg2ckpyQ0x3ZUpDRW1ULTZ3d19TckxuYUJHbHRieTRXN0VkeDJDN3I5QnBtRHZ2QU9zNklZODEzLUR0TGFoZWE5OFMzYWE4M1FjVUJCYU03LTlQVHU2Y0VfZk8tSHphU09yLVppeHJqbXJFRVNrZXpLSkp4TnZBY1o1a1VR",
-          "author": null,
-          "description": "Roller skating club invites people to give skating a try  The Blue Banner",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON2RSOWVsMG5NV1BlamQ3ZUxqaHU0eG92UlZ6SnQ4X2VfaXg2ckpyQ0x3ZUpDRW1ULTZ3d19TckxuYUJHbHRieTRXN0VkeDJDN3I5QnBtRHZ2QU9zNklZODEzLUR0TGFoZWE5OFMzYWE4M1FjVUJCYU03LTlQVHU2Y0VfZk8tSHphU09yLVppeHJqbXJFRVNrZXpLSkp4TnZBY1o1a1VR?oc=5",
-          "publishedOn": "2026-12-03T19:03:52.000Z",
-          "wordCount": 12706,
-          "title": "Roller skating club invites people to give skating a try - The Blue Banner",
           "imageUrl": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300"
         }
       ]
@@ -13398,16 +13388,6 @@
           "wordCount": 9291,
           "title": "How Awe Can Help Us Unlock Deeply Buried Emotions",
           "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Awe.png"
-        },
-        {
-          "id": "https://tinybuddha.com/?p=462612",
-          "author": "Tigran Simonyan",
-          "description": "“I can think. I can wait. I can fast.” ~Hermann Hesse, Siddhartha\nI’m a programmer. For years, that meant something clear: you were valued for how well you could write, read, and reason about code.\nThen AI learned to write code too. Almost overnight, the industry started asking for something different. Not careful engineers, but people who could ship features to production without writing or reviewing the code themselves.\nI watched the craft I had spent years on start to matter less. Nobody said it out loud, but I felt it every day: what I was good at was no …",
-          "link": "https://tinybuddha.com/blog/what-happened-when-i-stopped-running-from-my-pain/",
-          "publishedOn": "2026-12-03T16:38:51.000Z",
-          "wordCount": 9332,
-          "title": "What Happened When I Stopped Running from My Pain",
-          "imageUrl": "https://cdn.tinybuddha.com/wp-content/uploads/2026/12/Sitting-with-pain.png"
         }
       ]
     },
@@ -13463,6 +13443,16 @@
       "feedUrl": "https://www.goodnewsnetwork.org/feed/",
       "siteUrl": "https://www.goodnewsnetwork.org/",
       "articles": [
+        {
+          "id": "https://www.goodnewsnetwork.org/?p=245664",
+          "author": "Good News Network",
+          "description": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood. Rob’s Free Will Astrology, is a syndicated weekly column appearing in over a hundred publications. He is also the author of Pronoia Is the Antidote for Paranoia: […]\nThe post Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny appeared first on Good News Network.",
+          "link": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-1-2-2027/",
+          "publishedOn": "2027-01-02T11:00:02.000Z",
+          "wordCount": 9439,
+          "title": "Your 2027 Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+          "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg"
+        },
         {
           "id": "https://www.goodnewsnetwork.org/?p=245657",
           "author": "Andy Corbley",
@@ -15642,6 +15632,39 @@
       "feedUrl": "https://goodereader.com/blog/feed",
       "siteUrl": "https://goodereader.com/blog",
       "articles": [
+        {
+          "id": "https://goodereader.com/blog/?p=429115",
+          "author": "Michael Kozlowski",
+          "description": "The Amazon Kindle Colorsoft, Kindle Paperwhite Signature Edition, and the entry-level Kindle in Aluminum are all on sale.\nThe post Kindle Colorsoft and new Kindle Paperwhite Signature Edition first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/electronic-readers/kindle-colorsoft-and-new-kindle-paperwhite-signature-edition/",
+          "publishedOn": "2027-01-02T08:14:47.000Z",
+          "wordCount": null,
+          "title": "Kindle Colorsoft and new Kindle Paperwhite Signature Edition",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=429108",
+          "author": "Michael Kozlowski",
+          "description": "AI Overview\nThe post Vivlio Light is a new six-inch e-reader first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/electronic-readers/vivlio-light-is-a-new-six-inch-e-reader/",
+          "publishedOn": "2027-01-02T03:26:32.000Z",
+          "wordCount": null,
+          "title": "Vivlio Light is a new six-inch e-reader",
+          "itunes": {},
+          "imageUrl": null
+        },
+        {
+          "id": "https://goodereader.com/blog/?p=429103",
+          "author": "Michael Kozlowski",
+          "description": "The Onyx BOOX Palma 3 is a 6.13-inch smartphone-sized monochrome E Ink reader running Android 16, featuring a sharper Carta 1300 display, an upgraded metal frame, and active stylus support\nThe post First Look at the Onyx Boox Palma 3 first appeared on Good e-Reader.",
+          "link": "https://goodereader.com/blog/onyx-boox/first-look-at-the-onyx-boox-palma-3/",
+          "publishedOn": "2027-01-02T02:58:09.000Z",
+          "wordCount": null,
+          "title": "First Look at the Onyx Boox Palma 3",
+          "itunes": {},
+          "imageUrl": null
+        },
         {
           "id": "https://goodereader.com/blog/?p=429098",
           "author": "Michael Kozlowski",
